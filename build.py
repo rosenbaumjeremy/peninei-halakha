@@ -18,8 +18,33 @@ Z={11:("Ḥanuka: History and Meaning","ימי החנוכה"),12:("Lighting the 
 F={1:("Family Purity: Meaning and Background","טהרת המשפחה"),2:("Blood and Stains","דם וכתם"),3:("The Harḥakot","איסורי הרחקה"),
 4:("The Seven Clean Days","שבעה נקיים"),5:("Tevila","טבילת טהרה"),6:("Perisha and Vesatot","פרישה ווסתות"),
 7:("Asking a Rav; Medical Exams","שאלת חכם ובדיקה רפואית"),8:("The Bride","כלה"),9:("The New Mother","יולדת"),10:("Mikva'ot","מקוואות")}
+P={1:("Fundamentals of Prayer","יסודות הלכות תפילה"),
+2:("The Minyan","המניין"),
+3:("The Place of Prayer","מקום התפילה"),
+4:("The Ḥazan and Mourner's Kaddish","החזן וקדיש של אבלים"),
+5:("Preparing for Prayer","הכנות לתפילה"),
+6:("Nusaḥ and Customs","הנוסחים ומנהגי העדות"),
+7:("Waking Up","השכמת הבוקר"),
+8:("Morning Hand Washing","נטילת ידיים שחרית"),
+9:("Birkhot Ha-shaḥar","ברכות השחר"),
+10:("Birkhot Ha-Torah","ברכת התורה"),
+11:("Times of Shema and Shaḥarit","זמן קריאת שמע ותפילת שחרית"),
+12:("Before Shaḥarit","לקראת תפילת שחרית"),
+13:("Korbanot","סדר קורבנות"),
+14:("Pesukei De-zimra","פסוקי דזמרה"),
+15:("Keriat Shema","קריאת שמע"),
+16:("Birkhot Keriat Shema","ברכות קריאת שמע"),
+17:("The Amida","תפילת עמידה"),
+18:("Errors, Additions and Omissions","טעויות, הזכרות ושכחה"),
+19:("The Ḥazan's Repetition",'חזרת הש"ץ'),
+20:("Birkat Kohanim","ברכת כהנים"),
+21:("Nefilat Apayim and Taḥanun","נפילת אפיים ותחנונים"),
+22:("Torah Reading","מדיני קריאת התורה"),
+23:("End of Shaḥarit and Kaddish","סיום שחרית ודיני קדיש"),
+24:("Minḥa","תפילת מנחה"),
+25:("Ma'ariv","תפילת מעריב")}
 # book code, source folder, chapter titles, section-id prefix
-BOOKS=[('s','ch',T,''),('k','kashrut',K,'k'),('t','tahara',F,'t'),('z','zemanim',Z,'z')]
+BOOKS=[('s','ch',T,''),('p','tefilla',P,'p'),('k','kashrut',K,'k'),('t','tahara',F,'t'),('z','zemanim',Z,'z')]
 def conv(path,pre):
     h=markdown.markdown(open(path,encoding='utf-8').read(),extensions=['tables','sane_lists'],tab_length=4)
     parts=[p for p in re.split(r'(?=<h2>)',h) if p.strip()]
@@ -35,7 +60,7 @@ for b,folder,titles,pre in BOOKS:
             chaps.append(f'<div class="chap" data-book="{b}" data-ch="{n}" data-lang="{l}" lang="{l}" dir="{"rtl" if l=="he" else "ltr"}" hidden><h3 class="ctag" hidden></h3>{conv(f"{d}/{folder}/{n}.{l}.md",f"{l}-{pre}{n}-")}</div>')
         data[b][n]={'t':{'en':titles[n][0],'he':titles[n][1]},'quiz':json.load(open(f'{d}/{folder}/{n}.quiz.json',encoding='utf-8'))}
 js=lambda b:json.dumps(data[b],ensure_ascii=False).replace('</','<\\/')
-t=open(f'{d}/template.html',encoding='utf-8').read().replace('{{CHAPTERS}}','\n'.join(chaps)).replace('{{DATAK}}',js('k')).replace('{{DATAZ}}',js('z')).replace('{{DATAT}}',js('t')).replace('{{DATA}}',js('s'))
+t=open(f'{d}/template.html',encoding='utf-8').read().replace('{{CHAPTERS}}','\n'.join(chaps)).replace('{{DATAK}}',js('k')).replace('{{DATAZ}}',js('z')).replace('{{DATAT}}',js('t')).replace('{{DATAP}}',js('p')).replace('{{DATA}}',js('s'))
 open(f'{d}/index.html','w',encoding='utf-8').write(t)
 for b,_,_,_ in BOOKS: print(b, len(data[b]),'chapters,', sum(len(v['quiz']) for v in data[b].values()),'questions')
 print(len(t),'bytes')

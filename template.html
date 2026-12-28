@@ -271,7 +271,8 @@ const CH={{DATA}};
 const CHK={{DATAK}};
 const CHZ={{DATAZ}};
 const CHT={{DATAT}};
-const BK={s:CH,k:CHK,z:CHZ,t:CHT};
+const CHP={{DATAP}};
+const BK={s:CH,p:CHP,k:CHK,z:CHZ,t:CHT};
 const BPRE=b=>b==='s'?'':b;
 const numsOf=b=>Object.keys(BK[b]).map(Number).sort((x,y)=>x-y);
 let book='s',view='home',CHX=CH,NUMS=numsOf('s');
@@ -313,6 +314,12 @@ const BT={s:{en:{doc:'Hilchot Shabbat Notes',bk:'Shabbat'},he:{doc:'סיכומי
  he:{doc:'סיכומי הלכות כשרות',bk:'כשרות',title:'הלכות כשרות: הסיכומים שלי',
   kick:'<a href="https://ph.yhb.org.il/">פניני הלכה</a> · כשרות, פרקים כ–לז · לא פסק הלכה',
   foot:'מקור: הרב אליעזר מלמד, <em>פניני הלכה – כשרות</em>, פרקים כ–לז. לטקסט המלא בספריא: <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Kashrut.20.1?lang=he">פניני הלכה, כשרות</a>.'}},
+ p:{en:{doc:'Tefilla Notes',bk:'Tefilla',title:'Hilchot Tefilla: my study notes',
+  kick:'<a href="https://ph.yhb.org.il/en/">Peninei Halakha</a> · Tefilla (Prayer), chapters 1–25 · not a psak',
+  foot:'Source: Rav Eliezer Melamed, <em>Peninei Halakha – Tefilla</em>, chapters 1–25. Read the full text on Sefaria: <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Prayer.1.1?lang=bi">Peninei Halakhah, Prayer</a> (English translation by Yeshivat Har Bracha).'},
+ he:{doc:'סיכומי הלכות תפילה',bk:'תפילה',title:'הלכות תפילה: הסיכומים שלי',
+  kick:'<a href="https://ph.yhb.org.il/">פניני הלכה</a> · תפילה, פרקים א–כה · לא פסק הלכה',
+  foot:'מקור: הרב אליעזר מלמד, <em>פניני הלכה – תפילה</em>, פרקים א–כה. לטקסט המלא בספריא: <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Prayer.1.1?lang=he">פניני הלכה, תפילה</a>.'}},
  t:{en:{doc:'Family Purity Notes',bk:'Family Purity',title:'Taharat Ha-mishpaḥa: my study notes',
   kick:'<a href="https://ph.yhb.org.il/en/">Peninei Halakha</a> · Family Purity, chapters 1–10 · not a psak',
   foot:'Source: Rav Eliezer Melamed, <em>Peninei Halakha – Taharat Ha-mishpaḥa</em>, chapters 1–10, summarized from the Hebrew. Read the full text on Sefaria: <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Family_Purity.1.1?lang=he">Peninei Halakhah, Family Purity</a>.'},
@@ -526,16 +533,19 @@ BT.home={
   kick:'<a href="https://ph.yhb.org.il/en/">Peninei Halakha</a> · Rav Eliezer Melamed · not a psak',
   lede:'Choose a book. Every chapter has notes in English and Hebrew, plus a quiz to check what stuck.',
   open:'Open the notes →',back:'← All books',chs:(r,n,q)=>`Chapters ${r} · ${n} chapters · ${q} quiz questions`,
-  foot:'Source: Rav Eliezer Melamed, <em>Peninei Halakha</em>. Full text on Sefaria: <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Shabbat.1.1?lang=bi">Shabbat</a> · <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Kashrut.20.1?lang=he">Kashrut</a> · <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Zemanim.11.1?lang=bi">Zemanim</a> · <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Family_Purity.1.1?lang=he">Family Purity</a>.'},
+  foot:'Source: Rav Eliezer Melamed, <em>Peninei Halakha</em>. Full text on Sefaria: <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Shabbat.1.1?lang=bi">Shabbat</a> · <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Prayer.1.1?lang=bi">Tefilla</a> · <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Kashrut.20.1?lang=he">Kashrut</a> · <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Zemanim.11.1?lang=bi">Zemanim</a> · <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Family_Purity.1.1?lang=he">Family Purity</a>.'},
  he:{doc:'סיכומי פניני הלכה',title:'פניני הלכה: הסיכומים שלי',
   kick:'<a href="https://ph.yhb.org.il/">פניני הלכה</a> · הרב אליעזר מלמד · לא פסק הלכה',
   lede:'בחרו ספר. לכל פרק סיכום בעברית ובאנגלית, ובוחן לבדוק מה נקלט.',
   open:'לסיכומים ←',back:'→ כל הספרים',chs:(r,n,q)=>`פרקים ${r} · ${n} פרקים · ${q} שאלות בחידון`,
-  foot:'מקור: הרב אליעזר מלמד, <em>פניני הלכה</em>. לטקסט המלא בספריא: <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Shabbat.1.1?lang=bi">שבת</a> · <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Kashrut.20.1?lang=he">כשרות</a> · <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Zemanim.11.1?lang=he">זמנים</a> · <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Family_Purity.1.1?lang=he">טהרת המשפחה</a>.'}};
+  foot:'מקור: הרב אליעזר מלמד, <em>פניני הלכה</em>. לטקסט המלא בספריא: <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Shabbat.1.1?lang=bi">שבת</a> · <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Prayer.1.1?lang=he">תפילה</a> · <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Kashrut.20.1?lang=he">כשרות</a> · <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Zemanim.11.1?lang=he">זמנים</a> · <a href="https://www.sefaria.org/Peninei_Halakhah%2C_Family_Purity.1.1?lang=he">טהרת המשפחה</a>.'}};
 const CARD={
  s:{heb:'שבת',icon:'<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="8" y="13" width="5" height="14" rx="1" fill="#faf6ec"/><rect x="19" y="13" width="5" height="14" rx="1" fill="#faf6ec"/><path d="M10.5 4.5c2.2 3 2.2 5.2 0 6.8-2.2-1.6-2.2-3.8 0-6.8zM21.5 4.5c2.2 3 2.2 5.2 0 6.8-2.2-1.6-2.2-3.8 0-6.8z" fill="#b8924a"/><rect x="5" y="27" width="22" height="2.2" rx="1.1" fill="#b8924a"/></svg>',
   en:'The meaning of Shabbat, preparing for it, candles, kiddush and meals, havdala, the 39 melakhot, electricity, carrying, muktzeh, a non-Jew’s melakha, the sick, eruvin and teḥumin.',
   he:'משמעות השבת, ההכנות, הדלקת נרות, קידוש וסעודות, הבדלה, ל"ט המלאכות, חשמל, הוצאה, מוקצה, מלאכת גוי, חולים, עירובין ותחומין.'},
+ p:{heb:'תפילה',icon:'<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 8c-3-2.4-7-3-12-2.6v19c5-.4 9 .2 12 2.6z" fill="#faf6ec"/><path d="M16 8c3-2.4 7-3 12-2.6v19c-5-.4-9 .2-12 2.6z" fill="#faf6ec"/><path d="M16 8v19" stroke="#b8924a" stroke-width="1.8"/><path d="M7 11c2.4 0 4.4.4 6 1.2M7 15c2.4 0 4.4.4 6 1.2M7 19c2.4 0 4.4.4 6 1.2M25 11c-2.4 0-4.4.4-6 1.2M25 15c-2.4 0-4.4.4-6 1.2M25 19c-2.4 0-4.4.4-6 1.2" stroke="#16305c" stroke-width="1.3" fill="none" stroke-linecap="round" opacity=".5"/><path d="M3 27.4c5.400-.4 9.600.2 13 2.400 3.400-2.200 7.600-2.800 13-2.400" stroke="#b8924a" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>',
+  en:'Why and how we pray: the minyan, the shul and the ḥazan, nusaḥ, the morning berakhot, Shema and the Amida, Birkat Kohanim, Taḥanun, Kaddish, Minḥa and Ma’ariv.',
+  he:'למה ואיך מתפללים: המניין, בית הכנסת והחזן, הנוסחים, ברכות השחר, קריאת שמע ועמידה, ברכת כהנים, תחנון, קדיש, מנחה וערבית.'},
  k:{heb:'כשרות',icon:'<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 15h20v7a5 5 0 0 1-5 5H11a5 5 0 0 1-5-5z" fill="#faf6ec"/><rect x="4" y="12.5" width="24" height="3" rx="1.5" fill="#b8924a"/><rect x="1.5" y="17" width="4.5" height="2.2" rx="1.1" fill="#faf6ec"/><rect x="26" y="17" width="4.5" height="2.2" rx="1.1" fill="#faf6ec"/><path d="M12 3.5c-1.6 2 1.6 3 0 5.3M16 2.5c-1.6 2 1.6 3 0 5.3M20 3.5c-1.6 2 1.6 3 0 5.3" stroke="#b8924a" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg>',
   en:'Terefot, blood and salting, insects, meat and milk, gentiles’ food and wine, dairy, tevilat kelim, kashering a kitchen, mixtures and the food industry.',
   he:'טריפות, דם ומליחה, שרצים, בשר בחלב, מאכלי גויים ויינם, חלב ומוצריו, טבילת כלים, הכשרת מטבח, תערובות ותעשיית המזון.'},
@@ -550,7 +560,7 @@ const CARD={
   en:'Adar and the four parshiyot, Amalek and Zakhor, Ta’anit Esther, reading the Megilla, mishlo’aḥ manot, gifts to the poor, the se’uda and drinking.',
   he:'אדר וארבע הפרשיות, עמלק ופרשת זכור, תענית אסתר, מקרא מגילה, משלוח מנות, מתנות לאביונים, הסעודה והמשתה.'}};
 function homeCards(){const L=lang;$('hlede').textContent=BT.home[L].lede;
- $('cards').innerHTML=['s','k','t','ch','pu'].map(id=>{const C=CARD[id],b=C.b||id,n=C.chs||numsOf(b),qs=n.reduce((a,c)=>a+BK[b][c].quiz.length,0),
+ $('cards').innerHTML=['s','p','k','t','ch','pu'].map(id=>{const C=CARD[id],b=C.b||id,n=C.chs||numsOf(b),qs=n.reduce((a,c)=>a+BK[b][c].quiz.length,0),
   r=L==='he'?HEB[n[0]]+'–'+HEB[n[n.length-1]]:n[0]+'–'+n[n.length-1],name=C.name?C.name[L]:BT[b][L].bk;
   return `<button class="card" data-b="${b}" data-c="${n[0]}"><span class="cicon">${C.icon}</span><span class="cname">${name}${L==='en'?`<span class="cheb" lang="he">${C.heb}</span>`:''}</span><span class="cmeta">${BT.home[L].chs(r,n.length,qs)}</span><span class="cdesc">${C[L]}</span><span class="cgo">${BT.home[L].open}</span></button>`;}).join('');}
 function goHome(){view='home';mixSet=null;q.value='';render();hash();window.scrollTo(0,0);}
@@ -559,7 +569,7 @@ $('back').addEventListener('click',goHome);$('home-btn').addEventListener('click
 document.querySelector('.hero h1').addEventListener('click',goHome);
 $('b-en').addEventListener('click',()=>{lang='en';render();hash();});
 $('b-he').addEventListener('click',()=>{lang='he';render();hash();});
-function route(){const h=location.hash||'',m=h.match(/^#(en|he)-([kzt]?)(\d+|mix)(-quiz)?$/);
+function route(){const h=location.hash||'',m=h.match(/^#(en|he)-([kztp]?)(\d+|mix)(-quiz)?$/);
  if(m){view='book';lang=m[1];setBook(m[2]||'s');if(m[3]==='mix'){mixSet=true;mode='quiz';}
   else if(CHX[m[3]]){ch=+m[3];mixSet=null;mode=m[4]?'quiz':'notes';}else{ch=NUMS[0];}}
  else{view='home';const l=h.match(/^#(en|he)$/);if(l)lang=l[1];}
