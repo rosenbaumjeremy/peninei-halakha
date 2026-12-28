@@ -43,8 +43,32 @@ P={1:("Fundamentals of Prayer","יסודות הלכות תפילה"),
 23:("End of Shaḥarit and Kaddish","סיום שחרית ודיני קדיש"),
 24:("Minḥa","תפילת מנחה"),
 25:("Ma'ariv","תפילת מעריב")}
+U={1:("The Meaning of Sukkot","חג הסוכות"),
+2:("Laws of the Sukka","הלכות סוכה"),
+3:("Dwelling in the Sukka","ישיבה בסוכה"),
+4:("The Four Species","ארבעת המינים"),
+5:("Taking the Lulav","נטילת לולב"),
+6:("Hoshana Rabba","הושענא רבה"),
+7:("Shemini Atzeret and Simḥat Torah","שמיני עצרת ושמחת תורה"),
+8:("Hak'hel","הקהל")}
+H={1:("The Meaning of Pesaḥ","משמעות החג"),
+2:("What Is Ḥametz","כללי איסור חמץ"),
+3:("Getting Rid of Ḥametz","מצוות השבתת חמץ"),
+4:("The Search for Ḥametz","בדיקת חמץ"),
+5:("Bitul and Bi'ur","ביטול חמץ וביעורו"),
+6:("Selling Ḥametz","מכירת חמץ"),
+7:("Ḥametz Mixtures","תערובת חמץ"),
+8:("Kosher for Pesaḥ","מהלכות כשרות לפסח"),
+9:("Kitniyot","קטניות"),
+10:("Principles of Kashering","כללי הגעלת כלים"),
+11:("Kashering the Kitchen","הכשרת המטבח"),
+12:("Matza","הלכות מצה"),
+13:("Erev Pesaḥ","ערב פסח"),
+14:("Erev Pesaḥ on Shabbat","ערב פסח שחל בשבת"),
+15:("The Haggada","ההגדה"),
+16:("Seder Night","ליל הסדר")}
 # book code, source folder, chapter titles, section-id prefix
-BOOKS=[('s','ch',T,''),('p','tefilla',P,'p'),('k','kashrut',K,'k'),('t','tahara',F,'t'),('z','zemanim',Z,'z')]
+BOOKS=[('s','ch',T,''),('p','tefilla',P,'p'),('u','sukkot',U,'u'),('h','pesach',H,'h'),('k','kashrut',K,'k'),('t','tahara',F,'t'),('z','zemanim',Z,'z')]
 def conv(path,pre):
     h=markdown.markdown(open(path,encoding='utf-8').read(),extensions=['tables','sane_lists'],tab_length=4)
     parts=[p for p in re.split(r'(?=<h2>)',h) if p.strip()]
@@ -60,7 +84,7 @@ for b,folder,titles,pre in BOOKS:
             chaps.append(f'<div class="chap" data-book="{b}" data-ch="{n}" data-lang="{l}" lang="{l}" dir="{"rtl" if l=="he" else "ltr"}" hidden><h3 class="ctag" hidden></h3>{conv(f"{d}/{folder}/{n}.{l}.md",f"{l}-{pre}{n}-")}</div>')
         data[b][n]={'t':{'en':titles[n][0],'he':titles[n][1]},'quiz':json.load(open(f'{d}/{folder}/{n}.quiz.json',encoding='utf-8'))}
 js=lambda b:json.dumps(data[b],ensure_ascii=False).replace('</','<\\/')
-t=open(f'{d}/template.html',encoding='utf-8').read().replace('{{CHAPTERS}}','\n'.join(chaps)).replace('{{DATAK}}',js('k')).replace('{{DATAZ}}',js('z')).replace('{{DATAT}}',js('t')).replace('{{DATAP}}',js('p')).replace('{{DATA}}',js('s'))
+t=open(f'{d}/template.html',encoding='utf-8').read().replace('{{CHAPTERS}}','\n'.join(chaps)).replace('{{DATAK}}',js('k')).replace('{{DATAZ}}',js('z')).replace('{{DATAT}}',js('t')).replace('{{DATAP}}',js('p')).replace('{{DATAU}}',js('u')).replace('{{DATAH}}',js('h')).replace('{{DATA}}',js('s'))
 open(f'{d}/index.html','w',encoding='utf-8').write(t)
 for b,_,_,_ in BOOKS: print(b, len(data[b]),'chapters,', sum(len(v['quiz']) for v in data[b].values()),'questions')
 print(len(t),'bytes')
