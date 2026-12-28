@@ -1,7 +1,205 @@
 [
-{"q": {"en": "When is eating matza an obligation from the Torah?", "he": "מתי אכילת מצה חובה מהתורה?"}, "o": [{"en": "All seven days", "he": "כל שבעת הימים"}, {"en": "On Seder night", "he": "בליל הסדר"}, {"en": "On Shabbat of Pesaḥ", "he": "בשבת של פסח"}, {"en": "Never today", "he": "אף פעם בימינו"}], "a": 1, "w": {"en": "Afterward it takes the place of bread, if you want it.", "he": "אחר כך היא באה במקום לחם, למי שרוצה."}},
-{"q": {"en": "Why must the water stand overnight?", "he": "מדוע המים עומדים לילה?"}, "o": [{"en": "So it's cool and slows rising", "he": "כדי שיהיו קרים ויעכבו החמצה"}, {"en": "So it's pure", "he": "כדי שיהיו טהורים"}, {"en": "To add flavor", "he": "כדי להוסיף טעם"}, {"en": "To measure it", "he": "כדי למדוד אותם"}], "a": 0, "w": {"en": "Warm water would make dough rise faster.", "he": "מים חמים מזרזים החמצה."}},
-{"q": {"en": "What's the main debate about machine matza at the Seder?", "he": "מהו עיקר הדיון על מצת מכונה בסדר?"}, "o": [{"en": "Whether it's made with intent for the mitzva", "he": "האם היא נעשית לשם מצווה"}, {"en": "Its shape", "he": "הצורה שלה"}, {"en": "Its price", "he": "המחיר שלה"}, {"en": "Its taste", "he": "הטעם שלה"}], "a": 0, "w": {"en": "Most say the operator's intent is enough.", "he": "לרוב הפוסקים די בכוונת המפעיל."}},
-{"q": {"en": "From when is ideal shemura matza guarded?", "he": "ממתי שומרים מצה שמורה מובחרת?"}, "o": [{"en": "From baking", "he": "מהאפייה"}, {"en": "From Purim", "he": "מפורים"}, {"en": "From sowing", "he": "מהזריעה"}, {"en": "From harvest", "he": "מהקצירה"}], "a": 3, "w": {"en": "Guarding from grinding is also valid.", "he": "גם שמירה מהטחינה כשרה."}},
-{"q": {"en": "You took matzot and refuse to pay the seller when asked. The mitzva?", "he": "לקחת מצות ואתה מסרב לשלם כשדורשים. מה דין המצווה?"}, "o": [{"en": "You are yotzei", "he": "יצאת"}, {"en": "Yotzei if you pay in a month", "he": "יצאת אם תשלם בעוד חודש"}, {"en": "Only the afikoman counts", "he": "רק האפיקומן מועיל"}, {"en": "You aren't yotzei", "he": "לא יצאת"}], "a": 3, "w": {"en": "The matza has to be yours.", "he": "המצה צריכה להיות שלך."}}
+ {
+  "q": {
+   "en": "When is eating matza an obligation from the Torah?",
+   "he": "מתי אכילת מצה חובה מהתורה?"
+  },
+  "o": [
+   {
+    "en": "On Seder night",
+    "he": "בליל ט\"ו בניסן"
+   },
+   {
+    "en": "All seven days",
+    "he": "בכל שבעת הימים"
+   },
+   {
+    "en": "On Shabbat of Pesaḥ",
+    "he": "בשבת שבפסח"
+   },
+   {
+    "en": "Never today",
+    "he": "אין חובה בזמן הזה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Afterward it takes the place of bread, if you want it.",
+   "he": "\"בערב תאכלו מצות\". בשאר הימים רשות, ויש אומרים שהאוכל מקיים מצווה."
+  }
+ },
+ {
+  "q": {
+   "en": "Why must the water stand overnight?",
+   "he": "לשם מה \"מים שלנו\"?"
+  },
+  "o": [
+   {
+    "en": "So it's pure",
+    "he": "שיהיו טהורים"
+   },
+   {
+    "en": "To add flavor",
+    "he": "להוסיף טעם"
+   },
+   {
+    "en": "To measure it",
+    "he": "כדי למדוד אותם"
+   },
+   {
+    "en": "So it's cool and slows rising",
+    "he": "שיהיו קרירים ולא יזרזו חימוץ"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Warm water would make dough rise faster.",
+   "he": "גם מי מעיין עלולים להתחמם מהקרקע."
+  }
+ },
+ {
+  "q": {
+   "en": "What's the main debate about machine matza at the Seder?",
+   "he": "על מה עיקר המחלוקת במצות מכונה לליל הסדר?"
+  },
+  "o": [
+   {
+    "en": "Its shape",
+    "he": "על צורתן"
+   },
+   {
+    "en": "Its price",
+    "he": "על מחירן"
+   },
+   {
+    "en": "Whether it's made with intent for the mitzva",
+    "he": "האם העשייה היא בכוונה לשם מצווה"
+   },
+   {
+    "en": "Its taste",
+    "he": "על טעמן"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Most say the operator's intent is enough.",
+   "he": "רוב הפוסקים: מי שמפעיל את המכונה מכוון."
+  }
+ },
+ {
+  "q": {
+   "en": "From when is ideal shemura matza guarded?",
+   "he": "ממתי נשמרת מצה שמורה מהודרת?"
+  },
+  "o": [
+   {
+    "en": "From baking",
+    "he": "משעת אפייה"
+   },
+   {
+    "en": "From harvest",
+    "he": "משעת קצירה"
+   },
+   {
+    "en": "From Purim",
+    "he": "מפורים"
+   },
+   {
+    "en": "From sowing",
+    "he": "משעת זריעה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Guarding from grinding is also valid.",
+   "he": "מן הדין די משעת טחינה, ובדוחק משעת לישה."
+  }
+ },
+ {
+  "q": {
+   "en": "You took matzot and refuse to pay the seller when asked. The mitzva?",
+   "he": "המוכר תובע את התשלום על המצות, והקונה דוחה אותו שוב ושוב. מה הדין?"
+  },
+  "o": [
+   {
+    "en": "You aren't yotzei",
+    "he": "אינו יוצא בהן ידי חובה"
+   },
+   {
+    "en": "You are yotzei",
+    "he": "יוצא בהן"
+   },
+   {
+    "en": "Yotzei if you pay in a month",
+    "he": "יוצא אם ישלם אחרי החג"
+   },
+   {
+    "en": "Only the afikoman counts",
+    "he": "יוצא רק באפיקומן"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The matza has to be yours.",
+   "he": "אין הן שלו."
+  }
+ },
+ {
+  "q": {
+   "en": "Your box says \"not shemura,\" guarded from grinding only. Can you use it at the Seder?",
+   "he": "על הקופסה כתוב \"לא שמורה\", והמצה נשמרה מטחינה. אפשר לצאת בה בסדר?"
+  },
+  "o": [
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Only for the afikoman",
+    "he": "רק לאפיקומן"
+   },
+   {
+    "en": "Only for children",
+    "he": "רק לקטנים"
+   },
+   {
+    "en": "Yes, by law it's enough",
+    "he": "כן, מן הדין די בכך"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "The custom is to be mehader with shemura from harvest.",
+   "he": "נוהגים להדר בשמורה משעת קצירה."
+  }
+ },
+ {
+  "q": {
+   "en": "Who may harvest and grind the wheat for the mitzva's matza?",
+   "he": "מי רשאי לקצור ולטחון את החיטים למצת מצווה?"
+  },
+  "o": [
+   {
+    "en": "Only adult Jews",
+    "he": "רק יהודים מבוגרים"
+   },
+   {
+    "en": "Only a rabbi",
+    "he": "רק רב"
+   },
+   {
+    "en": "Even a non-Jew, with a Jew supervising",
+    "he": "גם גוי, כשיהודי משגיח"
+   },
+   {
+    "en": "Only the one who will eat it",
+    "he": "רק מי שיאכל אותה"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Kneading and baking are stricter: by Jews, with intent for the mitzva.",
+   "he": "הלישה והאפייה חמורות יותר: בידי יהודים, לשם מצווה."
+  }
+ }
 ]

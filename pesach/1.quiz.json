@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Why is ḥametz fine all year but not on Pesaḥ?", "he": "מדוע חמץ טוב כל השנה ולא בפסח?"}, "o": [{"en": "It is less healthy in spring", "he": "הוא פחות בריא באביב"}, {"en": "Flour was rare then", "he": "הקמח היה נדיר אז"}, {"en": "It was the food of kings", "he": "הוא היה מאכל מלכים"}, {"en": "On Pesaḥ we deal with the roots of faith, not human creation", "he": "בפסח עוסקים בשורשי האמונה ולא ביצירת האדם"}], "a": 3, "w": {"en": "The rest of the year, developing the world is our job.", "he": "בשאר השנה פיתוח העולם הוא תפקידנו."}},
-{"q": {"en": "What did our slavery teach us?", "he": "מה לימד אותנו השעבוד?"}, "o": [{"en": "To avoid work", "he": "להתרחק מעבודה"}, {"en": "To distrust everyone", "he": "לחשוד בכולם"}, {"en": "To care for the stranger", "he": "לדאוג לגר"}, {"en": "To hate Egypt forever", "he": "לשנוא את מצרים לעולם"}], "a": 2, "w": {"en": "The Torah often recalls it when speaking of how to treat others.", "he": "התורה מזכירה זאת לא פעם בדיני בין אדם לחברו."}},
-{"q": {"en": "When should one start learning the laws of Pesaḥ?", "he": "מתי מתחילים ללמוד הלכות פסח?"}, "o": [{"en": "The night before", "he": "בליל בדיקת חמץ"}, {"en": "On Rosh Ḥodesh Nisan", "he": "בראש חודש ניסן"}, {"en": "Thirty days before", "he": "שלושים יום לפני"}, {"en": "After Ḥanuka", "he": "אחרי חנוכה"}], "a": 2, "w": {"en": "That is, from Purim.", "he": "כלומר מפורים."}},
-{"q": {"en": "What does matza express?", "he": "מה מבטאת המצה?"}, "o": [{"en": "Wealth", "he": "עושר"}, {"en": "Humble faith", "he": "אמונה מתוך ענווה"}, {"en": "Speed in cooking", "he": "מהירות בבישול"}, {"en": "Mourning", "he": "אבלות"}], "a": 1, "w": {"en": "It stays as it was, with nothing puffed up.", "he": "היא נשארת כמות שהיא, בלי להתנפח."}},
-{"q": {"en": "What was new about Israel's freedom?", "he": "מה היה חדש בחירותם של ישראל?"}, "o": [{"en": "They won a war", "he": "הם ניצחו במלחמה"}, {"en": "They didn't enslave others in return", "he": "הם לא שעבדו אחרים בתמורה"}, {"en": "They chose a king", "he": "הם בחרו מלך"}, {"en": "They stayed in Egypt", "he": "הם נשארו במצרים"}], "a": 1, "w": {"en": "Freedom became a moral value, not just a victory.", "he": "החירות נעשתה ערך מוסרי ולא רק ניצחון."}}
+ {
+  "q": {
+   "en": "Why is ḥametz fine all year but not on Pesaḥ?",
+   "he": "מדוע החמץ רצוי כל השנה ואסור בפסח?"
+  },
+  "o": [
+   {
+    "en": "It is less healthy in spring",
+    "he": "בפסח החמץ מזיק לבריאות"
+   },
+   {
+    "en": "On Pesaḥ we deal with the roots of faith, not human creation",
+    "he": "בפסח עוסקים בשורשי האמונה, ובהם אין לאדם חלק ביצירה"
+   },
+   {
+    "en": "Flour was rare then",
+    "he": "באביב לא היה די קמח"
+   },
+   {
+    "en": "It was the food of kings",
+    "he": "החמץ היה מאכל מלכים"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The rest of the year, developing the world is our job.",
+   "he": "כל השנה האדם משכלל את הענפים, וזה תפקידו; השורשים הם בריאה אלוקית."
+  }
+ },
+ {
+  "q": {
+   "en": "What did our slavery teach us?",
+   "he": "מה לימד השעבוד במצרים את ישראל?"
+  },
+  "o": [
+   {
+    "en": "To care for the stranger",
+    "he": "להכיר את נפש הגר והחלש"
+   },
+   {
+    "en": "To avoid work",
+    "he": "להתרחק מעבודה קשה"
+   },
+   {
+    "en": "To distrust everyone",
+    "he": "לחשוד בכל אומה"
+   },
+   {
+    "en": "To hate Egypt forever",
+    "he": "לשנוא את מצרים לעולם"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The Torah often recalls it when speaking of how to treat others.",
+   "he": "\"ואתם ידעתם את נפש הגר, כי גרים הייתם\"."
+  }
+ },
+ {
+  "q": {
+   "en": "When should one start learning the laws of Pesaḥ?",
+   "he": "ממתי ראוי לקבוע לימוד בהלכות פסח?"
+  },
+  "o": [
+   {
+    "en": "The night before",
+    "he": "מליל בדיקת חמץ"
+   },
+   {
+    "en": "On Rosh Ḥodesh Nisan",
+    "he": "מראש חודש ניסן"
+   },
+   {
+    "en": "After Ḥanuka",
+    "he": "מיד אחרי חנוכה"
+   },
+   {
+    "en": "Thirty days before",
+    "he": "שלושים יום קודם, מפורים"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "That is, from Purim.",
+   "he": "משה רבנו ביאר בפסח ראשון את דיני פסח שני, שלושים יום לפניו."
+  }
+ },
+ {
+  "q": {
+   "en": "What does matza express?",
+   "he": "מה מבטאת המצה?"
+  },
+  "o": [
+   {
+    "en": "Wealth",
+    "he": "עושר"
+   },
+   {
+    "en": "Speed in cooking",
+    "he": "זריזות בבישול"
+   },
+   {
+    "en": "Humble faith",
+    "he": "ענווה כלפי שמיים, ואמונה"
+   },
+   {
+    "en": "Mourning",
+    "he": "אבלות"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "It stays as it was, with nothing puffed up.",
+   "he": "בזוהר היא נקראת לחם האמונה."
+  }
+ },
+ {
+  "q": {
+   "en": "What was new about Israel's freedom?",
+   "he": "מה היה חדש ביציאה לחירות של ישראל?"
+  },
+  "o": [
+   {
+    "en": "They won a war",
+    "he": "הם ניצחו בקרב"
+   },
+   {
+    "en": "They didn't enslave others in return",
+    "he": "הם לא שעבדו את משעבדיהם"
+   },
+   {
+    "en": "They chose a king",
+    "he": "הם מינו מלך"
+   },
+   {
+    "en": "They stayed in Egypt",
+    "he": "הם נשארו לגור במצרים"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Freedom became a moral value, not just a victory.",
+   "he": "כך התגלתה לראשונה חירות האדם כערך מוסרי."
+  }
+ },
+ {
+  "q": {
+   "en": "Why did the Exodus and the giving of the Torah come with open miracles?",
+   "he": "מדוע יציאת מצרים ומתן תורה היו בניסים גלויים?"
+  },
+  "o": [
+   {
+    "en": "To show that the roots of faith aren't human-made",
+    "he": "להודיע ששורשי האמונה אינם מעשה אדם"
+   },
+   {
+    "en": "To frighten Israel",
+    "he": "כדי להפחיד את ישראל"
+   },
+   {
+    "en": "Because there was no other way out",
+    "he": "מפני שלא הייתה דרך אחרת לצאת"
+   },
+   {
+    "en": "To teach science",
+    "he": "כדי ללמד על הטבע"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "We take in the foundations of faith; we don't invent them.",
+   "he": "את יסודות האמונה אנו קולטים ולא ממציאים."
+  }
+ },
+ {
+  "q": {
+   "en": "In R. Tzvi Yehuda Kook's reading, what does \"one who belittles the festivals\" lack?",
+   "he": "לפי הרב צבי יהודה קוק, מה חסר ל\"מבזה את המועדות\"?"
+  },
+  "o": [
+   {
+    "en": "Good deeds",
+    "he": "מעשים טובים"
+   },
+   {
+    "en": "Respect for tradition",
+    "he": "כבוד למסורת"
+   },
+   {
+    "en": "Knowledge of the laws",
+    "he": "ידיעת ההלכות"
+   },
+   {
+    "en": "The recognition that Hashem commanded them",
+    "he": "ההכרה שה' הוא שציווה עליהם"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "He may keep the Seder with great care, but as a human creation only.",
+   "he": "ייתכן שהוא מדקדק בסדר מאוד, אבל רואה בו יצירה אנושית בלבד."
+  }
+ }
 ]

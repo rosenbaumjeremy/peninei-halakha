@@ -1,8 +1,234 @@
 [
-{"q": {"en": "You forgot to lean when eating the first matza. What now?", "he": "שכחת להסב באכילת המצה הראשונה. מה עושים?"}, "o": [{"en": "Nothing", "he": "כלום"}, {"en": "Eat another kezayit leaning", "he": "אוכלים כזית נוסף בהסבה"}, {"en": "Start the Seder over", "he": "מתחילים את הסדר מחדש"}, {"en": "Drink another cup", "he": "שותים עוד כוס"}], "a": 1, "w": {"en": "No new berakha is said.", "he": "אין מברכים שוב."}},
-{"q": {"en": "What may be eaten after the afikoman?", "he": "מה מותר לאכול אחרי האפיקומן?"}, "o": [{"en": "Nothing", "he": "כלום"}, {"en": "Fruit", "he": "פירות"}, {"en": "Sweets", "he": "ממתקים"}, {"en": "Another course", "he": "מנה נוספת"}], "a": 0, "w": {"en": "Its taste should stay with us. Water is fine.", "he": "שיישאר טעמו בפה. מים מותרים."}},
-{"q": {"en": "Why break the middle matza?", "he": "מדוע בוצעים את המצה האמצעית?"}, "o": [{"en": "A poor person eats from a piece", "he": "דרכו של עני בפרוסה"}, {"en": "To share with guests", "he": "כדי לחלק לאורחים"}, {"en": "To check it's baked", "he": "כדי לבדוק שהיא אפויה"}, {"en": "To make crumbs", "he": "כדי לעשות פירורים"}], "a": 0, "w": {"en": "The larger part is kept for the afikoman.", "he": "את החלק הגדול שומרים לאפיקומן."}},
-{"q": {"en": "You drink all four cups one after another. Did it work?", "he": "שתית את ארבע הכוסות בזו אחר זו. יצאת?"}, "o": [{"en": "Yes", "he": "כן"}, {"en": "Yes, if standing", "he": "כן, אם עמדת"}, {"en": "Only with red wine", "he": "רק ביין אדום"}, {"en": "No, it's like one cup", "he": "לא, זה ככוס אחת"}], "a": 3, "w": {"en": "Each belongs to its own part of the night.", "he": "כל אחת שייכת לחלק אחר של הלילה."}},
-{"q": {"en": "Is modern lettuce valid for maror even if it isn't bitter?", "he": "האם חסה כשרה למרור גם אם אינה מרה?"}, "o": [{"en": "No", "he": "לא"}, {"en": "Only with horseradish", "he": "רק עם חזרת חריפה"}, {"en": "Only the stem", "he": "רק הקלח"}, {"en": "Yes", "he": "כן"}], "a": 3, "w": {"en": "It turns bitter as it grows, like the slavery. Check it for bugs.", "he": "היא נעשית מרה בהמשך, כמו השעבוד. בודקים מחרקים."}},
-{"q": {"en": "By when should the afikoman ideally be eaten?", "he": "עד מתי ראוי לאכול את האפיקומן?"}, "o": [{"en": "Dawn", "he": "עלות השחר"}, {"en": "One hour after the meal", "he": "שעה אחרי הסעודה"}, {"en": "Midnight", "he": "חצות"}, {"en": "Any time", "he": "בכל זמן"}], "a": 2, "w": {"en": "Matza and maror certainly need to be eaten by then.", "he": "מצה ומרור ודאי צריך לאכול עד אז."}}
+ {
+  "q": {
+   "en": "You forgot to lean when eating the first matza. What now?",
+   "he": "אכלת את כזית המצה הראשון בלי להסב. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Eat another kezayit leaning",
+    "he": "אוכלים כזית נוסף בהסבה"
+   },
+   {
+    "en": "Nothing",
+    "he": "כלום"
+   },
+   {
+    "en": "Start the Seder over",
+    "he": "מתחילים את הסדר מחדש"
+   },
+   {
+    "en": "Drink another cup",
+    "he": "שותים עוד כוס"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "No new berakha is said.",
+   "he": "בלי לברך שוב \"על אכילת מצה\". נשים ששכחו אינן צריכות לחזור."
+  }
+ },
+ {
+  "q": {
+   "en": "What may be eaten after the afikoman?",
+   "he": "מה מותר לאכול אחרי האפיקומן?"
+  },
+  "o": [
+   {
+    "en": "Fruit",
+    "he": "פירות"
+   },
+   {
+    "en": "Sweets",
+    "he": "ממתקים"
+   },
+   {
+    "en": "Another course",
+    "he": "מנה נוספת"
+   },
+   {
+    "en": "Nothing",
+    "he": "שום דבר"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Its taste should stay with us. Water is fine.",
+   "he": "שיישאר טעם המצה בפה. מים מותרים."
+  }
+ },
+ {
+  "q": {
+   "en": "Why break the middle matza?",
+   "he": "מדוע חוצים את המצה האמצעית?"
+  },
+  "o": [
+   {
+    "en": "To share with guests",
+    "he": "כדי לחלק לאורחים"
+   },
+   {
+    "en": "To check it's baked",
+    "he": "כדי לבדוק שנאפתה"
+   },
+   {
+    "en": "A poor person eats from a piece",
+    "he": "דרכו של עני בפרוסה"
+   },
+   {
+    "en": "To make crumbs",
+    "he": "כדי לעשות פירורים"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "The larger part is kept for the afikoman.",
+   "he": "\"לחם עוני\". החלק הגדול נשמר לאפיקומן."
+  }
+ },
+ {
+  "q": {
+   "en": "You drink all four cups one after another. Did it work?",
+   "he": "אדם שתה את ארבע הכוסות ברצף. האם יצא?"
+  },
+  "o": [
+   {
+    "en": "Yes",
+    "he": "כן"
+   },
+   {
+    "en": "No, it's like one cup",
+    "he": "לא, זה ככוס אחת"
+   },
+   {
+    "en": "Yes, if standing",
+    "he": "כן, אם עמד"
+   },
+   {
+    "en": "Only with red wine",
+    "he": "רק ביין אדום"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Each belongs to its own part of the night.",
+   "he": "כל כוס שייכת לחלק אחר בהגדה."
+  }
+ },
+ {
+  "q": {
+   "en": "Is modern lettuce valid for maror even if it isn't bitter?",
+   "he": "האם יוצאים בחסה שאינה מרה?"
+  },
+  "o": [
+   {
+    "en": "Yes",
+    "he": "כן, והיא אף המהודרת"
+   },
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Only with horseradish",
+    "he": "רק עם חריין"
+   },
+   {
+    "en": "Only the stem",
+    "he": "רק בקלח"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "It turns bitter as it grows, like the slavery. Check it for bugs.",
+   "he": "כמו השעבוד: תחילתו רכה וסופו מר. צריך לבדוק מתולעים."
+  }
+ },
+ {
+  "q": {
+   "en": "By when should the afikoman ideally be eaten?",
+   "he": "עד מתי ראוי לאכול את האפיקומן?"
+  },
+  "o": [
+   {
+    "en": "Dawn",
+    "he": "עד עלות השחר"
+   },
+   {
+    "en": "One hour after the meal",
+    "he": "עד שעה אחרי הסעודה"
+   },
+   {
+    "en": "Any time",
+    "he": "בכל זמן"
+   },
+   {
+    "en": "Midnight",
+    "he": "עד חצות"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Matza and maror certainly need to be eaten by then.",
+   "he": "יש תלמידי חכמים שהקלו בו. אבל כזית המצה והמרור – חובה לפני חצות."
+  }
+ },
+ {
+  "q": {
+   "en": "An Ashkenazi forgot to lean for the third cup. What should he do?",
+   "he": "אשכנזי שכח להסב בכוס השלישית. מה יעשה?"
+  },
+  "o": [
+   {
+    "en": "Drink another, leaning",
+    "he": "ישתה כוס נוספת בהסבה"
+   },
+   {
+    "en": "Start Birkat Ha-mazon again",
+    "he": "יחזור על ברכת המזון"
+   },
+   {
+    "en": "Nothing; he relies on the view that leaning isn't needed today",
+    "he": "כלום; סומך על הדעה שהיום אין חובה להסב"
+   },
+   {
+    "en": "Drink two more",
+    "he": "ישתה עוד שתיים"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Another cup would look like adding to the four; only the second is repeated. Shulḥan Arukh: repeat.",
+   "he": "כוס נוספת נראית כתוספת על הארבע; רק על השנייה חוזרים. לשולחן ערוך – חוזר."
+  }
+ },
+ {
+  "q": {
+   "en": "What does Eliyahu's cup stand for?",
+   "he": "כנגד מה כוסו של אליהו?"
+  },
+  "o": [
+   {
+    "en": "The plague of the firstborn",
+    "he": "מכת בכורות"
+   },
+   {
+    "en": "\"I will bring you to the Land\"",
+    "he": "\"והבאתי אתכם אל הארץ\""
+   },
+   {
+    "en": "The giving of the Torah",
+    "he": "מתן תורה"
+   },
+   {
+    "en": "The splitting of the sea",
+    "he": "קריעת ים סוף"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "It's doubtful whether to drink a fifth cup, so we pour and wait for Eliyahu.",
+   "he": "יש ספק אם לשתות כוס חמישית, ולכן מוזגים וממתינים לאליהו."
+  }
+ }
 ]

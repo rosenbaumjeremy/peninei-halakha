@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Why hold the etrog upside down at first?", "he": "מדוע אוחזים תחילה את האתרוג הפוך?"}, "o": [{"en": "To protect the pitam", "he": "כדי להגן על הפיטם"}, {"en": "As a sign of humility", "he": "לסימן ענווה"}, {"en": "To smell it", "he": "כדי להריח אותו"}, {"en": "So the berakha comes before the mitzva is done", "he": "כדי שהברכה תהיה לפני קיום המצווה"}], "a": 3, "w": {"en": "Held the wrong way up, you aren't yet yotzei.", "he": "כשהוא הפוך עדיין לא יצאת."}},
-{"q": {"en": "The first day of Sukkot is Shabbat. Do we take the lulav?", "he": "היום הראשון חל בשבת. נוטלים לולב?"}, "o": [{"en": "Yes, at home", "he": "כן, בבית"}, {"en": "Yes, in Israel only", "he": "כן, רק בארץ"}, {"en": "No", "he": "לא"}, {"en": "Yes, without a berakha", "he": "כן, בלי ברכה"}], "a": 2, "w": {"en": "In case someone carries it outside.", "he": "שמא יעבירנו ברשות הרבים."}},
-{"q": {"en": "Which isn't bundled with the others?", "he": "מה אינו נאגד עם השאר?"}, "o": [{"en": "The hadas", "he": "ההדס"}, {"en": "The arava", "he": "הערבה"}, {"en": "The etrog", "he": "האתרוג"}, {"en": "The lulav", "he": "הלולב"}], "a": 2, "w": {"en": "The verse lists it apart.", "he": "הפסוק מונה אותו בנפרד."}},
-{"q": {"en": "When in Hallel do we shake?", "he": "מתי מנענעים בהלל?"}, "o": [{"en": "At every verse", "he": "בכל פסוק"}, {"en": "At Hodu and Ana Hashem Hoshi'a Na", "he": "בהודו ובאנא ה' הושיעה נא"}, {"en": "Only at the end", "he": "רק בסוף"}, {"en": "At Barukh Ha-ba", "he": "בברוך הבא"}], "a": 1, "w": {"en": "Besides the shaking right after the berakha.", "he": "מלבד הנענוע שמיד אחרי הברכה."}},
-{"q": {"en": "May you smell the etrog during Sukkot, when not doing the mitzva?", "he": "מותר להריח את האתרוג בסוכות, שלא בשעת המצווה?"}, "o": [{"en": "No, never", "he": "לא, לעולם"}, {"en": "Yes, with a berakha", "he": "כן, בברכה"}, {"en": "Only on Shabbat", "he": "רק בשבת"}, {"en": "Only after it's invalid", "he": "רק אחרי שנפסל"}], "a": 1, "w": {"en": "Its main use is food, so only eating is off-limits. The hadas is the reverse.", "he": "עיקרו לאכילה, ולכן רק היא נאסרה. בהדס הדין הפוך."}}
+ {
+  "q": {
+   "en": "Why hold the etrog upside down at first?",
+   "he": "מדוע אוחזים את האתרוג הפוך בשעת הברכה?"
+  },
+  "o": [
+   {
+    "en": "To protect the pitam",
+    "he": "כדי להגן על הפיטם"
+   },
+   {
+    "en": "So the berakha comes before the mitzva is done",
+    "he": "כדי שהברכה תקדם לקיום המצווה"
+   },
+   {
+    "en": "As a sign of humility",
+    "he": "לסימן ענווה"
+   },
+   {
+    "en": "To smell it",
+    "he": "כדי להריח בו"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Held the wrong way up, you aren't yet yotzei.",
+   "he": "כל זמן שאינו כדרך גדילתו לא יצא; מיד אחרי הברכה הופכים אותו."
+  }
+ },
+ {
+  "q": {
+   "en": "The first day of Sukkot is Shabbat. Do we take the lulav?",
+   "he": "היום הראשון של סוכות חל בשבת. האם נוטלים בו לולב?"
+  },
+  "o": [
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Yes, at home",
+    "he": "כן, אבל בבית"
+   },
+   {
+    "en": "Yes, in Israel only",
+    "he": "כן, אבל רק בארץ ישראל"
+   },
+   {
+    "en": "Yes, without a berakha",
+    "he": "כן, אבל בלי ברכה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "In case someone carries it outside.",
+   "he": "גזרו חכמים שמא יטלטלוהו ברשות הרבים."
+  }
+ },
+ {
+  "q": {
+   "en": "Which isn't bundled with the others?",
+   "he": "איזה מהמינים אינו נאגד עם האחרים?"
+  },
+  "o": [
+   {
+    "en": "The hadas",
+    "he": "ההדס"
+   },
+   {
+    "en": "The arava",
+    "he": "הערבה"
+   },
+   {
+    "en": "The lulav",
+    "he": "הלולב"
+   },
+   {
+    "en": "The etrog",
+    "he": "האתרוג"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "The verse lists it apart.",
+   "he": "בפסוק ו' החיבור מחברת רק את שלושת האחרים."
+  }
+ },
+ {
+  "q": {
+   "en": "When in Hallel do we shake?",
+   "he": "באילו פסוקים בהלל מנענעים?"
+  },
+  "o": [
+   {
+    "en": "At every verse",
+    "he": "בכל פסוק ופסוק"
+   },
+   {
+    "en": "Only at the end",
+    "he": "רק בסיום ההלל"
+   },
+   {
+    "en": "At Hodu and Ana Hashem Hoshi'a Na",
+    "he": "ב\"הודו לה'\" וב\"אנא ה' הושיעה נא\""
+   },
+   {
+    "en": "At Barukh Ha-ba",
+    "he": "ב\"ברוך הבא\""
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Besides the shaking right after the berakha.",
+   "he": "זאת מלבד הנענוע שאחרי הברכה."
+  }
+ },
+ {
+  "q": {
+   "en": "May you smell the etrog during Sukkot, when not doing the mitzva?",
+   "he": "האם מותר בחג להריח באתרוג, שלא בשעת המצווה?"
+  },
+  "o": [
+   {
+    "en": "No, never",
+    "he": "לא, בשום אופן"
+   },
+   {
+    "en": "Yes, with a berakha",
+    "he": "כן, ומברכים על הריח"
+   },
+   {
+    "en": "Only on Shabbat",
+    "he": "רק בשבת"
+   },
+   {
+    "en": "Only after it's invalid",
+    "he": "רק אם נפסל"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Its main use is food, so only eating is off-limits. The hadas is the reverse.",
+   "he": "האתרוג עומד לאכילה, ורק ממנה הוקצה. ההדס עומד לריח, ולכן אסור להריח בו."
+  }
+ },
+ {
+  "q": {
+   "en": "You must leave for a trip before sunrise. When can you take the lulav?",
+   "he": "אתה חייב לצאת לדרך לפני הנץ. ממתי אפשר ליטול לולב?"
+  },
+  "o": [
+   {
+    "en": "From dawn, with a berakha",
+    "he": "מעלות השחר, בברכה"
+   },
+   {
+    "en": "From midnight",
+    "he": "מחצות הלילה"
+   },
+   {
+    "en": "Not at all that day",
+    "he": "אין אפשרות באותו יום"
+   },
+   {
+    "en": "The evening before",
+    "he": "בערב הקודם"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Sunrise is only the ideal starting time.",
+   "he": "הנץ הוא הזמן שלכתחילה."
+  }
+ },
+ {
+  "q": {
+   "en": "On Yom Tov, what may you do with the lulav's water?",
+   "he": "ביום טוב, מה מותר לעשות במים של הלולב?"
+  },
+  "o": [
+   {
+    "en": "Pour it out and refill",
+    "he": "לשפוך ולמלא מחדש"
+   },
+   {
+    "en": "Fill a new vase",
+    "he": "למלא כלי חדש"
+   },
+   {
+    "en": "Nothing at all",
+    "he": "שום דבר"
+   },
+   {
+    "en": "Put the lulav back and add water",
+    "he": "להחזיר את הלולב ולהוסיף מים"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Changing the water is extra work that looks like fixing; on Ḥol Ha-mo'ed it's fine.",
+   "he": "החלפה היא טרחה שנראית כתיקון; בחול המועד מותר."
+  }
+ }
 ]

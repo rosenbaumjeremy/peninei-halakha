@@ -1,7 +1,205 @@
 [
-{"q": {"en": "When erev Pesaḥ is Shabbat, when is the search?", "he": "כשערב פסח בשבת, מתי בודקים?"}, "o": [{"en": "Friday night", "he": "בליל שבת"}, {"en": "Thursday night", "he": "בליל שישי"}, {"en": "Saturday night", "he": "במוצאי שבת"}, {"en": "Wednesday night", "he": "בליל חמישי"}], "a": 1, "w": {"en": "Ḥametz can't be searched for or burned on Shabbat.", "he": "אי אפשר לבדוק ולשרוף בשבת."}},
-{"q": {"en": "What do you do with leftover crumbs on that Shabbat?", "he": "מה עושים בפירורים שנשארו באותה שבת?"}, "o": [{"en": "Flush them down", "he": "מורידים באסלה"}, {"en": "Burn them", "he": "שורפים"}, {"en": "Sell them", "he": "מוכרים"}, {"en": "Keep them for Sunday", "he": "שומרים ליום ראשון"}], "a": 0, "w": {"en": "Then nullify, before the fifth hour ends.", "he": "ואז מבטלים, לפני סוף השעה החמישית."}},
-{"q": {"en": "Why not simply eat matza at that Shabbat's meals?", "he": "מדוע לא פשוט לאכול מצה בסעודות אותה שבת?"}, "o": [{"en": "Matza is forbidden on erev Pesaḥ", "he": "מצה אסורה בערב פסח"}, {"en": "Matza isn't bread", "he": "מצה אינה לחם"}, {"en": "It's too dry", "he": "היא יבשה מדי"}, {"en": "It needs havdala", "he": "היא צריכה הבדלה"}], "a": 0, "w": {"en": "So bread is eaten early, and with care.", "he": "לכן אוכלים לחם מוקדם ובזהירות."}},
-{"q": {"en": "What can serve as the third meal?", "he": "מה יכול לשמש סעודה שלישית?"}, "o": [{"en": "Bread", "he": "לחם"}, {"en": "Dry matza", "he": "מצה יבשה"}, {"en": "Nothing, skip it", "he": "כלום, מוותרים"}, {"en": "Meat, fish or fruit", "he": "בשר, דגים או פירות"}], "a": 3, "w": {"en": "Keep it light, so you're hungry at night.", "he": "אוכלים מעט, כדי להיות רעבים בלילה."}},
-{"q": {"en": "When do you set the Seder table that year?", "he": "מתי עורכים את שולחן הסדר באותה שנה?"}, "o": [{"en": "Shabbat afternoon", "he": "בשבת אחר הצהריים"}, {"en": "During the third meal", "he": "בסעודה שלישית"}, {"en": "Friday, uncovered", "he": "ביום שישי, גלוי"}, {"en": "After Shabbat ends", "he": "אחרי צאת השבת"}], "a": 3, "w": {"en": "One may not prepare on Shabbat for Yom Tov.", "he": "אין מכינים משבת ליום טוב."}}
+ {
+  "q": {
+   "en": "When erev Pesaḥ is Shabbat, when is the search?",
+   "he": "ערב פסח חל בשבת. מתי בודקים חמץ?"
+  },
+  "o": [
+   {
+    "en": "Friday night",
+    "he": "בליל שבת"
+   },
+   {
+    "en": "Saturday night",
+    "he": "במוצאי שבת"
+   },
+   {
+    "en": "Thursday night",
+    "he": "בליל שישי, ליל י\"ג בניסן"
+   },
+   {
+    "en": "Wednesday night",
+    "he": "בליל חמישי"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Ḥametz can't be searched for or burned on Shabbat.",
+   "he": "בברכה, ואחריה מבטלים כרגיל."
+  }
+ },
+ {
+  "q": {
+   "en": "What do you do with leftover crumbs on that Shabbat?",
+   "he": "מה עושים בשיירי החמץ אחרי הסעודה השנייה?"
+  },
+  "o": [
+   {
+    "en": "Burn them",
+    "he": "שורפים"
+   },
+   {
+    "en": "Flush them down",
+    "he": "מורידים באסלה"
+   },
+   {
+    "en": "Sell them",
+    "he": "מוכרים"
+   },
+   {
+    "en": "Keep them for Sunday",
+    "he": "שומרים ליום ראשון"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Then nullify, before the fifth hour ends.",
+   "he": "אין שורפים בשבת. אחר כך מבטלים, לפני סוף השעה החמישית."
+  }
+ },
+ {
+  "q": {
+   "en": "Why not simply eat matza at that Shabbat's meals?",
+   "he": "מדוע לא אוכלים באותה שבת מצה במקום לחם?"
+  },
+  "o": [
+   {
+    "en": "Matza is forbidden on erev Pesaḥ",
+    "he": "מצה אסורה בערב פסח"
+   },
+   {
+    "en": "Matza isn't bread",
+    "he": "מצה אינה לחם"
+   },
+   {
+    "en": "It's too dry",
+    "he": "היא יבשה מדי"
+   },
+   {
+    "en": "It needs havdala",
+    "he": "היא צריכה הבדלה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "So bread is eaten early, and with care.",
+   "he": "שתהיה חביבה בשעת מצוותה; לכן משאירים לחם לשתי סעודות."
+  }
+ },
+ {
+  "q": {
+   "en": "What can serve as the third meal?",
+   "he": "במה יוצאים ידי סעודה שלישית?"
+  },
+  "o": [
+   {
+    "en": "Bread",
+    "he": "בלחם"
+   },
+   {
+    "en": "Dry matza",
+    "he": "במצה יבשה"
+   },
+   {
+    "en": "Nothing, skip it",
+    "he": "מוותרים עליה"
+   },
+   {
+    "en": "Meat, fish or fruit",
+    "he": "בבשר, בדגים או בפירות"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Keep it light, so you're hungry at night.",
+   "he": "גם קציצות מבושלות מקמח מצה מותרות. לא מרבים, כדי להגיע רעבים."
+  }
+ },
+ {
+  "q": {
+   "en": "When do you set the Seder table that year?",
+   "he": "מתי עורכים את שולחן הסדר בשנה כזו?"
+  },
+  "o": [
+   {
+    "en": "Shabbat afternoon",
+    "he": "בשבת אחר הצהריים"
+   },
+   {
+    "en": "During the third meal",
+    "he": "בזמן סעודה שלישית"
+   },
+   {
+    "en": "After Shabbat ends",
+    "he": "אחרי צאת השבת"
+   },
+   {
+    "en": "Friday, uncovered",
+    "he": "אין עורכים שולחן"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "One may not prepare on Shabbat for Yom Tov.",
+   "he": "אין מכינים משבת ליום טוב."
+  }
+ },
+ {
+  "q": {
+   "en": "Why burn on Friday before the sixth hour, though ḥametz is allowed all day?",
+   "he": "מדוע שורפים בשישי לפני השעה השישית, אף שהחמץ מותר כל היום?"
+  },
+  "o": [
+   {
+    "en": "Because Shabbat comes in early",
+    "he": "מפני ששבת נכנסת מוקדם"
+   },
+   {
+    "en": "So people won't make a mistake in other years",
+    "he": "כדי שלא יטעו בשנים אחרות"
+   },
+   {
+    "en": "The fire has to die down",
+    "he": "האש צריכה לכבות"
+   },
+   {
+    "en": "It's forbidden to own it on Friday",
+    "he": "אסור להחזיק בו ביום שישי"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "And you keep bread for two Shabbat meals.",
+   "he": "ומשאירים לחם לשתי סעודות השבת."
+  }
+ },
+ {
+  "q": {
+   "en": "You forgot to prepare candlesticks for Yom Tov. What's allowed?",
+   "he": "שכחת להכין פמוטים ליום טוב. מה מותר?"
+  },
+  "o": [
+   {
+    "en": "Put the candle in without melting it",
+    "he": "לתקוע את הנר בלי להדביק"
+   },
+   {
+    "en": "Melt the bottom a little",
+    "he": "להמיס מעט את התחתית"
+   },
+   {
+    "en": "Light nothing",
+    "he": "לא להדליק"
+   },
+   {
+    "en": "Shave the candle with a knife",
+    "he": "לגלף את הנר בסכין"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Sticking a candle is forbidden on Yom Tov.",
+   "he": "הדבקת נר אסורה ביום טוב."
+  }
+ }
 ]

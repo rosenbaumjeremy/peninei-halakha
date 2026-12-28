@@ -1,7 +1,205 @@
 [
-{"q": {"en": "What should you have in mind when sitting in the sukka?", "he": "במה מכוונים בישיבה בסוכה?"}, "o": [{"en": "The building of the Temple", "he": "בניין המקדש"}, {"en": "The giving of the Torah", "he": "מתן תורה"}, {"en": "The creation of the world", "he": "בריאת העולם"}, {"en": "The clouds of glory and the Exodus", "he": "ענני הכבוד ויציאת מצרים"}], "a": 3, "w": {"en": "If you forgot but meant to do the mitzva, you're still yotzei.", "he": "אם שכח אך התכוון למצווה – יצא."}},
-{"q": {"en": "Why isn't Sukkot in Nisan, when we left Egypt?", "he": "מדוע סוכות אינו בניסן, כשיצאנו ממצרים?"}, "o": [{"en": "There are no branches then", "he": "אין אז ענפים"}, {"en": "It would clash with counting the omer", "he": "זה מתנגש עם ספירת העומר"}, {"en": "In spring, sitting in huts could look like fun, not a mitzva", "he": "באביב הישיבה בסוכה עלולה להיראות כנופש ולא כמצווה"}, {"en": "It rains more in Nisan", "he": "יורד יותר גשם בניסן"}], "a": 2, "w": {"en": "In the fall it's clear that we go out because Hashem commanded it.", "he": "בסתיו ברור שיוצאים בגלל הציווי."}},
-{"q": {"en": "What was poured on the altar only on Sukkot?", "he": "מה ניסכו על המזבח רק בסוכות?"}, "o": [{"en": "Oil", "he": "שמן"}, {"en": "Milk", "he": "חלב"}, {"en": "Water", "he": "מים"}, {"en": "Honey", "he": "דבש"}], "a": 2, "w": {"en": "Its drawing was the heart of Simḥat Beit Ha-sho'eva.", "he": "שאיבתם הייתה לב שמחת בית השואבה."}},
-{"q": {"en": "For whom were the seventy bulls offered?", "he": "כנגד מי הוקרבו שבעים הפרים?"}, "o": [{"en": "The seventy elders", "he": "שבעים הזקנים"}, {"en": "The nations of the world", "he": "אומות העולם"}, {"en": "The tribes", "he": "השבטים"}, {"en": "The kohanim", "he": "הכהנים"}], "a": 1, "w": {"en": "On Shemini Atzeret there's a single bull, for Israel.", "he": "בשמיני עצרת פר יחיד, כנגד ישראל."}},
-{"q": {"en": "According to the Zohar, what makes the ushpizin leave?", "he": "לפי הזוהר, מה גורם לאושפיזין לעזוב?"}, "o": [{"en": "A small sukka", "he": "סוכה קטנה"}, {"en": "Ignoring the poor", "he": "התעלמות מהעניים"}, {"en": "Too much singing", "he": "שירה מרובה"}, {"en": "Plain food", "he": "אוכל פשוט"}], "a": 1, "w": {"en": "Their share belongs to the needy.", "he": "חלקם שייך לנזקקים."}}
+ {
+  "q": {
+   "en": "What should you have in mind when sitting in the sukka?",
+   "he": "מה צריך לזכור בעת הישיבה בסוכה?"
+  },
+  "o": [
+   {
+    "en": "The building of the Temple",
+    "he": "את בניין המקדש"
+   },
+   {
+    "en": "The clouds of glory and the Exodus",
+    "he": "את ענני הכבוד ואת יציאת מצרים"
+   },
+   {
+    "en": "The giving of the Torah",
+    "he": "את מתן תורה"
+   },
+   {
+    "en": "The creation of the world",
+    "he": "את בריאת העולם"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "If you forgot but meant to do the mitzva, you're still yotzei.",
+   "he": "השוכח לכוון כך יצא בדיעבד, ובלבד שהתכוון לקיים את המצווה."
+  }
+ },
+ {
+  "q": {
+   "en": "Why isn't Sukkot in Nisan, when we left Egypt?",
+   "he": "הסוכה זכר ליציאת מצרים. מדוע אינה באביב?"
+  },
+  "o": [
+   {
+    "en": "In spring, sitting in huts could look like fun, not a mitzva",
+    "he": "באביב רבים מקימים סוכות להנאתם, ולא היה ניכר שזו מצווה"
+   },
+   {
+    "en": "There are no branches then",
+    "he": "באביב אין סכך כשר"
+   },
+   {
+    "en": "It would clash with counting the omer",
+    "he": "כדי שלא תתנגש בספירת העומר"
+   },
+   {
+    "en": "It rains more in Nisan",
+    "he": "מפני שבניסן מרובים הגשמים"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "In the fall it's clear that we go out because Hashem commanded it.",
+   "he": "בסתיו ניכר שהיציאה לסוכה היא לשם מצווה."
+  }
+ },
+ {
+  "q": {
+   "en": "What was poured on the altar only on Sukkot?",
+   "he": "מה היו מנסכים על המזבח בחג הסוכות בלבד?"
+  },
+  "o": [
+   {
+    "en": "Oil",
+    "he": "שמן"
+   },
+   {
+    "en": "Milk",
+    "he": "חלב"
+   },
+   {
+    "en": "Honey",
+    "he": "דבש"
+   },
+   {
+    "en": "Water",
+    "he": "מים"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Its drawing was the heart of Simḥat Beit Ha-sho'eva.",
+   "he": "בכל השנה ניסכו יין; בסוכות נוספו המים, ועל שאיבתם נקראה שמחת בית השואבה."
+  }
+ },
+ {
+  "q": {
+   "en": "For whom were the seventy bulls offered?",
+   "he": "כנגד מי הקריבו את שבעים הפרים?"
+  },
+  "o": [
+   {
+    "en": "The seventy elders",
+    "he": "כנגד שבעים הזקנים"
+   },
+   {
+    "en": "The tribes",
+    "he": "כנגד שבטי ישראל"
+   },
+   {
+    "en": "The nations of the world",
+    "he": "כנגד שבעים אומות העולם"
+   },
+   {
+    "en": "The kohanim",
+    "he": "כנגד משמרות הכהונה"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "On Shemini Atzeret there's a single bull, for Israel.",
+   "he": "בשמיני עצרת מקריבים פר יחיד, כנגד אומה יחידה."
+  }
+ },
+ {
+  "q": {
+   "en": "According to the Zohar, what makes the ushpizin leave?",
+   "he": "לפי הזוהר, מתי מסתלקים האושפיזין העליונים?"
+  },
+  "o": [
+   {
+    "en": "A small sukka",
+    "he": "כשהסוכה קטנה"
+   },
+   {
+    "en": "Ignoring the poor",
+    "he": "כשבעל הסוכה אינו נותן את חלקם לעניים"
+   },
+   {
+    "en": "Too much singing",
+    "he": "כשמאריכים בזמירות"
+   },
+   {
+    "en": "Plain food",
+    "he": "כשהמאכלים פשוטים"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Their share belongs to the needy.",
+   "he": "מי שמשמח את העניים, הצדיקים מברכים אותו."
+  }
+ },
+ {
+  "q": {
+   "en": "Why do the seventy bulls decrease each day?",
+   "he": "מדוע פוחתים הפרים מיום ליום?"
+  },
+  "o": [
+   {
+    "en": "The bad in the nations' deeds wears away, down to seven",
+    "he": "הרע שבמעשי האומות מתכלה, עד שבעה"
+   },
+   {
+    "en": "The kohanim get tired",
+    "he": "הכהנים מתעייפים"
+   },
+   {
+    "en": "There are fewer pilgrims",
+    "he": "עולי הרגל מתמעטים"
+   },
+   {
+    "en": "To save money",
+    "he": "כדי לחסוך"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "From thirteen on day one to seven on the seventh; the inner root of the nations is good.",
+   "he": "משלושה עשר ביום הראשון עד שבעה בשביעי; השורש הפנימי של האומות טוב."
+  }
+ },
+ {
+  "q": {
+   "en": "Who actually danced at the Temple celebration?",
+   "he": "מי רקדו בשמחה שבמקדש?"
+  },
+  "o": [
+   {
+    "en": "Anyone who wanted",
+    "he": "כל מי שרצה"
+   },
+   {
+    "en": "Only the Levi'im",
+    "he": "הלויים בלבד"
+   },
+   {
+    "en": "Only the young",
+    "he": "הצעירים בלבד"
+   },
+   {
+    "en": "Leading Sages and people of good deeds, while the people watched",
+    "he": "גדולי החכמים ואנשי המעשה, והעם צפה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "They didn't stand on their dignity, like King David before the Ark.",
+   "he": "הם לא חסו על כבודם, כדוד המלך לפני הארון."
+  }
+ }
 ]

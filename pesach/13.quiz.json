@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Why not eat matza on erev Pesaḥ?", "he": "מדוע אין אוכלים מצה בערב פסח?"}, "o": [{"en": "It may be ḥametz", "he": "אולי היא חמץ"}, {"en": "It is expensive", "he": "היא יקרה"}, {"en": "It must be saved for the poor", "he": "שומרים אותה לעניים"}, {"en": "So the Seder matza is special and wanted", "he": "כדי שהמצה בסדר תהיה מיוחדת ורצויה"}], "a": 3, "w": {"en": "It also sets apart the matza of the mitzva.", "he": "זה גם מבדיל את מצת המצווה."}},
-{"q": {"en": "A firstborn joins a siyum. Must he fast afterward?", "he": "בכור השתתף בסיום. האם חייב לצום אחר כך?"}, "o": [{"en": "Yes", "he": "כן"}, {"en": "Only until midday", "he": "רק עד חצות"}, {"en": "No", "he": "לא"}, {"en": "Only if he learned it himself", "he": "רק אם למד בעצמו"}], "a": 2, "w": {"en": "The custom follows the lenient view.", "he": "המנהג כדעה המקילה."}},
-{"q": {"en": "Which is allowed on erev Pesaḥ afternoon?", "he": "מה מותר בערב פסח אחר הצהריים?"}, "o": [{"en": "Going to the barber", "he": "ללכת לספר"}, {"en": "Building a cupboard", "he": "לבנות ארון"}, {"en": "Ironing a shirt for the Seder", "he": "לגהץ חולצה לסדר"}, {"en": "Sewing a new suit", "he": "לתפור חליפה חדשה"}], "a": 2, "w": {"en": "Simple holiday needs are fine; professional work isn't.", "he": "צורכי חג פשוטים מותרים; עבודה מקצועית לא."}},
-{"q": {"en": "Is a firstborn daughter included in the custom?", "he": "האם בת בכורה בכלל המנהג?"}, "o": [{"en": "Yes, always", "he": "כן, תמיד"}, {"en": "No, by custom", "he": "לא, לפי המנהג"}, {"en": "Only if she's an only child", "he": "רק אם היא בת יחידה"}, {"en": "Only a kohen's daughter", "he": "רק בת כהן"}], "a": 1, "w": {"en": "Though some hold that firstborn women also died in Egypt.", "he": "אם כי יש אומרים שגם בכורות מתו במצרים."}},
-{"q": {"en": "It's an hour before the Seder and you're hungry. What's right?", "he": "שעה לפני הסדר ואתה רעב. מה נכון?"}, "o": [{"en": "A filling meal", "he": "ארוחה משביעה"}, {"en": "A little fruit", "he": "מעט פירות"}, {"en": "Some matza", "he": "קצת מצה"}, {"en": "Matza-meal cake", "he": "עוגת קמח מצה"}], "a": 1, "w": {"en": "The idea is to reach the matza with an appetite.", "he": "הרעיון הוא להגיע למצה בתיאבון."}}
+ {
+  "q": {
+   "en": "Why not eat matza on erev Pesaḥ?",
+   "he": "מדוע אסרו חכמים מצה בערב פסח?"
+  },
+  "o": [
+   {
+    "en": "It may be ḥametz",
+    "he": "שמא היא חמץ"
+   },
+   {
+    "en": "So the Seder matza is special and wanted",
+    "he": "שתהיה חביבה ותהיה ניכרת בלילה"
+   },
+   {
+    "en": "It is expensive",
+    "he": "מפני יוקרה"
+   },
+   {
+    "en": "It must be saved for the poor",
+    "he": "כדי לשמור לעניים"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "It also sets apart the matza of the mitzva.",
+   "he": "האיסור מעלות השחר, גם לקטן שמבין את משמעות המצה."
+  }
+ },
+ {
+  "q": {
+   "en": "A firstborn joins a siyum. Must he fast afterward?",
+   "he": "בכור השתתף בסיום מסכת. האם עליו להמשיך לצום?"
+  },
+  "o": [
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Yes",
+    "he": "כן"
+   },
+   {
+    "en": "Only until midday",
+    "he": "רק עד חצות"
+   },
+   {
+    "en": "Only if he learned it himself",
+    "he": "רק אם לא הוא שסיים"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The custom follows the lenient view.",
+   "he": "המנהג כמקילים: סעודת מצווה פוטרת את כל המשתתפים."
+  }
+ },
+ {
+  "q": {
+   "en": "Which is allowed on erev Pesaḥ afternoon?",
+   "he": "מה מותר לעשות בערב פסח אחר חצות?"
+  },
+  "o": [
+   {
+    "en": "Going to the barber",
+    "he": "להסתפר אצל ספר"
+   },
+   {
+    "en": "Building a cupboard",
+    "he": "לבנות ארון"
+   },
+   {
+    "en": "Sewing a new suit",
+    "he": "לתפור חליפה חדשה"
+   },
+   {
+    "en": "Ironing a shirt for the Seder",
+    "he": "לגהץ חולצה לחג"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Simple holiday needs are fine; professional work isn't.",
+   "he": "מה שמותר בחול המועד מותר גם כאן; מלאכה גמורה אסורה גם בחינם."
+  }
+ },
+ {
+  "q": {
+   "en": "Is a firstborn daughter included in the custom?",
+   "he": "האם בת בכורה מתענה?"
+  },
+  "o": [
+   {
+    "en": "Yes, always",
+    "he": "כן"
+   },
+   {
+    "en": "Only if she's an only child",
+    "he": "רק אם היא בת יחידה"
+   },
+   {
+    "en": "No, by custom",
+    "he": "לא, כך המנהג"
+   },
+   {
+    "en": "Only a kohen's daughter",
+    "he": "רק בת כהן"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Though some hold that firstborn women also died in Egypt.",
+   "he": "יש אומרים שגם בכורות נקבות מתו במצרים, ובכל זאת אינן נוהגות לצום."
+  }
+ },
+ {
+  "q": {
+   "en": "It's an hour before the Seder and you're hungry. What's right?",
+   "he": "שעה לפני הסדר אתה רעב. מה מתאים?"
+  },
+  "o": [
+   {
+    "en": "A filling meal",
+    "he": "סעודה משביעה"
+   },
+   {
+    "en": "A little fruit",
+    "he": "מעט פירות"
+   },
+   {
+    "en": "Some matza",
+    "he": "קצת מצה"
+   },
+   {
+    "en": "Matza-meal cake",
+    "he": "עוגה מקמח מצה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The idea is to reach the matza with an appetite.",
+   "he": "מתחילת השעה העשירית אין אוכלים מזונות, כדי להגיע למצה בתיאבון."
+  }
+ },
+ {
+  "q": {
+   "en": "Your 8-year-old understands what matza is about. May he have some on erev Pesaḥ?",
+   "he": "בנך בן ה־8 מבין מה עניין המצה. מותר לתת לו מצה בערב פסח?"
+  },
+  "o": [
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Yes, he's a child",
+    "he": "כן, הוא קטן"
+   },
+   {
+    "en": "Only with a berakha",
+    "he": "רק בברכה"
+   },
+   {
+    "en": "Only after midday",
+    "he": "רק אחרי חצות"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "A child too young to understand it may eat it.",
+   "he": "לקטן שאינו מבין זאת – מותר."
+  }
+ },
+ {
+  "q": {
+   "en": "A professional typist wants to work at 15:00 on erev Pesaḥ. Allowed?",
+   "he": "קלדנית מקצועית רוצה לעבוד בערב פסח ב־15:00. מותר?"
+  },
+  "o": [
+   {
+    "en": "Yes, typing is easy",
+    "he": "כן, הקלדה היא מלאכה קלה"
+   },
+   {
+    "en": "Yes, if she sits at home",
+    "he": "כן, אם היא בבית"
+   },
+   {
+    "en": "Yes, for half pay",
+    "he": "כן, בחצי שכר"
+   },
+   {
+    "en": "No, for her it's full work",
+    "he": "לא, אצלה זו מלאכה גמורה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Someone writing learning notes for himself may.",
+   "he": "מי שכותב לעצמו סיכומים מתוך לימודו – רשאי."
+  }
+ }
 ]

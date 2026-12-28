@@ -1,7 +1,205 @@
 [
-{"q": {"en": "How many hadasim and aravot are taken?", "he": "כמה הדסים וערבות נוטלים?"}, "o": [{"en": "Two and three", "he": "שניים ושלוש"}, {"en": "Three hadasim and two aravot", "he": "שלושה הדסים ושתי ערבות"}, {"en": "One of each", "he": "אחד מכל מין"}, {"en": "Four of each", "he": "ארבעה מכל מין"}], "a": 1, "w": {"en": "Along with one lulav and one etrog.", "he": "יחד עם לולב אחד ואתרוג אחד."}},
-{"q": {"en": "On the first day you use a friend's lulav. How?", "he": "ביום הראשון אתה משתמש בלולב של חבר. כיצד?"}, "o": [{"en": "He gives it to you as a gift to be returned", "he": "הוא נותן לך במתנה על מנת להחזיר"}, {"en": "He lends it", "he": "הוא משאיל לך"}, {"en": "You both hold it", "he": "שניכם מחזיקים בו"}, {"en": "You pay rent", "he": "אתה שוכר אותו"}], "a": 0, "w": {"en": "It must be yours on that day. Later in the week borrowing is fine.", "he": "באותו יום צריך שיהיה שלך. בשאר הימים שאול כשר."}},
-{"q": {"en": "An etrog has ordinary light-brown marks from leaves. Is it kosher?", "he": "באתרוג כתמים חומים רגילים מהעלים. כשר?"}, "o": [{"en": "Yes", "he": "כן"}, {"en": "No", "he": "לא"}, {"en": "Only after the first day", "he": "רק אחרי היום הראשון"}, {"en": "Only if scraped", "he": "רק אם גירדו אותם"}], "a": 0, "w": {"en": "They're normal for etrogim, though a cleaner one is nicer.", "he": "הם רגילים באתרוגים, אם כי נקי יותר נאה יותר."}},
-{"q": {"en": "How do you recognize a kosher hadas?", "he": "איך מזהים הדס כשר?"}, "o": [{"en": "It has red berries", "he": "יש לו ענבים אדומים"}, {"en": "It's very long", "he": "הוא ארוך מאוד"}, {"en": "It smells strong", "he": "ריחו חזק"}, {"en": "Three leaves come out at the same height", "he": "שלושה עלים יוצאים מאותו גובה"}], "a": 3, "w": {"en": "If one leaf sits higher or lower, it's \"wild\".", "he": "אם עלה אחד גבוה או נמוך יותר, הוא הדס שוטה."}},
-{"q": {"en": "The basic kosher set costs 90. How much more does hidur ask of an average person?", "he": "סט כשר בסיסי עולה 90. כמה להוסיף להידור אצל אדם רגיל?"}, "o": [{"en": "About 5", "he": "כ־5"}, {"en": "90", "he": "90"}, {"en": "As much as possible", "he": "כמה שאפשר"}, {"en": "About 30", "he": "כ־30"}], "a": 3, "w": {"en": "Up to a third extra; more is praiseworthy if you can.", "he": "עד שליש; ומי שיכול ומוסיף – משובח."}}
+ {
+  "q": {
+   "en": "How many hadasim and aravot are taken?",
+   "he": "כמה הדסים וכמה ערבות נוטלים?"
+  },
+  "o": [
+   {
+    "en": "Three hadasim and two aravot",
+    "he": "שלושה הדסים ושתי ערבות"
+   },
+   {
+    "en": "Two and three",
+    "he": "שני הדסים ושלוש ערבות"
+   },
+   {
+    "en": "One of each",
+    "he": "אחד מכל מין"
+   },
+   {
+    "en": "Four of each",
+    "he": "ארבעה מכל מין"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Along with one lulav and one etrog.",
+   "he": "עם לולב אחד ואתרוג אחד."
+  }
+ },
+ {
+  "q": {
+   "en": "On the first day you use a friend's lulav. How?",
+   "he": "כיצד יוצאים ביום הראשון בלולב של חבר?"
+  },
+  "o": [
+   {
+    "en": "He lends it",
+    "he": "הוא משאיל אותו"
+   },
+   {
+    "en": "You both hold it",
+    "he": "שניהם אוחזים בו יחד"
+   },
+   {
+    "en": "You pay rent",
+    "he": "שוכרים אותו ממנו"
+   },
+   {
+    "en": "He gives it to you as a gift to be returned",
+    "he": "הוא נותן אותו במתנה על מנת להחזיר"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "It must be yours on that day. Later in the week borrowing is fine.",
+   "he": "\"לכם\" – משלכם. בשאר הימים יוצאים גם בשאול."
+  }
+ },
+ {
+  "q": {
+   "en": "An etrog has ordinary light-brown marks from leaves. Is it kosher?",
+   "he": "באתרוג יש כתמים חומים ממגע עלים. מה דינו?"
+  },
+  "o": [
+   {
+    "en": "No",
+    "he": "פסול"
+   },
+   {
+    "en": "Only after the first day",
+    "he": "כשר רק מהיום השני"
+   },
+   {
+    "en": "Yes",
+    "he": "כשר"
+   },
+   {
+    "en": "Only if scraped",
+    "he": "כשר רק אם יקלפו אותם"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "They're normal for etrogim, though a cleaner one is nicer.",
+   "he": "כך טבעם של אתרוגים, אף שנקי יותר מהודר יותר."
+  }
+ },
+ {
+  "q": {
+   "en": "How do you recognize a kosher hadas?",
+   "he": "מהו סימנו של הדס כשר?"
+  },
+  "o": [
+   {
+    "en": "It has red berries",
+    "he": "ענביו אדומים"
+   },
+   {
+    "en": "Three leaves come out at the same height",
+    "he": "שלושה עלים יוצאים מקן אחד, בגובה שווה"
+   },
+   {
+    "en": "It's very long",
+    "he": "הוא ארוך במיוחד"
+   },
+   {
+    "en": "It smells strong",
+    "he": "ריחו חריף"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "If one leaf sits higher or lower, it's \"wild\".",
+   "he": "כשהעלה השלישי גבוה או נמוך מהשניים, הוא הדס שוטה."
+  }
+ },
+ {
+  "q": {
+   "en": "The basic kosher set costs 90. How much more does hidur ask of an average person?",
+   "he": "סט כשר פשוט עולה 90 ש\"ח. כמה מוסיף אדם רגיל למצוות ההידור?"
+  },
+  "o": [
+   {
+    "en": "About 30",
+    "he": "כ־30 ש\"ח"
+   },
+   {
+    "en": "About 5",
+    "he": "כ־5 ש\"ח"
+   },
+   {
+    "en": "90",
+    "he": "90 ש\"ח"
+   },
+   {
+    "en": "As much as possible",
+    "he": "כל מה שיש לו"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Up to a third extra; more is praiseworthy if you can.",
+   "he": "עד שליש. המוסיף יותר – הקב\"ה ישלם שכרו, ובלבד שאינו על חשבון חובות וצורכי הבית."
+  }
+ },
+ {
+  "q": {
+   "en": "Your etrog never had a pitam. What's its status?",
+   "he": "לאתרוג שלך מעולם לא היה פיטם. מה דינו?"
+  },
+  "o": [
+   {
+    "en": "Invalid on the first day",
+    "he": "פסול ביום הראשון"
+   },
+   {
+    "en": "Invalid all week",
+    "he": "פסול כל השבוע"
+   },
+   {
+    "en": "Kosher only when pressed",
+    "he": "כשר רק בשעת הדחק"
+   },
+   {
+    "en": "Kosher le-khatḥila",
+    "he": "כשר לכתחילה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "On most etrogim it dries and falls off while they're small. The problem is one that broke off later.",
+   "he": "ברוב האתרוגים הוא מתייבש ונושר בקטנותם. הבעיה היא בפיטם שנשבר אחר כך."
+  }
+ },
+ {
+  "q": {
+   "en": "On the first day your little son wants the lulav, and you haven't used it yet. What's right?",
+   "he": "ביום הראשון בנך הקטן רוצה את הלולב, ועוד לא נטלת. מה נכון?"
+  },
+  "o": [
+   {
+    "en": "Give it to him as a gift and take it back",
+    "he": "לתת לו במתנה ולקבל בחזרה"
+   },
+   {
+    "en": "He may not use it at all",
+    "he": "אסור לו להשתמש בו כלל"
+   },
+   {
+    "en": "First all the adults, then the child",
+    "he": "קודם כל הגדולים, ואחר כך הקטן"
+   },
+   {
+    "en": "He holds it together with you",
+    "he": "הוא אוחז בו יחד איתך"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "A child can acquire, but by halakha can't give it back to you.",
+   "he": "קטן יכול לקנות, אבל לפי ההלכה אינו יכול להקנות לך בחזרה."
+  }
+ }
 ]

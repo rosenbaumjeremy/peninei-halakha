@@ -1,7 +1,205 @@
 [
-{"q": {"en": "What's the basic rule of kashering?", "he": "מהו הכלל הבסיסי בהכשרה?"}, "o": [{"en": "Hotter is always wrong", "he": "חום רב תמיד מזיק"}, {"en": "It gives out taste the way it took it in", "he": "כבולעו כך פולטו"}, {"en": "Cold water fixes all", "he": "מים קרים מתקנים הכול"}, {"en": "Time alone is enough", "he": "הזמן לבדו מספיק"}], "a": 1, "w": {"en": "Fire for fire, boiling for boiling.", "he": "אש כנגד אש, רתיחה כנגד רתיחה."}},
-{"q": {"en": "Why wait 24 hours before hagala?", "he": "מדוע ממתינים 24 שעות לפני הגעלה?"}, "o": [{"en": "The absorbed taste becomes spoiled", "he": "הטעם הבלוע נפגם"}, {"en": "The pot must dry", "he": "הסיר צריך להתייבש"}, {"en": "To clean it twice", "he": "כדי לנקות פעמיים"}, {"en": "To let the metal rest", "he": "כדי שהמתכת תנוח"}], "a": 0, "w": {"en": "Then it can't harm even if it goes back in.", "he": "ואז אינו מזיק גם אם ייבלע שוב."}},
-{"q": {"en": "Can you kasher a clay pot in boiling water?", "he": "אפשר להכשיר סיר חרס במים רותחים?"}, "o": [{"en": "No", "he": "לא"}, {"en": "Yes, once", "he": "כן, פעם אחת"}, {"en": "Yes, three times", "he": "כן, שלוש פעמים"}, {"en": "Yes, with soap", "he": "כן, עם סבון"}], "a": 0, "w": {"en": "It absorbs but doesn't fully let go.", "he": "הוא בולע אך אינו פולט לגמרי."}},
-{"q": {"en": "A mug was used only for cold beer, briefly. For Pesaḥ?", "he": "ספל ששתו בו רק בירה קרה, לזמן קצר. לפסח?"}, "o": [{"en": "Burn it", "he": "מלבנים"}, {"en": "Throw it out", "he": "זורקים"}, {"en": "Hagala is a must", "he": "חייבים הגעלה"}, {"en": "Wash it well", "he": "שוטפים היטב"}], "a": 3, "w": {"en": "No heat, and no long soaking.", "he": "אין חום ואין השריה ארוכה."}},
-{"q": {"en": "Before hagala, why must a pot be fully clean?", "he": "מדוע חייב הסיר להיות נקי לגמרי לפני הגעלה?"}, "o": [{"en": "So the water stays clear", "he": "כדי שהמים יישארו צלולים"}, {"en": "Out of politeness", "he": "מפני הנימוס"}, {"en": "To save water", "he": "כדי לחסוך מים"}, {"en": "Boiling water removes taste, not stuck food", "he": "מים רותחים מוציאים טעם, לא אוכל דבוק"}], "a": 3, "w": {"en": "Hard corners can be burned out with light libun.", "he": "פינות קשות אפשר לשרוף בליבון קל."}}
+ {
+  "q": {
+   "en": "What's the basic rule of kashering?",
+   "he": "מהו הכלל בהכשרת כלים?"
+  },
+  "o": [
+   {
+    "en": "Hotter is always wrong",
+    "he": "כל המחמיר מקלקל"
+   },
+   {
+    "en": "Cold water fixes all",
+    "he": "מים קרים מכשירים הכול"
+   },
+   {
+    "en": "It gives out taste the way it took it in",
+    "he": "כבולעו כך פולטו"
+   },
+   {
+    "en": "Time alone is enough",
+    "he": "הזמן לבדו מכשיר"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Fire for fire, boiling for boiling.",
+   "he": "אש כנגד אש, רותחים כנגד רותחים, צונן כנגד צונן."
+  }
+ },
+ {
+  "q": {
+   "en": "Why wait 24 hours before hagala?",
+   "he": "מדוע ממתינים יממה לפני הגעלה?"
+  },
+  "o": [
+   {
+    "en": "The pot must dry",
+    "he": "הכלי צריך להתייבש"
+   },
+   {
+    "en": "The absorbed taste becomes spoiled",
+    "he": "הטעם הבלוע נפגם"
+   },
+   {
+    "en": "To clean it twice",
+    "he": "כדי לנקות פעמיים"
+   },
+   {
+    "en": "To let the metal rest",
+    "he": "כדי שהמתכת תנוח"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Then it can't harm even if it goes back in.",
+   "he": "טעם פגום אינו אוסר, גם אם ייבלע שוב. במקום זה אפשר להוסיף סבון."
+  }
+ },
+ {
+  "q": {
+   "en": "Can you kasher a clay pot in boiling water?",
+   "he": "האם מגעילים כלי חרס?"
+  },
+  "o": [
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Yes, once",
+    "he": "כן, פעם אחת"
+   },
+   {
+    "en": "Yes, three times",
+    "he": "כן, שלוש פעמים"
+   },
+   {
+    "en": "Yes, with soap",
+    "he": "כן, עם סבון"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "It absorbs but doesn't fully let go.",
+   "he": "הוא בולע הרבה ואינו פולט הכול; ובליבון חוששים שיחוס עליו."
+  }
+ },
+ {
+  "q": {
+   "en": "A mug was used only for cold beer, briefly. For Pesaḥ?",
+   "he": "שתו בכוס בירה קרה, ולא השאירו אותה בה. מה עושים לפסח?"
+  },
+  "o": [
+   {
+    "en": "Burn it",
+    "he": "מלבנים"
+   },
+   {
+    "en": "Throw it out",
+    "he": "זורקים"
+   },
+   {
+    "en": "Hagala is a must",
+    "he": "חובה להגעיל"
+   },
+   {
+    "en": "Wash it well",
+    "he": "שוטפים היטב"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "No heat, and no long soaking.",
+   "he": "שהתה בה יממה – דינה ככבוש, וצריכה הגעלה או השריה."
+  }
+ },
+ {
+  "q": {
+   "en": "Before hagala, why must a pot be fully clean?",
+   "he": "הגעילו סיר בלי לנקות אותו קודם. מה הדין?"
+  },
+  "o": [
+   {
+    "en": "So the water stays clear",
+    "he": "ההגעלה מועילה"
+   },
+   {
+    "en": "Out of politeness",
+    "he": "די לנקות אותו אחר כך"
+   },
+   {
+    "en": "Boiling water removes taste, not stuck food",
+    "he": "מנקים אותו ומגעילים שוב"
+   },
+   {
+    "en": "To save water",
+    "he": "הסיר נאסר לתמיד"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Hard corners can be burned out with light libun.",
+   "he": "רותחים מוציאים טעם, אבל אינם מסירים אוכל דבוק."
+  }
+ },
+ {
+  "q": {
+   "en": "How do you do light libun at home?",
+   "he": "איך עושים ליבון קל בבית?"
+  },
+  "o": [
+   {
+    "en": "Three seconds in boiling water",
+    "he": "שלוש שניות במים רותחים"
+   },
+   {
+    "en": "About half an hour in an oven at full heat",
+    "he": "כחצי שעה בתנור בחום המרבי"
+   },
+   {
+    "en": "A day in cold water",
+    "he": "יממה במים קרים"
+   },
+   {
+    "en": "Wiping with alcohol",
+    "he": "ניגוב באלכוהול"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The sign: straw or thread on the other side scorches.",
+   "he": "הסימן: קש או חוט בצד השני נחרך."
+  }
+ },
+ {
+  "q": {
+   "en": "You have no pot big enough for your soup pot. What do you do?",
+   "he": "אין לך כלי גדול מספיק לסיר המרק. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Boil water in it and make it overflow",
+    "he": "מרתיחים בו מים וגורמים להם לגלוש"
+   },
+   {
+    "en": "Boil water in it; that's enough",
+    "he": "מרתיחים בו מים, ודי בכך"
+   },
+   {
+    "en": "Leave it in the sun",
+    "he": "משאירים אותו בשמש"
+   },
+   {
+    "en": "It can't be kashered",
+    "he": "אי אפשר להכשיר אותו"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The rim absorbed too, so the boiling water has to reach it.",
+   "he": "גם השפה בלעה, ולכן הרותחים צריכים להגיע אליה."
+  }
+ }
 ]

@@ -1,7 +1,205 @@
 [
-{"q": {"en": "On Pesaḥ a crumb of bread falls into a big pot of soup. What's the law?", "he": "בפסח נפל פירור לחם לסיר מרק גדול. מה הדין?"}, "o": [{"en": "It's nullified in 60", "he": "הוא בטל בשישים"}, {"en": "Remove a spoonful", "he": "מוציאים כף"}, {"en": "Allowed for children", "he": "מותר לילדים"}, {"en": "It's all forbidden", "he": "הכול אסור"}], "a": 3, "w": {"en": "The Sages made ḥametz forbidden in any amount on Pesaḥ.", "he": "חכמים אסרו חמץ בפסח בכל שהוא."}},
-{"q": {"en": "The same happens on the morning of erev Pesaḥ, and the crumb dissolves. On Pesaḥ?", "he": "אותו דבר בבוקר ערב פסח, והפירור נמס. מה הדין בפסח?"}, "o": [{"en": "Forbidden", "he": "אסור"}, {"en": "Only hot", "he": "רק חם"}, {"en": "Allowed", "he": "מותר"}, {"en": "Only cold", "he": "רק קר"}], "a": 2, "w": {"en": "It was nullified in 60 before Pesaḥ, and it blended completely.", "he": "הוא בטל בשישים לפני פסח ונבלל לגמרי."}},
-{"q": {"en": "When does the \"any amount\" rule begin?", "he": "מתי מתחיל דין \"בכל שהוא\"?"}, "o": [{"en": "At midday on the 14th", "he": "בחצות י\"ד"}, {"en": "On Purim", "he": "בפורים"}, {"en": "When Pesaḥ comes in", "he": "בכניסת הפסח"}, {"en": "At the search", "he": "בזמן הבדיקה"}], "a": 2, "w": {"en": "Until then, normal 1/60 rules apply.", "he": "עד אז נוהג דין ביטול בשישים."}},
-{"q": {"en": "Why does \"a drop\" make sense for ḥametz?", "he": "מה הטעם לאיסור \"משהו\" בחמץ?"}, "o": [{"en": "It tastes stronger", "he": "טעמו חזק יותר"}, {"en": "We're used to it all year, and the punishment is severe", "he": "רגילים בו כל השנה, ועונשו חמור"}, {"en": "It grows back", "he": "הוא גדל בחזרה"}, {"en": "It's more expensive", "he": "הוא יקר יותר"}], "a": 1, "w": {"en": "Other forbidden foods we avoid all the time.", "he": "ממאכלות אסורים אחרים אנו נזהרים תמיד."}},
-{"q": {"en": "For Ashkenazim, food cooked on Pesaḥ in a ḥametz pot unused for a week is:", "he": "לאשכנזים, תבשיל שבושל בפסח בסיר חמץ שלא השתמשו בו שבוע:"}, "o": [{"en": "Allowed", "he": "מותר"}, {"en": "Forbidden", "he": "אסור"}, {"en": "Allowed if cold", "he": "מותר אם הוא קר"}, {"en": "Allowed after a day", "he": "מותר אחרי יום"}], "a": 1, "w": {"en": "Shulḥan Arukh permits it, since the taste is spoiled.", "he": "שולחן ערוך מתיר, כי הטעם פגום."}}
+ {
+  "q": {
+   "en": "On Pesaḥ a crumb of bread falls into a big pot of soup. What's the law?",
+   "he": "בפסח נפל פירור לחם לסיר מרק גדול. מה הדין?"
+  },
+  "o": [
+   {
+    "en": "It's nullified in 60",
+    "he": "הפירור בטל בשישים"
+   },
+   {
+    "en": "Remove a spoonful",
+    "he": "מוציאים כף סביב הפירור"
+   },
+   {
+    "en": "Allowed for children",
+    "he": "מותר לקטנים"
+   },
+   {
+    "en": "It's all forbidden",
+    "he": "הכול אסור"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "The Sages made ḥametz forbidden in any amount on Pesaḥ.",
+   "he": "חכמים אסרו תערובת חמץ בפסח בכלשהו."
+  }
+ },
+ {
+  "q": {
+   "en": "The same happens on the morning of erev Pesaḥ, and the crumb dissolves. On Pesaḥ?",
+   "he": "בבוקר ערב פסח נפל קמח חמץ לתבשיל גדול ונבלל בו. מה דינו בפסח?"
+  },
+  "o": [
+   {
+    "en": "Forbidden",
+    "he": "אסור"
+   },
+   {
+    "en": "Only hot",
+    "he": "מותר רק חם"
+   },
+   {
+    "en": "Allowed",
+    "he": "מותר"
+   },
+   {
+    "en": "Only cold",
+    "he": "מותר רק קר"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "It was nullified in 60 before Pesaḥ, and it blended completely.",
+   "he": "הוא בטל בשישים לפני החג, ותערובת לח אינה חוזרת וניעורה."
+  }
+ },
+ {
+  "q": {
+   "en": "When does the \"any amount\" rule begin?",
+   "he": "ממתי חמץ אוסר תערובת בכלשהו?"
+  },
+  "o": [
+   {
+    "en": "At midday on the 14th",
+    "he": "מחצות י\"ד"
+   },
+   {
+    "en": "When Pesaḥ comes in",
+    "he": "משנכנס החג"
+   },
+   {
+    "en": "On Purim",
+    "he": "מפורים"
+   },
+   {
+    "en": "At the search",
+    "he": "מליל הבדיקה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Until then, normal 1/60 rules apply.",
+   "he": "עד אז הוא בטל בשישים, אף שכבר אסור לאוכלו."
+  }
+ },
+ {
+  "q": {
+   "en": "Why does \"a drop\" make sense for ḥametz?",
+   "he": "מה הטעם שהחמירו בחמץ בכלשהו?"
+  },
+  "o": [
+   {
+    "en": "We're used to it all year, and the punishment is severe",
+    "he": "חומרת התורה בו, והרגל לאוכלו כל השנה"
+   },
+   {
+    "en": "It tastes stronger",
+    "he": "טעמו חזק במיוחד"
+   },
+   {
+    "en": "It grows back",
+    "he": "הוא מתרבה מעצמו"
+   },
+   {
+    "en": "It's more expensive",
+    "he": "הוא יקר"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Other forbidden foods we avoid all the time.",
+   "he": "כרת, בל ייראה, וחשש שישכחו שהשבוע הוא אסור."
+  }
+ },
+ {
+  "q": {
+   "en": "For Ashkenazim, food cooked on Pesaḥ in a ḥametz pot unused for a week is:",
+   "he": "למנהג אשכנז, תבשיל שבושל בפסח בסיר חמץ שלא השתמשו בו שבוע:"
+  },
+  "o": [
+   {
+    "en": "Allowed",
+    "he": "מותר"
+   },
+   {
+    "en": "Allowed if cold",
+    "he": "מותר כשהוא קר"
+   },
+   {
+    "en": "Allowed after a day",
+    "he": "מותר למחרת"
+   },
+   {
+    "en": "Forbidden",
+    "he": "אסור"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Shulḥan Arukh permits it, since the taste is spoiled.",
+   "he": "הרמ\"א מחמיר גם בטעם פגום; השולחן ערוך מקל."
+  }
+ },
+ {
+  "q": {
+   "en": "Why do many bake matza before Pesaḥ?",
+   "he": "מדוע רבים אופים מצות לפני פסח?"
+  },
+  "o": [
+   {
+    "en": "The flour is fresher",
+    "he": "הקמח טרי יותר"
+   },
+   {
+    "en": "It's forbidden to bake on Ḥol Ha-mo'ed",
+    "he": "אסור לאפות בחול המועד"
+   },
+   {
+    "en": "Any bit of dough that leavened is nullified in time",
+    "he": "חלקיק בצק שהחמיץ יתבטל בזמן"
+   },
+   {
+    "en": "The matza tastes better",
+    "he": "המצה טעימה יותר"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Once it blended before Pesaḥ, it doesn't \"wake up.\"",
+   "he": "אחרי שנבלל והתבטל לפני החג, הוא אינו חוזר וניעור."
+  }
+ },
+ {
+  "q": {
+   "en": "On Pesaḥ a crumb got into a factory vat worth a fortune. For Ashkenazim?",
+   "he": "בפסח נפל פירור למכל ענק במפעל, והשווי עצום. מה הדין לאשכנזים?"
+  },
+  "o": [
+   {
+    "en": "It may be eaten",
+    "he": "מותר באכילה"
+   },
+   {
+    "en": "In a very big loss it may be sold to a non-Jew",
+    "he": "בהפסד גדול מאוד מותר למכור לגוי"
+   },
+   {
+    "en": "Remove a cupful and use it",
+    "he": "מוציאים כוס ומשתמשים"
+   },
+   {
+    "en": "It must always be burned",
+    "he": "חייבים לשרוף בכל מקרה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Usually Ashkenazim destroy it all; in such a loss they rely on most poskim.",
+   "he": "בדרך כלל אשכנזים מבערים הכול; בהפסד כזה סומכים על רוב הפוסקים."
+  }
+ }
 ]

@@ -1,7 +1,205 @@
 [
-{"q": {"en": "How is a refrigerator made ready for Pesaḥ?", "he": "איך מכינים מקרר לפסח?"}, "o": [{"en": "Pour boiling water in it", "he": "שופכים בו רותחים"}, {"en": "Cover every shelf", "he": "מכסים כל מדף"}, {"en": "Unplug it for three days", "he": "מנתקים לשלושה ימים"}, {"en": "Clean it", "he": "מנקים אותו"}], "a": 3, "w": {"en": "It's used cold, so only crumbs matter.", "he": "משתמשים בו בקר, ורק פירורים הם הבעיה."}},
-{"q": {"en": "Why dry the counter before pouring?", "he": "מדוע מייבשים את השיש לפני העירוי?"}, "o": [{"en": "To avoid slipping", "he": "כדי לא להחליק"}, {"en": "To save water", "he": "כדי לחסוך מים"}, {"en": "Leftover water would cool the boiling water", "he": "מים שנשארו יקררו את הרותחים"}, {"en": "It isn't needed", "he": "אין צורך"}], "a": 2, "w": {"en": "The heat must reach the surface directly.", "he": "החום צריך להגיע ישר למשטח."}},
-{"q": {"en": "What do Ashkenazim usually do with ḥametz drinking glasses?", "he": "מה עושים אשכנזים בדרך כלל בכוסות זכוכית של חמץ?"}, "o": [{"en": "Just rinse them", "he": "רק שוטפים"}, {"en": "Bake them", "he": "אופים אותן"}, {"en": "Use others for Pesaḥ", "he": "משתמשים באחרות לפסח"}, {"en": "Sell them", "he": "מוכרים אותן"}], "a": 2, "w": {"en": "Rema is strict; many Sephardim just wash glass.", "he": "רמ\"א מחמיר; ספרדים רבים רק שוטפים זכוכית."}},
-{"q": {"en": "Where does ḥametz hide in a mixer?", "he": "היכן מסתתר חמץ במיקסר?"}, "o": [{"en": "In the plug", "he": "בתקע"}, {"en": "In the motor vents", "he": "בפתחי האוורור של המנוע"}, {"en": "In the cord", "he": "בכבל"}, {"en": "Nowhere", "he": "בשום מקום"}], "a": 1, "w": {"en": "Flour flies in and could fall back into Pesaḥ food.", "he": "קמח עף לשם ועלול ליפול לאוכל של פסח."}},
-{"q": {"en": "How do you kasher an ordinary oven?", "he": "איך מכשירים תנור רגיל?"}, "o": [{"en": "Wipe it with vinegar", "he": "מנגבים בחומץ"}, {"en": "Clean it and run it at full heat for half an hour", "he": "מנקים ומפעילים בחום מרבי חצי שעה"}, {"en": "Leave it open for a day", "he": "משאירים פתוח יום"}, {"en": "Fill it with water", "he": "ממלאים במים"}], "a": 1, "w": {"en": "The old trays, though, are put away.", "he": "את התבניות הישנות, לעומת זאת, מניחים בצד."}}
+ {
+  "q": {
+   "en": "How is a refrigerator made ready for Pesaḥ?",
+   "he": "כיצד מכשירים מקרר לפסח?"
+  },
+  "o": [
+   {
+    "en": "Pour boiling water in it",
+    "he": "בעירוי רותחים"
+   },
+   {
+    "en": "Cover every shelf",
+    "he": "בכיסוי כל המדפים"
+   },
+   {
+    "en": "Unplug it for three days",
+    "he": "בניתוק לשלושה ימים"
+   },
+   {
+    "en": "Clean it",
+    "he": "בניקוי"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "It's used cold, so only crumbs matter.",
+   "he": "תשמישו בצונן, והחשש הוא רק מפירורים."
+  }
+ },
+ {
+  "q": {
+   "en": "Why dry the counter before pouring?",
+   "he": "מדוע מייבשים את השיש לפני העירוי?"
+  },
+  "o": [
+   {
+    "en": "To avoid slipping",
+    "he": "כדי שלא יחליקו"
+   },
+   {
+    "en": "To save water",
+    "he": "כדי לחסוך מים"
+   },
+   {
+    "en": "Leftover water would cool the boiling water",
+    "he": "כדי שהרותחים יגעו בו ישר ולא יתקררו"
+   },
+   {
+    "en": "It isn't needed",
+    "he": "אין צורך לייבש"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "The heat must reach the surface directly.",
+   "he": "ולכן גם גורפים מים שזרמו למקום שעוד לא הוכשר."
+  }
+ },
+ {
+  "q": {
+   "en": "What do Ashkenazim usually do with ḥametz drinking glasses?",
+   "he": "מה נוהגים אשכנזים רבים בכוסות זכוכית של חמץ?"
+  },
+  "o": [
+   {
+    "en": "Just rinse them",
+    "he": "רק שוטפים אותן"
+   },
+   {
+    "en": "Use others for Pesaḥ",
+    "he": "משתמשים באחרות בפסח"
+   },
+   {
+    "en": "Bake them",
+    "he": "אופים אותן"
+   },
+   {
+    "en": "Sell them",
+    "he": "מוכרים אותן"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Rema is strict; many Sephardim just wash glass.",
+   "he": "והספר מכריע שהעיקר כדעה האמצעית, שמועילה הגעלה; מי שמשפחתו מחמירה – ראוי שימשיך."
+  }
+ },
+ {
+  "q": {
+   "en": "Where does ḥametz hide in a mixer?",
+   "he": "היכן מסתתר חמץ במיקסר?"
+  },
+  "o": [
+   {
+    "en": "In the motor vents",
+    "he": "בחורי האוורור של המנוע"
+   },
+   {
+    "en": "In the plug",
+    "he": "בתקע"
+   },
+   {
+    "en": "In the cord",
+    "he": "בכבל"
+   },
+   {
+    "en": "Nowhere",
+    "he": "אין בו חשש"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Flour flies in and could fall back into Pesaḥ food.",
+   "he": "ניתזים לשם קמח ובצק, והם עלולים ליפול לאוכל."
+  }
+ },
+ {
+  "q": {
+   "en": "How do you kasher an ordinary oven?",
+   "he": "כיצד מכשירים תנור אפייה?"
+  },
+  "o": [
+   {
+    "en": "Wipe it with vinegar",
+    "he": "מנגבים בחומץ"
+   },
+   {
+    "en": "Leave it open for a day",
+    "he": "משאירים פתוח יום"
+   },
+   {
+    "en": "Fill it with water",
+    "he": "מערים עליו רותחים"
+   },
+   {
+    "en": "Clean it and run it at full heat for half an hour",
+    "he": "מנקים ומפעילים בחום הגבוה חצי שעה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "The old trays, though, are put away.",
+   "he": "התבניות אינן מוכשרות; לוקחים אחרות."
+  }
+ },
+ {
+  "q": {
+   "en": "How is an induction cooktop different from a ceramic one?",
+   "he": "במה שונה כיריים אינדוקציה מכיריים קרמיות?"
+  },
+  "o": [
+   {
+    "en": "It can't be kashered at all",
+    "he": "אי אפשר להכשיר אותו כלל"
+   },
+   {
+    "en": "It needs three days of waiting",
+    "he": "צריך להמתין שלושה ימים"
+   },
+   {
+    "en": "The heat comes from the pot, so you pour boiling water on it",
+    "he": "החום בא מהסיר, ולכן מערים עליו רותחים"
+   },
+   {
+    "en": "It needs nothing",
+    "he": "הוא לא צריך כלום"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "You also heat empty pots with wet bottoms on it, for what stuck beneath them.",
+   "he": "וגם מחממים עליו סירים ריקים שתחתיתם רטובה, כנגד מה שנדבק מתחתם."
+  }
+ },
+ {
+  "q": {
+   "en": "You knead ḥalla on your dining table all year. What does it need for Pesaḥ?",
+   "he": "כל השנה לשים חלה על שולחן האוכל. מה צריך לפסח?"
+  },
+  "o": [
+   {
+    "en": "Only a tablecloth",
+    "he": "מפה בלבד"
+   },
+   {
+    "en": "Cleaning and a fixed cover",
+    "he": "ניקוי וחציצה קבועה"
+   },
+   {
+    "en": "Nothing, dough is cold",
+    "he": "כלום, הבצק קר"
+   },
+   {
+    "en": "It must be sold",
+    "he": "צריך למכור אותו"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "A loose cloth can move; dough's sourness counts as a strong absorption.",
+   "he": "מפה עלולה לזוז, וחמיצות הבצק נחשבת בליעה חזקה."
+  }
+ }
 ]

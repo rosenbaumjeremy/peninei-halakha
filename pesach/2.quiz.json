@@ -1,7 +1,205 @@
 [
-{"q": {"en": "On erev Pesaḥ, until when may you eat ḥametz?", "he": "בערב פסח, עד מתי מותר לאכול חמץ?"}, "o": [{"en": "Midday", "he": "חצות היום"}, {"en": "End of the fourth seasonal hour", "he": "סוף השעה הזמנית הרביעית"}, {"en": "Sunset", "he": "שקיעה"}, {"en": "Sunrise", "he": "הנץ"}], "a": 1, "w": {"en": "You may still benefit from it for one more hour.", "he": "ליהנות ממנו מותר עוד שעה אחת."}},
-{"q": {"en": "Which of these can become ḥametz?", "he": "מה מאלה יכול להחמיץ?"}, "o": [{"en": "Oats", "he": "שיבולת שועל"}, {"en": "Rice", "he": "אורז"}, {"en": "Buckwheat", "he": "כוסמת"}, {"en": "Corn", "he": "תירס"}], "a": 0, "w": {"en": "Only five grains can.", "he": "רק חמישה מיני דגן."}},
-{"q": {"en": "A dough is kneaded without a break for half an hour. Is it ḥametz?", "he": "בצק נילוש בלי הפסקה חצי שעה. האם הוא חמץ?"}, "o": [{"en": "No", "he": "לא"}, {"en": "Yes, after 18 minutes", "he": "כן, אחרי 18 דקות"}, {"en": "Only if salted", "he": "רק אם הומלח"}, {"en": "Yes, always", "he": "כן, תמיד"}], "a": 0, "w": {"en": "Constant working stops it; resting is what counts.", "he": "העיסוק מונע; המנוחה היא הקובעת."}},
-{"q": {"en": "What makes ḥametz stricter than most forbidden foods?", "he": "במה חמור החמץ מרוב המאכלות האסורים?"}, "o": [{"en": "It must be buried", "he": "צריך לקבור אותו"}, {"en": "Children can't see it", "he": "אסור לילדים לראותו"}, {"en": "It's forbidden all year", "he": "הוא אסור כל השנה"}, {"en": "You may not even own it", "he": "אסור אפילו להחזיק בו"}], "a": 3, "w": {"en": "And eating it on Pesaḥ carries karet.", "he": "והאוכלו בפסח חייב כרת."}},
-{"q": {"en": "You find bread so moldy before Pesaḥ that a dog wouldn't eat it. May you keep it?", "he": "מצאת לפני פסח לחם שנפסל מאכילת כלב. מותר להשאיר?"}, "o": [{"en": "No, burn it", "he": "לא, שורפים"}, {"en": "Only outside", "he": "רק בחוץ"}, {"en": "Only if sold", "he": "רק אם מוכרים"}, {"en": "Yes", "he": "כן"}], "a": 3, "w": {"en": "It's no longer food. Still, one doesn't eat it.", "he": "הוא כבר אינו אוכל. ובכל זאת אין אוכלים אותו."}}
+ {
+  "q": {
+   "en": "On erev Pesaḥ, until when may you eat ḥametz?",
+   "he": "עד מתי מותר לאכול חמץ בערב פסח?"
+  },
+  "o": [
+   {
+    "en": "Midday",
+    "he": "עד חצות היום"
+   },
+   {
+    "en": "Sunset",
+    "he": "עד שקיעת החמה"
+   },
+   {
+    "en": "End of the fourth seasonal hour",
+    "he": "עד סוף השעה הזמנית הרביעית"
+   },
+   {
+    "en": "Sunrise",
+    "he": "עד הנץ החמה"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "You may still benefit from it for one more hour.",
+   "he": "בשעה החמישית עוד מותר ליהנות ממנו, ובשישית אסור גם זה."
+  }
+ },
+ {
+  "q": {
+   "en": "Which of these can become ḥametz?",
+   "he": "איזה מאלה עלול להחמיץ?"
+  },
+  "o": [
+   {
+    "en": "Rice",
+    "he": "אורז"
+   },
+   {
+    "en": "Oats",
+    "he": "שיבולת שועל"
+   },
+   {
+    "en": "Buckwheat",
+    "he": "כוסמת"
+   },
+   {
+    "en": "Corn",
+    "he": "תירס"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Only five grains can.",
+   "he": "רק חיטה, שעורה, שיבולת שועל, שיפון וכוסמין. כוסמת היא קטנית."
+  }
+ },
+ {
+  "q": {
+   "en": "A dough is kneaded without a break for half an hour. Is it ḥametz?",
+   "he": "בצק נילוש חצי שעה ברציפות. האם החמיץ?"
+  },
+  "o": [
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Yes, after 18 minutes",
+    "he": "כן, אחרי 18 דקות"
+   },
+   {
+    "en": "Only if salted",
+    "he": "רק אם יש בו מלח"
+   },
+   {
+    "en": "Yes, always",
+    "he": "כן, תמיד"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Constant working stops it; resting is what counts.",
+   "he": "הלישה מונעת חימוץ אפילו יום שלם; השהייה בלי תנועה היא הבעיה."
+  }
+ },
+ {
+  "q": {
+   "en": "What makes ḥametz stricter than most forbidden foods?",
+   "he": "במה חמור חמץ בפסח מרוב המאכלות האסורים?"
+  },
+  "o": [
+   {
+    "en": "It must be buried",
+    "he": "צריך לקבור אותו"
+   },
+   {
+    "en": "Children can't see it",
+    "he": "אסור לקטנים לראותו"
+   },
+   {
+    "en": "It's forbidden all year",
+    "he": "הוא אסור כל השנה"
+   },
+   {
+    "en": "You may not even own it",
+    "he": "אסור גם שיהיה ברשותנו"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "And eating it on Pesaḥ carries karet.",
+   "he": "ועל אכילתו חייבים כרת, ולא מלקות בלבד."
+  }
+ },
+ {
+  "q": {
+   "en": "You find bread so moldy before Pesaḥ that a dog wouldn't eat it. May you keep it?",
+   "he": "חמץ התעפש לפני פסח עד שנפסל מאכילת כלב. מה דינו?"
+  },
+  "o": [
+   {
+    "en": "No, burn it",
+    "he": "חייבים לשורפו"
+   },
+   {
+    "en": "Only outside",
+    "he": "מותר רק מחוץ לבית"
+   },
+   {
+    "en": "Yes",
+    "he": "מותר להשהותו, ואסור לאוכלו"
+   },
+   {
+    "en": "Only if sold",
+    "he": "חייבים למוכרו"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "It's no longer food. Still, one doesn't eat it.",
+   "he": "הוא כבר אינו אוכל; אבל מי שאוכל אותו מחשיב אותו, וזה אסור מדרבנן."
+  }
+ },
+ {
+  "q": {
+   "en": "Cracks appear in one corner of the dough after 10 minutes. What's its status?",
+   "he": "אחרי 10 דקות הופיעו סדקים בפינה אחת של הבצק. מה דינו?"
+  },
+  "o": [
+   {
+    "en": "Only that corner",
+    "he": "רק הפינה הזו"
+   },
+   {
+    "en": "All of it is ḥametz",
+    "he": "כולו חמץ"
+   },
+   {
+    "en": "Fine, it's less than 18 minutes",
+    "he": "מותר, עוד לא עברו 18 דקות"
+   },
+   {
+    "en": "Knead it again and it's fine",
+    "he": "לשים שוב ומותר"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The place was probably hot, or a part wasn't worked.",
+   "he": "כנראה המקום היה חם, או שחלק מהבצק לא נילוש."
+  }
+ },
+ {
+  "q": {
+   "en": "Your dog's food contains wheat. What about Pesaḥ?",
+   "he": "באוכל של הכלב שלך יש חיטה. מה עושים לפסח?"
+  },
+  "o": [
+   {
+    "en": "It must be removed or sold",
+    "he": "חייבים לבער או למכור"
+   },
+   {
+    "en": "It's fine, it's for animals",
+    "he": "מותר, זה לבעלי חיים"
+   },
+   {
+    "en": "Only move it outside",
+    "he": "רק מוציאים לחצר"
+   },
+   {
+    "en": "It's fine if the bag is closed",
+    "he": "מותר אם השק סגור"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The grain in it was originally fit for people.",
+   "he": "הדגן שבו היה ראוי מתחילתו למאכל אדם."
+  }
+ }
 ]

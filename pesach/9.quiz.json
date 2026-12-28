@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Must an Ashkenazi sell his rice before Pesaḥ?", "he": "האם אשכנזי חייב למכור את האורז לפני פסח?"}, "o": [{"en": "Yes", "he": "כן"}, {"en": "He must burn it", "he": "חייב לשרוף"}, {"en": "Only brown rice", "he": "רק אורז מלא"}, {"en": "No, he may keep it", "he": "לא, מותר להשאיר"}], "a": 3, "w": {"en": "The custom is only about eating.", "he": "המנהג הוא רק באכילה."}},
-{"q": {"en": "Why are potatoes allowed?", "he": "מדוע תפוחי אדמה מותרים?"}, "o": [{"en": "They can't be ground", "he": "אי אפשר לטחון אותם"}, {"en": "They're a fruit", "he": "הם פרי"}, {"en": "They weren't part of the original custom", "he": "הם לא היו חלק מהמנהג המקורי"}, {"en": "The Talmud permits them", "he": "התלמוד התיר אותם"}], "a": 2, "w": {"en": "They hadn't reached Europe then.", "he": "הם עוד לא הגיעו אז לאירופה."}},
-{"q": {"en": "An Ashkenazi woman marries a Sephardi man. What does she do?", "he": "אשכנזייה נישאה לספרדי. מה תעשה?"}, "o": [{"en": "She never may", "he": "אסור לה לעולם"}, {"en": "He must stop", "he": "הוא חייב להפסיק"}, {"en": "She may eat kitniyot", "he": "מותר לה לאכול קטניות"}, {"en": "They eat separately", "he": "אוכלים בנפרד"}], "a": 2, "w": {"en": "Like someone who moves to a new community.", "he": "כמי שעבר לקהילה חדשה."}},
-{"q": {"en": "A few beans fell into an Ashkenazi's Pesaḥ soup. What now?", "he": "כמה שעועיות נפלו למרק של אשכנזי. מה עושים?"}, "o": [{"en": "Throw it all out", "he": "זורקים הכול"}, {"en": "Take them out and eat the soup", "he": "מוציאים אותן ואוכלים את המרק"}, {"en": "Kasher the pot", "he": "מכשירים את הסיר"}, {"en": "Sell it", "he": "מוכרים אותו"}], "a": 1, "w": {"en": "Unlike ḥametz, they're nullified in the majority.", "he": "שלא כחמץ, הן בטלות ברוב."}},
-{"q": {"en": "A baby needs rice cereal. For Ashkenazim?", "he": "תינוק צריך דייסת אורז. לאשכנזים?"}, "o": [{"en": "Forbidden", "he": "אסור"}, {"en": "Allowed, in separate utensils", "he": "מותר, בכלים מיוחדים"}, {"en": "Only before Pesaḥ", "he": "רק לפני פסח"}, {"en": "Only cold", "he": "רק קרה"}], "a": 1, "w": {"en": "The custom doesn't apply where there's a real need like that.", "he": "המנהג אינו נוהג בצורך כזה."}}
+ {
+  "q": {
+   "en": "Must an Ashkenazi sell his rice before Pesaḥ?",
+   "he": "האם אשכנזי חייב לסלק את האורז שבביתו?"
+  },
+  "o": [
+   {
+    "en": "Yes",
+    "he": "כן, למכור"
+   },
+   {
+    "en": "No, he may keep it",
+    "he": "לא, מותר להשהותו ואף ליהנות ממנו"
+   },
+   {
+    "en": "He must burn it",
+    "he": "כן, לשרוף"
+   },
+   {
+    "en": "Only brown rice",
+    "he": "רק אורז מלא"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The custom is only about eating.",
+   "he": "המנהג הוא רק באכילה."
+  }
+ },
+ {
+  "q": {
+   "en": "Why are potatoes allowed?",
+   "he": "מדוע תפוחי אדמה אינם בכלל המנהג?"
+  },
+  "o": [
+   {
+    "en": "They weren't part of the original custom",
+    "he": "הם לא היו באירופה כשנקבע המנהג"
+   },
+   {
+    "en": "They can't be ground",
+    "he": "אי אפשר לעשות מהם קמח"
+   },
+   {
+    "en": "They're a fruit",
+    "he": "הם פרי"
+   },
+   {
+    "en": "The Talmud permits them",
+    "he": "התלמוד התיר אותם במפורש"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "They hadn't reached Europe then.",
+   "he": "רק מה שנהגו לאסור בפועל כלול במנהג."
+  }
+ },
+ {
+  "q": {
+   "en": "An Ashkenazi woman marries a Sephardi man. What does she do?",
+   "he": "בת אשכנז נישאה לבן ספרד. מה דינה בקטניות?"
+  },
+  "o": [
+   {
+    "en": "She never may",
+    "he": "אסור לה לעולם"
+   },
+   {
+    "en": "He must stop",
+    "he": "עליו להפסיק"
+   },
+   {
+    "en": "They eat separately",
+    "he": "כל אחד אוכל לבדו"
+   },
+   {
+    "en": "She may eat kitniyot",
+    "he": "מותר לה לאכול"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Like someone who moves to a new community.",
+   "he": "היא כמי שעברה לתמיד למקום אחר, ואינה צריכה התרת נדרים."
+  }
+ },
+ {
+  "q": {
+   "en": "A few beans fell into an Ashkenazi's Pesaḥ soup. What now?",
+   "he": "כמה שעועיות נפלו לתבשיל של אשכנזי. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Throw it all out",
+    "he": "זורקים הכול"
+   },
+   {
+    "en": "Kasher the pot",
+    "he": "מכשירים את הסיר"
+   },
+   {
+    "en": "Take them out and eat the soup",
+    "he": "מוציאים מה שאפשר, והשאר בטל ברוב"
+   },
+   {
+    "en": "Sell it",
+    "he": "מוכרים לגוי"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Unlike ḥametz, they're nullified in the majority.",
+   "he": "רק אם רוב התבשיל קטניות הוא אסור."
+  }
+ },
+ {
+  "q": {
+   "en": "A baby needs rice cereal. For Ashkenazim?",
+   "he": "תינוק של משפחה אשכנזית צריך דייסת אורז:"
+  },
+  "o": [
+   {
+    "en": "Forbidden",
+    "he": "אסור"
+   },
+   {
+    "en": "Allowed, in separate utensils",
+    "he": "מותר, וראוי לייחד לו כלים"
+   },
+   {
+    "en": "Only before Pesaḥ",
+    "he": "מותר רק לפני פסח"
+   },
+   {
+    "en": "Only cold",
+    "he": "מותר רק קר"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The custom doesn't apply where there's a real need like that.",
+   "he": "וכן חולה, גם כשאין סכנה. בודקים היטב מדגן."
+  }
+ },
+ {
+  "q": {
+   "en": "What's the main ruling on quinoa for Ashkenazim?",
+   "he": "מה עיקר ההלכה בקינואה לאשכנזים?"
+  },
+  "o": [
+   {
+    "en": "Allowed after careful sorting",
+    "he": "מותרת אחרי ברירה היטב"
+   },
+   {
+    "en": "Forbidden like rice",
+    "he": "אסורה כמו אורז"
+   },
+   {
+    "en": "Allowed only for the sick",
+    "he": "מותרת רק לחולים"
+   },
+   {
+    "en": "It's real ḥametz",
+    "he": "היא חמץ גמור"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "It wasn't known when the custom formed, and grain is easy to spot in it.",
+   "he": "היא לא הייתה מוכרת כשנקבע המנהג, וקל להבחין בה בגרגירי דגן."
+  }
+ },
+ {
+  "q": {
+   "en": "Why did many Sephardim avoid rice?",
+   "he": "מדוע נמנעו ספרדים רבים מאורז?"
+  },
+  "o": [
+   {
+    "en": "They hold that rice leavens",
+    "he": "לדעתם אורז מחמיץ"
+   },
+   {
+    "en": "To be like Ashkenazim",
+    "he": "כדי להידמות לאשכנזים"
+   },
+   {
+    "en": "It was too expensive",
+    "he": "הוא היה יקר"
+   },
+   {
+    "en": "Wheat was found in it even after sorting",
+    "he": "נמצאה בו חיטה גם אחרי ברירה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Those who eat it check two or three times.",
+   "he": "האוכלים אותו בודקים פעמיים־שלוש."
+  }
+ }
 ]

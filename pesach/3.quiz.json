@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Why isn't nullifying enough?", "he": "מדוע לא די בביטול?"}, "o": [{"en": "It's in Aramaic", "he": "הוא בארמית"}, {"en": "It works only at night", "he": "הוא מועיל רק בלילה"}, {"en": "It needs a minyan", "he": "צריך לו מניין"}, {"en": "People may not mean it, or may eat what's left", "he": "שמא לא יתכוון באמת, או יאכל ממה שנשאר"}], "a": 3, "w": {"en": "By Torah law alone it would be enough.", "he": "מהתורה לבד היה די בו."}},
-{"q": {"en": "A non-Jewish worker brings his sandwich into your home on Pesaḥ. Allowed?", "he": "עובד גוי מביא כריך לביתך בפסח. מותר?"}, "o": [{"en": "No", "he": "לא"}, {"en": "Only in the kitchen", "he": "רק במטבח"}, {"en": "Yes, but don't eat with him at the same table", "he": "כן, אך לא תאכל איתו באותו שולחן"}, {"en": "Only if he gives you half", "he": "רק אם ייתן לך חצי"}], "a": 2, "w": {"en": "It isn't yours. Clean the table well before you use it.", "he": "הוא אינו שלך. מנקים היטב לפני שאתה משתמש בשולחן."}},
-{"q": {"en": "After the fifth hour you remember a loaf at home. What can you do?", "he": "אחרי השעה החמישית נזכרת בכיכר בבית. מה אפשר?"}, "o": [{"en": "Sell it", "he": "למכור אותה"}, {"en": "Nullify it", "he": "לבטל אותה"}, {"en": "Only destroy it", "he": "רק לבער אותה"}, {"en": "Give it to a neighbor", "he": "לתת לשכן"}], "a": 2, "w": {"en": "It's no longer yours to sell or give up.", "he": "היא כבר אינה ברשותך למכירה או לביטול."}},
-{"q": {"en": "What is the right order?", "he": "מהו הסדר הנכון?"}, "o": [{"en": "Burn, search, sell, nullify", "he": "ביעור, בדיקה, מכירה, ביטול"}, {"en": "Search, nullify, burn, nullify", "he": "בדיקה, ביטול, ביעור, ביטול"}, {"en": "Nullify, burn, search", "he": "ביטול, ביעור, בדיקה"}, {"en": "Search, burn, eat", "he": "בדיקה, ביעור, אכילה"}], "a": 1, "w": {"en": "The second nullifying covers everything, even what you knew about.", "he": "הביטול השני כולל הכול, גם מה שידעת עליו."}},
-{"q": {"en": "Your pension fund owns shares in a bakery. A problem?", "he": "לקרן הפנסיה שלך מניות במאפייה. יש בעיה?"}, "o": [{"en": "Yes, sell the fund", "he": "כן, למכור את הקרן"}, {"en": "No", "he": "לא"}, {"en": "Only on the first day", "he": "רק ביום הראשון"}, {"en": "Only if it's local", "he": "רק אם היא קרובה"}], "a": 1, "w": {"en": "You have no say, so it isn't considered your ḥametz.", "he": "אין לך דעה בניהול, ולכן אינו נחשב חמצך."}}
+ {
+  "q": {
+   "en": "Why isn't nullifying enough?",
+   "he": "מדוע לא הסתפקו חכמים בביטול?"
+  },
+  "o": [
+   {
+    "en": "It's in Aramaic",
+    "he": "מפני שהנוסח בארמית"
+   },
+   {
+    "en": "It works only at night",
+    "he": "מפני שהוא מועיל רק בלילה"
+   },
+   {
+    "en": "It needs a minyan",
+    "he": "מפני שצריך לו עשרה"
+   },
+   {
+    "en": "People may not mean it, or may eat what's left",
+    "he": "שמא לא יבטל בלב שלם, או שיאכל ממה שנשאר בבית"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "By Torah law alone it would be enough.",
+   "he": "מהתורה די היה בו לבדו."
+  }
+ },
+ {
+  "q": {
+   "en": "A non-Jewish worker brings his sandwich into your home on Pesaḥ. Allowed?",
+   "he": "עובד גוי נכנס בפסח לביתך ובידו כריך. מה הדין?"
+  },
+  "o": [
+   {
+    "en": "No",
+    "he": "אסור להכניסו"
+   },
+   {
+    "en": "Only in the kitchen",
+    "he": "מותר רק במטבח"
+   },
+   {
+    "en": "Yes, but don't eat with him at the same table",
+    "he": "מותר, ובלבד שלא תאכל איתו על אותו שולחן"
+   },
+   {
+    "en": "Only if he gives you half",
+    "he": "מותר רק אם ייתן לך חצי"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "It isn't yours. Clean the table well before you use it.",
+   "he": "\"לא ייראה לך\" – שלך אסור, ושל גוי מותר. אחר כך מנקים היטב את השולחן."
+  }
+ },
+ {
+  "q": {
+   "en": "After the fifth hour you remember a loaf at home. What can you do?",
+   "he": "בשעה השישית נזכרת בכיכר לחם שבבית. מה אפשר לעשות?"
+  },
+  "o": [
+   {
+    "en": "Sell it",
+    "he": "למוכרה לגוי"
+   },
+   {
+    "en": "Only destroy it",
+    "he": "רק לבערה מן העולם"
+   },
+   {
+    "en": "Nullify it",
+    "he": "לבטלה"
+   },
+   {
+    "en": "Give it to a neighbor",
+    "he": "לתת אותה לשכן"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "It's no longer yours to sell or give up.",
+   "he": "היא אסורה בהנאה, ולכן כבר אינה נחשבת ברשותך למכירה או לביטול."
+  }
+ },
+ {
+  "q": {
+   "en": "What is the right order?",
+   "he": "מהו סדר ההשבתה?"
+  },
+  "o": [
+   {
+    "en": "Search, nullify, burn, nullify",
+    "he": "בדיקה, ביטול, ביעור, ביטול"
+   },
+   {
+    "en": "Burn, search, sell, nullify",
+    "he": "ביעור, בדיקה, מכירה, ביטול"
+   },
+   {
+    "en": "Nullify, burn, search",
+    "he": "ביטול, ביעור, בדיקה"
+   },
+   {
+    "en": "Search, burn, eat",
+    "he": "בדיקה, ביעור, אכילה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The second nullifying covers everything, even what you knew about.",
+   "he": "הביטול השני כולל את כל החמץ, גם מה שראית וידעת עליו."
+  }
+ },
+ {
+  "q": {
+   "en": "Your pension fund owns shares in a bakery. A problem?",
+   "he": "קופת הגמל שלך השקיעה בחברה שיש לה חמץ. האם עברת?"
+  },
+  "o": [
+   {
+    "en": "Yes, sell the fund",
+    "he": "כן, חובה למכור את הקופה"
+   },
+   {
+    "en": "Only on the first day",
+    "he": "רק ביום הראשון"
+   },
+   {
+    "en": "Only if it's local",
+    "he": "רק אם המפעל קרוב"
+   },
+   {
+    "en": "No",
+    "he": "לא"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "You have no say, so it isn't considered your ḥametz.",
+   "he": "אין לך סמכות בענייני החברה, ולכן הרכוש אינו נחשב שלך; ויש מחמירים."
+  }
+ },
+ {
+  "q": {
+   "en": "A Jewish insurance company insures a non-Jew's bakery over Pesaḥ. Allowed?",
+   "he": "חברת ביטוח יהודית מבטחת בפסח מאפייה של גוי. מותר?"
+  },
+  "o": [
+   {
+    "en": "No, it's responsible for it",
+    "he": "לא, היא אחראית עליו"
+   },
+   {
+    "en": "Only if it's sold first",
+    "he": "רק אם מוכרים קודם"
+   },
+   {
+    "en": "Yes, the ḥametz stays on his premises",
+    "he": "כן, החמץ נשאר ברשותו של הגוי"
+   },
+   {
+    "en": "Only outside Israel",
+    "he": "רק בחו\"ל"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Responsibility makes it \"yours\" only when it's in your place.",
+   "he": "האחריות עושה אותו \"שלך\" רק כשהוא נמצא ברשותך."
+  }
+ },
+ {
+  "q": {
+   "en": "The calendar shows two deadlines for eating ḥametz. Which can you rely on?",
+   "he": "בלוח כתובים שני זמנים לסוף אכילת חמץ. על איזה אפשר לסמוך?"
+  },
+  "o": [
+   {
+    "en": "Only the earlier one",
+    "he": "רק על המוקדם"
+   },
+   {
+    "en": "The later one, though the earlier is better",
+    "he": "על המאוחר, אף שעדיף המוקדם"
+   },
+   {
+    "en": "The average of the two",
+    "he": "על הממוצע"
+   },
+   {
+    "en": "The later one only for children",
+    "he": "על המאוחר רק לקטנים"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The deadline is rabbinic, so we may be lenient.",
+   "he": "הגבול מדברי חכמים, ולכן מקילים."
+  }
+ }
 ]

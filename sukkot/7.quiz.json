@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Why is She-heḥeyanu said on Shemini Atzeret?", "he": "מדוע מברכים שהחיינו בשמיני עצרת?"}, "o": [{"en": "Because of the new lulav", "he": "בגלל הלולב החדש"}, {"en": "Because it rains", "he": "בגלל הגשם"}, {"en": "To mark the end of the year", "he": "לציון סוף השנה"}, {"en": "It is a festival in its own right", "he": "הוא רגל בפני עצמו"}], "a": 3, "w": {"en": "In other ways it still continues Sukkot.", "he": "מבחינות אחרות הוא המשך לסוכות."}},
-{"q": {"en": "When do we start mentioning rain?", "he": "מתי מתחילים להזכיר גשם?"}, "o": [{"en": "First night of Sukkot", "he": "ליל ראשון של סוכות"}, {"en": "7 Ḥeshvan", "he": "ז' בחשוון"}, {"en": "Musaf of Shemini Atzeret", "he": "מוסף של שמיני עצרת"}, {"en": "Rosh Ha-shana", "he": "ראש השנה"}], "a": 2, "w": {"en": "7 Ḥeshvan is for asking for rain, in Israel.", "he": "ז' בחשוון הוא לשאלת גשמים, בארץ."}},
-{"q": {"en": "Why begin Bereishit right away?", "he": "מדוע מתחילים מיד בראשית?"}, "o": [{"en": "To save time next week", "he": "לחסוך זמן בשבוע הבא"}, {"en": "To give another honor", "he": "כדי לחלק עוד כיבוד"}, {"en": "To show we never take leave of the Torah", "he": "להראות שאיננו נפרדים מהתורה"}, {"en": "Because the scroll is open", "he": "כי הספר כבר פתוח"}], "a": 2, "w": {"en": "Ḥatan Bereishit follows Ḥatan Torah at once.", "he": "חתן בראשית בא מיד אחרי חתן תורה."}},
-{"q": {"en": "Which book is the haftara from?", "he": "מאיזה ספר ההפטרה?"}, "o": [{"en": "Yona", "he": "יונה"}, {"en": "Yehoshua", "he": "יהושע"}, {"en": "Yeshayahu", "he": "ישעיהו"}, {"en": "Melakhim", "he": "מלכים"}], "a": 1, "w": {"en": "It speaks about entering the Land and holding on to Torah.", "he": "הוא עוסק בכניסה לארץ ובדבקות בתורה."}},
-{"q": {"en": "Someone drinks a lot during hakafot. What must he watch?", "he": "מי ששותה הרבה בהקפות, על מה ישגיח?"}, "o": [{"en": "Not to sing", "he": "לא לשיר"}, {"en": "To be sober for Musaf and Minḥa", "he": "להיות פיכח למוסף ולמנחה"}, {"en": "Not to hold a siddur", "he": "לא להחזיק סידור"}, {"en": "To leave early", "he": "לצאת מוקדם"}], "a": 1, "w": {"en": "The Amida and Birkat Kohanim aren't said when drunk.", "he": "אין מתפללים עמידה ואין נושאים כפיים בשכרות."}}
+ {
+  "q": {
+   "en": "Why is She-heḥeyanu said on Shemini Atzeret?",
+   "he": "מדוע מברכים שהחיינו בליל שמיני עצרת?"
+  },
+  "o": [
+   {
+    "en": "Because of the new lulav",
+    "he": "בגלל הלולב"
+   },
+   {
+    "en": "Because it rains",
+    "he": "בגלל תפילת הגשם"
+   },
+   {
+    "en": "To mark the end of the year",
+    "he": "כדי לציין את סוף השנה"
+   },
+   {
+    "en": "It is a festival in its own right",
+    "he": "הוא רגל בפני עצמו"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "In other ways it still continues Sukkot.",
+   "he": "הברכה של ליל סוכות הראשון אינה מועילה לו."
+  }
+ },
+ {
+  "q": {
+   "en": "When do we start mentioning rain?",
+   "he": "ממתי מזכירים \"משיב הרוח ומוריד הגשם\"?"
+  },
+  "o": [
+   {
+    "en": "First night of Sukkot",
+    "he": "מליל ראשון של סוכות"
+   },
+   {
+    "en": "7 Ḥeshvan",
+    "he": "מז' במרחשוון"
+   },
+   {
+    "en": "Musaf of Shemini Atzeret",
+    "he": "ממוסף של שמיני עצרת"
+   },
+   {
+    "en": "Rosh Ha-shana",
+    "he": "מראש השנה"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "7 Ḥeshvan is for asking for rain, in Israel.",
+   "he": "בז' במרחשוון מתחילים לבקש \"טל ומטר\" בארץ."
+  }
+ },
+ {
+  "q": {
+   "en": "Why begin Bereishit right away?",
+   "he": "מדוע קוראים בבראשית מיד אחרי הסיום?"
+  },
+  "o": [
+   {
+    "en": "To save time next week",
+    "he": "כדי לקצר את השבת הבאה"
+   },
+   {
+    "en": "To show we never take leave of the Torah",
+    "he": "להראות שאיננו נפרדים מהתורה אפילו לשעה קלה"
+   },
+   {
+    "en": "To give another honor",
+    "he": "כדי לחלק עוד כיבוד"
+   },
+   {
+    "en": "Because the scroll is open",
+    "he": "מפני שהספר כבר פתוח"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Ḥatan Bereishit follows Ḥatan Torah at once.",
+   "he": "העלייה הזו נקראת 'חתן בראשית', והיא בספר נוסף."
+  }
+ },
+ {
+  "q": {
+   "en": "Which book is the haftara from?",
+   "he": "מאיזה ספר ההפטרה של שמחת תורה?"
+  },
+  "o": [
+   {
+    "en": "Yehoshua",
+    "he": "יהושע"
+   },
+   {
+    "en": "Yona",
+    "he": "יונה"
+   },
+   {
+    "en": "Yeshayahu",
+    "he": "ישעיהו"
+   },
+   {
+    "en": "Melakhim",
+    "he": "מלכים"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "It speaks about entering the Land and holding on to Torah.",
+   "he": "תכלית התורה לקיימה בארץ, ונאמר שם \"לא ימוש ספר התורה הזה מפיך\"."
+  }
+ },
+ {
+  "q": {
+   "en": "Someone drinks a lot during hakafot. What must he watch?",
+   "he": "מי ששותה יין בהקפות, במה ייזהר?"
+  },
+  "o": [
+   {
+    "en": "Not to sing",
+    "he": "שלא ישיר"
+   },
+   {
+    "en": "Not to hold a siddur",
+    "he": "שלא יחזיק סידור"
+   },
+   {
+    "en": "To leave early",
+    "he": "שלא יישאר עד הסוף"
+   },
+   {
+    "en": "To be sober for Musaf and Minḥa",
+    "he": "שדעתו תהיה צלולה למוסף ולמנחה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "The Amida and Birkat Kohanim aren't said when drunk.",
+   "he": "אסור לשתוי להתפלל עמידה, ואסור לכהן שתוי לעלות לדוכן."
+  }
+ },
+ {
+  "q": {
+   "en": "You forgot to say \"morid ha-geshem\" at Musaf but said \"morid ha-tal.\" Do you repeat?",
+   "he": "שכחת לומר \"מוריד הגשם\" במוסף, אבל אמרת \"מוריד הטל\". האם חוזרים?"
+  },
+  "o": [
+   {
+    "en": "Yes",
+    "he": "כן"
+   },
+   {
+    "en": "Only the second berakha",
+    "he": "רק את הברכה השנייה"
+   },
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Only if you're the ḥazan",
+    "he": "רק אם אתה שליח ציבור"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Forgetting the request for rain after 7 Ḥeshvan is different: that you do have to make up.",
+   "he": "שכחת הבקשה אחרי ז' במרחשוון שונה: אותה חייבים להשלים."
+  }
+ },
+ {
+  "q": {
+   "en": "Why shouldn't Ḥatan Torah go right on to be Ḥatan Bereishit?",
+   "he": "מדוע חתן תורה לא יעלה מיד לחתן בראשית?"
+  },
+  "o": [
+   {
+    "en": "He would be too tired",
+    "he": "הוא יתעייף"
+   },
+   {
+    "en": "It would look as if the first scroll was invalid",
+    "he": "ייראה כאילו הספר הראשון היה פסול"
+   },
+   {
+    "en": "A person may have only one aliya a year",
+    "he": "מותר לעלות פעם אחת בשנה"
+   },
+   {
+    "en": "It's unfair",
+    "he": "זה לא הוגן"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Others who already had an aliya that day may take one of the special ones.",
+   "he": "אחרים שכבר עלו באותו יום רשאים לעלות לאחת החשובות."
+  }
+ }
 ]

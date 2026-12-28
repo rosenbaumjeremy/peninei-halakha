@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Which can be used as sekhakh?", "he": "מה כשר לסיכוך?"}, "o": [{"en": "A living vine", "he": "גפן מחוברת"}, {"en": "Cut palm branches", "he": "כפות תמרים קצוצות"}, {"en": "A plastic net", "he": "רשת פלסטיק"}, {"en": "Old bed slats", "he": "קרשים ממיטה ישנה"}], "a": 1, "w": {"en": "It must grow, be detached, and not come from a utensil.", "he": "צריך שיגדל מהארץ, יהיה תלוש ולא יבוא מכלי."}},
-{"q": {"en": "You put the sekhakh up before the walls. What's the problem?", "he": "הנחת סכך לפני הדפנות. מה הבעיה?"}, "o": [{"en": "The sekhakh must be what completes the sukka", "he": "הסכך צריך להיות מה שמשלים את הסוכה"}, {"en": "The walls may fall", "he": "הדפנות עלולות ליפול"}, {"en": "It is not pretty", "he": "זה לא יפה"}, {"en": "There is no problem at all", "he": "אין שום בעיה"}], "a": 0, "w": {"en": "\"Make it\", not \"already made\". Many invalidate it.", "he": "\"תעשה ולא מן העשוי\". רבים פוסלים."}},
-{"q": {"en": "A tree branch spreads over most of your sukka. Is it kosher?", "he": "ענף עץ מכסה את רוב הסוכה. כשרה?"}, "o": [{"en": "No, it must be under open sky", "he": "לא, צריך להיות תחת השמיים"}, {"en": "Yes, a tree is natural", "he": "כן, עץ הוא טבעי"}, {"en": "Yes, by day", "he": "כן, ביום"}, {"en": "Only if the tree is fruit-bearing", "he": "רק אם זה עץ פרי"}], "a": 0, "w": {"en": "A tall building beside it, though, is fine.", "he": "בניין גבוה לצידה, לעומת זאת, אינו מפריע."}},
-{"q": {"en": "You want to eat the fruit hanging as decorations during the festival. When is it allowed?", "he": "רוצים לאכול בחג פירות שנתלו לנוי. מתי מותר?"}, "o": [{"en": "Any time", "he": "בכל עת"}, {"en": "Only on Shabbat", "he": "רק בשבת"}, {"en": "Only if they fell", "he": "רק אם נפלו"}, {"en": "Only if you made a condition beforehand", "he": "רק אם התנו מראש"}], "a": 3, "w": {"en": "Otherwise they're set aside for the mitzva.", "he": "אחרת הם מוקצים למצוותם."}},
-{"q": {"en": "A gap in the sekhakh is 25 cm wide. May you sit under it?", "he": "רווח של 25 ס\"מ בסכך. מותר לשבת תחתיו?"}, "o": [{"en": "Yes", "he": "כן"}, {"en": "Only to sleep", "he": "רק לישון"}, {"en": "Only at night", "he": "רק בלילה"}, {"en": "No", "he": "לא"}], "a": 3, "w": {"en": "From 3 tefaḥim (about 22 cm) the space under it isn't kosher.", "he": "משלושה טפחים (כ־22 ס\"מ) המקום שתחתיו פסול."}}
+ {
+  "q": {
+   "en": "Which can be used as sekhakh?",
+   "he": "במה מותר לסכך?"
+  },
+  "o": [
+   {
+    "en": "A living vine",
+    "he": "בגפן שמחוברת לקרקע"
+   },
+   {
+    "en": "A plastic net",
+    "he": "ברשת פלסטיק"
+   },
+   {
+    "en": "Cut palm branches",
+    "he": "בכפות תמרים קצוצות"
+   },
+   {
+    "en": "Old bed slats",
+    "he": "בשברי מיטה ישנה"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "It must grow, be detached, and not come from a utensil.",
+   "he": "הסכך צריך להיות מן הצומח, תלוש, ולא מדבר שנעשה כלי; ובשברי כלים אסרו חכמים."
+  }
+ },
+ {
+  "q": {
+   "en": "You put the sekhakh up before the walls. What's the problem?",
+   "he": "הניחו את הסכך לפני הדפנות. מה החיסרון?"
+  },
+  "o": [
+   {
+    "en": "The walls may fall",
+    "he": "הדפנות עלולות ליפול"
+   },
+   {
+    "en": "The sekhakh must be what completes the sukka",
+    "he": "הסוכה צריכה להיעשות על ידי הנחת הסכך"
+   },
+   {
+    "en": "It is not pretty",
+    "he": "אין בזה הידור"
+   },
+   {
+    "en": "There is no problem at all",
+    "he": "אין בזה שום חיסרון"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "\"Make it\", not \"already made\". Many invalidate it.",
+   "he": "\"תעשה ולא מן העשוי\", ורבים פוסלים. די שהקימו תחילה דופן בגובה טפח סמוך לסכך."
+  }
+ },
+ {
+  "q": {
+   "en": "A tree branch spreads over most of your sukka. Is it kosher?",
+   "he": "סוכה שהוקמה תחת ענפי אילן שמסתירים את רובה:"
+  },
+  "o": [
+   {
+    "en": "No, it must be under open sky",
+    "he": "פסולה, כי צריך שתהיה תחת כיפת השמיים"
+   },
+   {
+    "en": "Yes, a tree is natural",
+    "he": "כשרה, כי העץ הוא מן הצומח"
+   },
+   {
+    "en": "Yes, by day",
+    "he": "כשרה ביום בלבד"
+   },
+   {
+    "en": "Only if the tree is fruit-bearing",
+    "he": "כשרה אם זה אילן מאכל"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "A tall building beside it, though, is fine.",
+   "he": "דווקא הסכך צריך לסוכך על היושב. בניין שעומד מן הצד אינו פוסל."
+  }
+ },
+ {
+  "q": {
+   "en": "You want to eat the fruit hanging as decorations during the festival. When is it allowed?",
+   "he": "מתי מותר לאכול בחג פירות שנתלו לנוי בסוכה?"
+  },
+  "o": [
+   {
+    "en": "Any time",
+    "he": "בכל עת"
+   },
+   {
+    "en": "Only on Shabbat",
+    "he": "בשבת בלבד"
+   },
+   {
+    "en": "Only if they fell",
+    "he": "רק אם נפלו מעצמם"
+   },
+   {
+    "en": "Only if you made a condition beforehand",
+    "he": "רק אם התנה על כך לפני החג"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Otherwise they're set aside for the mitzva.",
+   "he": "בלי תנאי הם מוקצים למצוותם."
+  }
+ },
+ {
+  "q": {
+   "en": "A gap in the sekhakh is 25 cm wide. May you sit under it?",
+   "he": "בסכך יש אוויר ברוחב 25 ס\"מ. האם יושבים תחתיו?"
+  },
+  "o": [
+   {
+    "en": "Yes",
+    "he": "כן"
+   },
+   {
+    "en": "Only to sleep",
+    "he": "רק לשינה"
+   },
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Only at night",
+    "he": "רק בלילה"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "From 3 tefaḥim (about 22 cm) the space under it isn't kosher.",
+   "he": "אוויר של שלושה טפחים (כ־24 ס\"מ) פוסל את המקום שתחתיו."
+  }
+ },
+ {
+  "q": {
+   "en": "Your sukka frame is metal. What's the best way to lay the sekhakh?",
+   "he": "מסגרת הסוכה מברזל. איך הכי טוב להניח את הסכך?"
+  },
+  "o": [
+   {
+    "en": "Tied with zip ties to the metal",
+    "he": "קשור באזיקונים אל הברזל"
+   },
+   {
+    "en": "On wooden beams laid across the metal",
+    "he": "על קורות עץ שמונחות על הברזל"
+   },
+   {
+    "en": "It can't be used",
+    "he": "אי אפשר להשתמש בה"
+   },
+   {
+    "en": "Only over a cloth",
+    "he": "רק על גבי בד"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "This respects the strict view. Straight on the metal is still kosher, with a berakha.",
+   "he": "כך חוששים לדעת המחמירים. גם ישר על הברזל כשר ומברכים."
+  }
+ },
+ {
+  "q": {
+   "en": "Someone sleeps on the lower level of a bunk bed with a meter between the levels. Is he yotzei?",
+   "he": "אדם ישן בקומה התחתונה של מיטת קומתיים, ומטר מפריד בין הקומות. האם יצא?"
+  },
+  "o": [
+   {
+    "en": "No, there's a separate space of over 10 tefaḥim",
+    "he": "לא, יש חלל נפרד של יותר מעשרה טפחים"
+   },
+   {
+    "en": "Yes, always",
+    "he": "כן, תמיד"
+   },
+   {
+    "en": "Yes, if the sukka is large",
+    "he": "כן, אם הסוכה גדולה"
+   },
+   {
+    "en": "Yes, if he said the berakha",
+    "he": "כן, אם בירך"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "With less than 10 tefaḥim (about 76 cm) the space doesn't count on its own, and he's yotzei.",
+   "he": "בפחות מעשרה טפחים (כ־76 ס\"מ) החלל אינו חשוב לעצמו, ויצא."
+  }
+ }
 ]

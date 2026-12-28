@@ -1,7 +1,205 @@
 [
-{"q": {"en": "A tasteless pill may contain wheat starch, and you have mild pain. May you take it?", "he": "כדור חסר טעם אולי מכיל עמילן חיטה, ויש לך כאב קל. מותר?"}, "o": [{"en": "No", "he": "לא"}, {"en": "Yes", "he": "כן"}, {"en": "Only if you're in danger", "he": "רק בסכנה"}, {"en": "Only at night", "he": "רק בלילה"}], "a": 1, "w": {"en": "It isn't food, so most poskim permit it.", "he": "הוא אינו אוכל, ולכן רוב הפוסקים מתירים."}},
-{"q": {"en": "Which needs a kosher-for-Pesaḥ label?", "he": "מה צריך הכשר לפסח?"}, "o": [{"en": "Flavored toothpaste", "he": "משחת שיניים בטעם"}, {"en": "Laundry powder", "he": "אבקת כביסה"}, {"en": "Shoe polish", "he": "משחת נעליים"}, {"en": "Floor cleaner", "he": "נוזל לרצפה"}], "a": 0, "w": {"en": "It has a pleasant taste, like food.", "he": "יש לה טעם נעים, כמו אוכל."}},
-{"q": {"en": "Why can't egg matza be used for the Seder mitzva?", "he": "מדוע מצה עשירה אינה מועילה למצוות הסדר?"}, "o": [{"en": "The Torah calls for poor man's bread", "he": "התורה דורשת לחם עוני"}, {"en": "It is too thick", "he": "היא עבה מדי"}, {"en": "It's always ḥametz", "he": "היא תמיד חמץ"}, {"en": "It spoils quickly", "he": "היא מתקלקלת מהר"}], "a": 0, "w": {"en": "The added flavor makes it \"rich\".", "he": "הטעם הנוסף הופך אותה ל\"עשירה\"."}},
-{"q": {"en": "Your host's custom is not to eat gebrokts. Yours is to eat it. Basic halakha?", "he": "מנהג מארחך לא לאכול שרויה, ומנהגך לאכול. מה מעיקר הדין?"}, "o": [{"en": "It's forbidden to all", "he": "אסור לכולם"}, {"en": "It's a mitzva to eat it", "he": "מצווה לאכול"}, {"en": "Allowed only on the last day for everyone", "he": "מותר לכולם רק ביום האחרון"}, {"en": "It's permitted, but respect the custom", "he": "מותר, ומכבדים את המנהג"}], "a": 3, "w": {"en": "Baked matza can no longer become ḥametz.", "he": "מצה אפויה אינה מחמיצה עוד."}},
-{"q": {"en": "Eggs: what's the simple solution?", "he": "ביצים: מה הפתרון הפשוט?"}, "o": [{"en": "Boil them twice", "he": "לבשל פעמיים"}, {"en": "Peel them outside", "he": "לקלף בחוץ"}, {"en": "Avoid them", "he": "להימנע מהן"}, {"en": "Buy them before Pesaḥ", "he": "לקנות לפני פסח"}], "a": 3, "w": {"en": "What the hen ate before Pesaḥ doesn't matter.", "he": "מה שהתרנגולת אכלה לפני פסח אינו משנה."}}
+ {
+  "q": {
+   "en": "A tasteless pill may contain wheat starch, and you have mild pain. May you take it?",
+   "he": "כדור חסר טעם, אולי יש בו עמילן חיטה, ואתה סובל מכאב קל. מותר?"
+  },
+  "o": [
+   {
+    "en": "Yes",
+    "he": "כן, גם בלי לברר"
+   },
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Only if you're in danger",
+    "he": "רק בסכנת חיים"
+   },
+   {
+    "en": "Only at night",
+    "he": "רק בלילה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "It isn't food, so most poskim permit it.",
+   "he": "הוא נפסל מאכילת כלב לפני פסח; כך דעת רוב הפוסקים."
+  }
+ },
+ {
+  "q": {
+   "en": "Which needs a kosher-for-Pesaḥ label?",
+   "he": "איזה מאלה צריך כשרות לפסח?"
+  },
+  "o": [
+   {
+    "en": "Laundry powder",
+    "he": "אבקת כביסה"
+   },
+   {
+    "en": "Shoe polish",
+    "he": "משחת נעליים"
+   },
+   {
+    "en": "Floor cleaner",
+    "he": "נוזל לשטיפת רצפה"
+   },
+   {
+    "en": "Flavored toothpaste",
+    "he": "משחת שיניים"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "It has a pleasant taste, like food.",
+   "he": "יש בה טעם, ולכן דינה כמאכל."
+  }
+ },
+ {
+  "q": {
+   "en": "Why can't egg matza be used for the Seder mitzva?",
+   "he": "מדוע אין יוצאים במצה עשירה בליל הסדר?"
+  },
+  "o": [
+   {
+    "en": "It is too thick",
+    "he": "היא עבה מדי"
+   },
+   {
+    "en": "It's always ḥametz",
+    "he": "היא תמיד חמץ"
+   },
+   {
+    "en": "The Torah calls for poor man's bread",
+    "he": "התורה קראה למצה לחם עוני"
+   },
+   {
+    "en": "It spoils quickly",
+    "he": "היא מתקלקלת מהר"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "The added flavor makes it \"rich\".",
+   "he": "יש בה טעם נוסף על קמח ומים."
+  }
+ },
+ {
+  "q": {
+   "en": "Your host's custom is not to eat gebrokts. Yours is to eat it. Basic halakha?",
+   "he": "מה דין מצה שרויה?"
+  },
+  "o": [
+   {
+    "en": "It's forbidden to all",
+    "he": "אסורה לכולם"
+   },
+   {
+    "en": "It's permitted, but respect the custom",
+    "he": "מותרת, ומכבדים את מי שנמנע ממנה"
+   },
+   {
+    "en": "It's a mitzva to eat it",
+    "he": "מצווה לאוכלה"
+   },
+   {
+    "en": "Allowed only on the last day for everyone",
+    "he": "מותרת רק ביום האחרון"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Baked matza can no longer become ḥametz.",
+   "he": "אחרי אפייה גמורה אין כוח חימוץ; החסידים נהגו להחמיר על עצמם."
+  }
+ },
+ {
+  "q": {
+   "en": "Eggs: what's the simple solution?",
+   "he": "מה הפתרון הפשוט לחשש בביצים?"
+  },
+  "o": [
+   {
+    "en": "Buy them before Pesaḥ",
+    "he": "לקנות ביצים שהוטלו לפני פסח"
+   },
+   {
+    "en": "Boil them twice",
+    "he": "לבשל אותן פעמיים"
+   },
+   {
+    "en": "Peel them outside",
+    "he": "לקלף אותן בחוץ"
+   },
+   {
+    "en": "Avoid them",
+    "he": "לא לאכול ביצים"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "What the hen ate before Pesaḥ doesn't matter.",
+   "he": "מה שהתרנגולות אכלו לפני פסח – בהיתר אכלו."
+  }
+ },
+ {
+  "q": {
+   "en": "A seriously ill person needs a medicine made of real ḥametz. What should he do?",
+   "he": "חולה מסוכן צריך תרופה שהיא חמץ גמור. מה יעשה?"
+  },
+  "o": [
+   {
+    "en": "Wait until after Pesaḥ",
+    "he": "ימתין עד אחרי פסח"
+   },
+   {
+    "en": "Take only half",
+    "he": "ייקח רק חצי"
+   },
+   {
+    "en": "Take it only at night",
+    "he": "ייקח רק בלילה"
+   },
+   {
+    "en": "Take it; it's a mitzva",
+    "he": "ייקח אותה, וזו מצווה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Saving life overrides the prohibition.",
+   "he": "פיקוח נפש דוחה את איסור חמץ."
+  }
+ },
+ {
+  "q": {
+   "en": "Need you buy all your milk before Pesaḥ?",
+   "he": "האם צריך לקנות את כל החלב לפני פסח?"
+  },
+  "o": [
+   {
+    "en": "Yes, always",
+    "he": "כן, תמיד"
+   },
+   {
+    "en": "Only Ashkenazim",
+    "he": "רק אשכנזים"
+   },
+   {
+    "en": "No, dairies use barns prepared for Pesaḥ",
+    "he": "לא, המחלבות משתמשות ברפתות שהוכשרו לפסח"
+   },
+   {
+    "en": "Only for children",
+    "he": "רק לילדים"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Milk milked before the deadline is fine for all in any case.",
+   "he": "חלב שנחלב לפני הזמן מותר בכל מקרה לכולם."
+  }
+ }
 ]

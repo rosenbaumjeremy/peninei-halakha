@@ -1,7 +1,205 @@
 [
-{"q": {"en": "How does the morning bitul differ from the night one?", "he": "במה שונה הביטול בבוקר מזה שבלילה?"}, "o": [{"en": "It is said in shul", "he": "אומרים אותו בבית הכנסת"}, {"en": "It is silent", "he": "הוא בלחש"}, {"en": "It has a berakha", "he": "יש לו ברכה"}, {"en": "It includes all ḥametz, even what you know of", "he": "הוא כולל את כל החמץ, גם הידוע"}], "a": 3, "w": {"en": "At night you still keep some for breakfast and burning.", "he": "בלילה עוד משאירים לאכילה ולשריפה."}},
-{"q": {"en": "Someone says the bitul in Aramaic, thinking it's a prayer. Did it work?", "he": "אדם אמר את הביטול בארמית וחשב שזו תפילה. הועיל?"}, "o": [{"en": "Yes", "he": "כן"}, {"en": "Only at night", "he": "רק בלילה"}, {"en": "No", "he": "לא"}, {"en": "Only in Israel", "he": "רק בארץ"}], "a": 2, "w": {"en": "You have to understand that you're giving up the ḥametz.", "he": "צריך להבין שמוותרים על החמץ."}},
-{"q": {"en": "Why burn before the second bitul?", "he": "מדוע שורפים לפני הביטול השני?"}, "o": [{"en": "Fire burns better", "he": "האש בוערת טוב יותר"}, {"en": "To save time", "he": "כדי לחסוך זמן"}, {"en": "So that what you burn is still yours", "he": "כדי שמה ששורפים יהיה עדיין שלך"}, {"en": "It doesn't matter", "he": "אין לזה חשיבות"}], "a": 2, "w": {"en": "Leave enough time to nullify before the hour ends.", "he": "משאירים זמן לבטל לפני סוף השעה."}},
-{"q": {"en": "You find a cookie on the first day of Pesaḥ (you did nullify). What now?", "he": "מצאת עוגייה ביום הראשון של פסח (וביטלת). מה עושים?"}, "o": [{"en": "Burn it now", "he": "שורפים עכשיו"}, {"en": "Cover it and burn it after Yom Tov", "he": "מכסים ושורפים אחרי יום טוב"}, {"en": "Eat it quickly", "he": "אוכלים מהר"}, {"en": "Hand it to a guest", "he": "נותנים לאורח"}], "a": 1, "w": {"en": "It's muktzeh, so it can't be handled.", "he": "הוא מוקצה, ואין לטלטלו."}},
-{"q": {"en": "You plan to use your nullified whiskey after Pesaḥ. Is the bitul good?", "he": "אתה מתכנן להשתמש אחרי פסח בוויסקי שביטלת. הביטול תקף?"}, "o": [{"en": "Yes", "he": "כן"}, {"en": "No, it wasn't sincere", "he": "לא, הוא לא היה בלב שלם"}, {"en": "Yes, if it's sealed", "he": "כן, אם הוא סגור"}, {"en": "Yes, for a small bottle", "he": "כן, בבקבוק קטן"}], "a": 1, "w": {"en": "For that, sell it instead.", "he": "בשביל זה מוכרים."}}
+ {
+  "q": {
+   "en": "How does the morning bitul differ from the night one?",
+   "he": "במה שונה ביטול היום מביטול הלילה?"
+  },
+  "o": [
+   {
+    "en": "It is said in shul",
+    "he": "אומרים אותו בבית הכנסת"
+   },
+   {
+    "en": "It includes all ḥametz, even what you know of",
+    "he": "הוא כולל את כל החמץ, גם מה שראינו"
+   },
+   {
+    "en": "It is silent",
+    "he": "אומרים אותו בלחש"
+   },
+   {
+    "en": "It has a berakha",
+    "he": "מברכים עליו"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "At night you still keep some for breakfast and burning.",
+   "he": "בלילה עוד משאירים חמץ לאכילה ולשריפה."
+  }
+ },
+ {
+  "q": {
+   "en": "Someone says the bitul in Aramaic, thinking it's a prayer. Did it work?",
+   "he": "אדם אמר את הביטול בארמית וחשב שזו תפילה. האם ביטל?"
+  },
+  "o": [
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Yes",
+    "he": "כן"
+   },
+   {
+    "en": "Only at night",
+    "he": "רק בלילה"
+   },
+   {
+    "en": "Only in Israel",
+    "he": "רק בארץ"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "You have to understand that you're giving up the ḥametz.",
+   "he": "צריך להבין את התוכן הכללי; אפשר לומר בכל שפה."
+  }
+ },
+ {
+  "q": {
+   "en": "Why burn before the second bitul?",
+   "he": "מדוע שורפים לפני הביטול השני?"
+  },
+  "o": [
+   {
+    "en": "Fire burns better",
+    "he": "כדי שהאש תבער יפה"
+   },
+   {
+    "en": "To save time",
+    "he": "כדי לחסוך זמן"
+   },
+   {
+    "en": "It doesn't matter",
+    "he": "אין לזה חשיבות"
+   },
+   {
+    "en": "So that what you burn is still yours",
+    "he": "אחרי הביטול החמץ כבר אינו שלו, ולא יקיים בו ביעור"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Leave enough time to nullify before the hour ends.",
+   "he": "די שכזית נשרף, ואז אומרים את הביטול לפני סוף השעה החמישית."
+  }
+ },
+ {
+  "q": {
+   "en": "You find a cookie on the first day of Pesaḥ (you did nullify). What now?",
+   "he": "מצאת עוגייה ביום טוב הראשון של פסח, אחרי שביטלת כדין. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Burn it now",
+    "he": "שורפים מיד"
+   },
+   {
+    "en": "Eat it quickly",
+    "he": "אוכלים מהר"
+   },
+   {
+    "en": "Cover it and burn it after Yom Tov",
+    "he": "מכסים בכלי, ושורפים במוצאי החג"
+   },
+   {
+    "en": "Hand it to a guest",
+    "he": "נותנים לאורח"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "It's muktzeh, so it can't be handled.",
+   "he": "החמץ מוקצה, ואסור לטלטלו."
+  }
+ },
+ {
+  "q": {
+   "en": "You plan to use your nullified whiskey after Pesaḥ. Is the bitul good?",
+   "he": "ביטלת חמץ, ובכוונתך להשתמש בו אחרי פסח. מה דין הביטול?"
+  },
+  "o": [
+   {
+    "en": "Yes",
+    "he": "תקף"
+   },
+   {
+    "en": "No, it wasn't sincere",
+    "he": "אינו ביטול"
+   },
+   {
+    "en": "Yes, if it's sealed",
+    "he": "תקף אם הבקבוק סגור"
+   },
+   {
+    "en": "Yes, for a small bottle",
+    "he": "תקף בכמות קטנה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "For that, sell it instead.",
+   "he": "צריך להסכים שהחמץ בטל לעולם. מי שרוצה לשמור – ימכור."
+  }
+ },
+ {
+  "q": {
+   "en": "On Ḥol Ha-mo'ed you find crackers. Can you just pour bleach on them?",
+   "he": "בחול המועד מצאת קרקרים. האם די לשפוך עליהם אקונומיקה?"
+  },
+  "o": [
+   {
+    "en": "No, they must be fully destroyed",
+    "he": "לא, צריך לכלות אותם לגמרי"
+   },
+   {
+    "en": "Yes",
+    "he": "כן"
+   },
+   {
+    "en": "Yes, if they're outside",
+    "he": "כן, אם הם בחוץ"
+   },
+   {
+    "en": "Yes, if you said bitul",
+    "he": "כן, אם אמרת ביטול"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Spoiling works only before the prohibition begins. Now burn, crumble or flush them.",
+   "he": "קלקול מועיל רק לפני שהתחיל האיסור. עכשיו שורפים, מפוררים או מורידים באסלה."
+  }
+ },
+ {
+  "q": {
+   "en": "Your dough became ḥametz on Ḥol Ha-mo'ed. Is there a berakha on destroying it?",
+   "he": "בצק החמיץ לך בחול המועד. האם מברכים על ביעורו?"
+  },
+  "o": [
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Only if it's a large amount",
+    "he": "רק בכמות גדולה"
+   },
+   {
+    "en": "Only before midday",
+    "he": "רק לפני חצות"
+   },
+   {
+    "en": "Yes",
+    "he": "כן"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "It didn't exist when you searched, so that berakha didn't cover it.",
+   "he": "הוא לא היה קיים בזמן הבדיקה, ולכן הברכה ההיא לא חלה עליו."
+  }
+ }
 ]

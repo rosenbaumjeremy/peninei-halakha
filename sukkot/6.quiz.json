@@ -1,7 +1,205 @@
 [
-{"q": {"en": "What is decided on Sukkot and sealed on Hoshana Rabba?", "he": "על מה נידונים בסוכות ונחתמים בהושענא רבה?"}, "o": [{"en": "Fruit prices", "he": "מחירי הפירות"}, {"en": "Water", "he": "המים"}, {"en": "The new kings", "he": "המלכים החדשים"}, {"en": "The calendar", "he": "לוח השנה"}], "a": 1, "w": {"en": "And through it, everything that depends on water.", "he": "ודרכם כל מה שתלוי במים."}},
-{"q": {"en": "Do we say a berakha on beating the aravot?", "he": "מברכים על חיבוט הערבות?"}, "o": [{"en": "No, it's a custom", "he": "לא, זה מנהג"}, {"en": "Yes, like the lulav", "he": "כן, כמו לולב"}, {"en": "Yes, but only She-heḥeyanu", "he": "כן, רק שהחיינו"}, {"en": "Only the ḥazan", "he": "רק החזן"}], "a": 0, "w": {"en": "The halakha treats it as a custom of the prophets.", "he": "ההלכה רואה בו מנהג נביאים."}},
-{"q": {"en": "What does the arava stand for here?", "he": "מה מסמלת כאן הערבה?"}, "o": [{"en": "Someone who knows he depends on Hashem", "he": "מי שיודע שהוא תלוי בה'"}, {"en": "Wealth", "he": "עושר"}, {"en": "Torah scholars", "he": "תלמידי חכמים"}, {"en": "Kings", "he": "מלכים"}], "a": 0, "w": {"en": "With no taste or smell of its own, it's like a person in teshuva.", "he": "אין לה טעם וריח משלה, כבעל תשובה."}},
-{"q": {"en": "You're in Israel and want to eat in the sukka on Shemini Atzeret. What's the problem?", "he": "אתה בארץ ורוצה לאכול בסוכה בשמיני עצרת. מה הבעיה?"}, "o": [{"en": "The sukka is unsafe", "he": "הסוכה אינה בטוחה"}, {"en": "It's a fast day", "he": "זה יום צום"}, {"en": "There's no problem", "he": "אין בעיה"}, {"en": "It looks like adding to the mitzva", "he": "זה נראה כמוסיף על המצווה"}], "a": 3, "w": {"en": "If intended as a mitzva, it's actually bal tosif.", "he": "ואם מתכוון למצווה, הוא עובר בבל תוסיף."}},
-{"q": {"en": "Where do used aravot go?", "he": "לאן הולכות הערבות אחרי החיבוט?"}, "o": [{"en": "Straight into the garbage", "he": "ישר לאשפה"}, {"en": "Into a geniza only", "he": "רק לגניזה"}, {"en": "Onto the path", "he": "על השביל"}, {"en": "To a corner of the yard, respectfully", "he": "לפינה בחצר, בכבוד"}], "a": 3, "w": {"en": "Some save them to burn with the ḥametz.", "he": "יש ששומרים אותן לשריפת החמץ."}}
+ {
+  "q": {
+   "en": "What is decided on Sukkot and sealed on Hoshana Rabba?",
+   "he": "על מה נחתם הדין בהושענא רבה?"
+  },
+  "o": [
+   {
+    "en": "Fruit prices",
+    "he": "על מחיר הפירות"
+   },
+   {
+    "en": "The new kings",
+    "he": "על מלכי האומות"
+   },
+   {
+    "en": "Water",
+    "he": "על המים"
+   },
+   {
+    "en": "The calendar",
+    "he": "על קביעת הלוח"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "And through it, everything that depends on water.",
+   "he": "ובמים תלויים חיי הצומח, החי והאדם."
+  }
+ },
+ {
+  "q": {
+   "en": "Do we say a berakha on beating the aravot?",
+   "he": "האם מברכים על חיבוט הערבה?"
+  },
+  "o": [
+   {
+    "en": "Yes, like the lulav",
+    "he": "כן, כמו על הלולב"
+   },
+   {
+    "en": "No, it's a custom",
+    "he": "לא, כי הוא מנהג"
+   },
+   {
+    "en": "Yes, but only She-heḥeyanu",
+    "he": "רק שהחיינו"
+   },
+   {
+    "en": "Only the ḥazan",
+    "he": "רק שליח הציבור"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The halakha treats it as a custom of the prophets.",
+   "he": "נחלקו בזה אמוראים, ונפסק שהוא מנהג נביאים ואין מברכים עליו."
+  }
+ },
+ {
+  "q": {
+   "en": "What does the arava stand for here?",
+   "he": "את מי מבטאת הערבה ביום זה?"
+  },
+  "o": [
+   {
+    "en": "Someone who knows he depends on Hashem",
+    "he": "את בעל התשובה, שיודע שהוא תלוי בה'"
+   },
+   {
+    "en": "Wealth",
+    "he": "את העשיר"
+   },
+   {
+    "en": "Torah scholars",
+    "he": "את תלמיד החכם"
+   },
+   {
+    "en": "Kings",
+    "he": "את המלך"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "With no taste or smell of its own, it's like a person in teshuva.",
+   "he": "אין בה טעם וריח, ודווקא ענוותה מקרבת אותה."
+  }
+ },
+ {
+  "q": {
+   "en": "You're in Israel and want to eat in the sukka on Shemini Atzeret. What's the problem?",
+   "he": "מדוע אין אוכלים בסוכה בשמיני עצרת בארץ?"
+  },
+  "o": [
+   {
+    "en": "The sukka is unsafe",
+    "he": "הסוכה כבר אינה יציבה"
+   },
+   {
+    "en": "It's a fast day",
+    "he": "זהו יום צום"
+   },
+   {
+    "en": "There's no problem",
+    "he": "אין בכך בעיה"
+   },
+   {
+    "en": "It looks like adding to the mitzva",
+    "he": "נראה כמוסיף על המצווה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "If intended as a mitzva, it's actually bal tosif.",
+   "he": "המתכוון לשם מצווה עובר באיסור תורה; ובלי כוונה אסור מדברי חכמים."
+  }
+ },
+ {
+  "q": {
+   "en": "Where do used aravot go?",
+   "he": "היכן מניחים את הערבות אחרי החיבוט?"
+  },
+  "o": [
+   {
+    "en": "Straight into the garbage",
+    "he": "באשפה מטונפת"
+   },
+   {
+    "en": "Into a geniza only",
+    "he": "דווקא בגניזה"
+   },
+   {
+    "en": "To a corner of the yard, respectfully",
+    "he": "בצד החצר, במקום של גזם"
+   },
+   {
+    "en": "Onto the path",
+    "he": "על השביל שעוברים בו"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Some save them to burn with the ḥametz.",
+   "he": "הן תשמישי מצווה: אינן צריכות גניזה, ואסור לבזותן."
+  }
+ },
+ {
+  "q": {
+   "en": "You're in America on the eighth day. What about the sukka?",
+   "he": "אתה באמריקה ביום השמיני. מה עם הסוכה?"
+  },
+  "o": [
+   {
+    "en": "Eat in it with a berakha",
+    "he": "אוכלים בה בברכה"
+   },
+   {
+    "en": "Eat in it without a berakha",
+    "he": "אוכלים בה בלי ברכה"
+   },
+   {
+    "en": "It's forbidden to enter",
+    "he": "אסור להיכנס אליה"
+   },
+   {
+    "en": "Only sleep in it",
+    "he": "רק ישנים בה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "It might be the seventh day; but a berakha would contradict saying Shemini Atzeret.",
+   "he": "הוא ספק שביעי, אבל ברכה סותרת את היותו שמיני עצרת."
+  }
+ },
+ {
+  "q": {
+   "en": "After the prayers on Hoshana Rabba, may you eat your etrog?",
+   "he": "אחרי התפילה בהושענא רבה, האם מותר לאכול את האתרוג?"
+  },
+  "o": [
+   {
+    "en": "Not until the day is over",
+    "he": "לא, עד שהיום מסתיים"
+   },
+   {
+    "en": "Yes, at once",
+    "he": "כן, מיד"
+   },
+   {
+    "en": "Only half of it",
+    "he": "רק חצי"
+   },
+   {
+    "en": "Only with bread",
+    "he": "רק עם לחם"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "It's set aside for the mitzva through the end of the seventh day.",
+   "he": "הוא מוקצה למצוותו עד סוף היום השביעי."
+  }
+ }
 ]

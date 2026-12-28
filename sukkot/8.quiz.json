@@ -1,7 +1,205 @@
 [
-{"q": {"en": "When does Hak'hel take place?", "he": "מתי מתקיים הקהל?"}, "o": [{"en": "Every Shavu'ot", "he": "בכל שבועות"}, {"en": "On Sukkot right after a Shemita year", "he": "בסוכות שמיד אחרי שנת שמיטה"}, {"en": "On Yom Kippur of a Yovel", "he": "ביום כיפור של יובל"}, {"en": "Once a year at the Temple", "he": "פעם בשנה במקדש"}], "a": 1, "w": {"en": "So once in seven years.", "he": "כלומר פעם בשבע שנים."}},
-{"q": {"en": "From which book does the king read?", "he": "מאיזה חומש קורא המלך?"}, "o": [{"en": "Devarim", "he": "דברים"}, {"en": "Bereishit", "he": "בראשית"}, {"en": "Shemot", "he": "שמות"}, {"en": "Vayikra", "he": "ויקרא"}], "a": 0, "w": {"en": "Including Shema, tithes, and the blessings and curses.", "he": "ובכלל זה שמע, מעשרות, ברכות וקללות."}},
-{"q": {"en": "Why bring children too small to understand?", "he": "מדוע מביאים ילדים שאינם מבינים?"}, "o": [{"en": "They absorb how precious the Torah is", "he": "הם קולטים כמה התורה יקרה"}, {"en": "There was no one to watch them", "he": "לא היה מי שישמור עליהם"}, {"en": "To fill the courtyard", "he": "כדי למלא את העזרה"}, {"en": "To teach them to read", "he": "כדי ללמדם לקרוא"}], "a": 0, "w": {"en": "It also reminds parents of their task.", "he": "זה גם מזכיר להורים את תפקידם."}},
-{"q": {"en": "If there is no king, what happens?", "he": "מה קורה כשאין מלך?"}, "o": [{"en": "It is cancelled", "he": "המצווה מתבטלת"}, {"en": "Everyone reads quietly", "he": "כל אחד קורא בלחש"}, {"en": "A child reads", "he": "קורא ילד"}, {"en": "Another leading figure reads", "he": "קורא אדם חשוב אחר"}], "a": 3, "w": {"en": "For example the Kohen Gadol or a great sage.", "he": "למשל כהן גדול או גדול בתורה."}},
-{"q": {"en": "Is today's gathering the actual mitzva?", "he": "האם המעמד של היום הוא המצווה עצמה?"}, "o": [{"en": "Yes", "he": "כן"}, {"en": "Yes, if the president reads", "he": "כן, אם הנשיא קורא"}, {"en": "Only for men", "he": "רק לגברים"}, {"en": "No, it's a remembrance", "he": "לא, הוא זכר למצווה"}], "a": 3, "w": {"en": "The mitzva depends on pilgrimage to the Temple.", "he": "המצווה תלויה בעלייה לרגל למקדש."}}
+ {
+  "q": {
+   "en": "When does Hak'hel take place?",
+   "he": "מתי מקיימים את מצוות הקהל?"
+  },
+  "o": [
+   {
+    "en": "On Sukkot right after a Shemita year",
+    "he": "בסוכות של מוצאי שנת השמיטה"
+   },
+   {
+    "en": "Every Shavu'ot",
+    "he": "בכל חג שבועות"
+   },
+   {
+    "en": "On Yom Kippur of a Yovel",
+    "he": "ביום הכיפורים של היובל"
+   },
+   {
+    "en": "Once a year at the Temple",
+    "he": "פעם בשנה במקדש"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "So once in seven years.",
+   "he": "אחת לשבע שנים, \"בבוא כל ישראל\"."
+  }
+ },
+ {
+  "q": {
+   "en": "From which book does the king read?",
+   "he": "מאיזה חומש קורא המלך?"
+  },
+  "o": [
+   {
+    "en": "Bereishit",
+    "he": "בראשית"
+   },
+   {
+    "en": "Shemot",
+    "he": "שמות"
+   },
+   {
+    "en": "Vayikra",
+    "he": "ויקרא"
+   },
+   {
+    "en": "Devarim",
+    "he": "דברים"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Including Shema, tithes, and the blessings and curses.",
+   "he": "מתחילתו עד סוף שמע, ועוד פרשיות שמחזקות אמונה ומצוות."
+  }
+ },
+ {
+  "q": {
+   "en": "Why bring children too small to understand?",
+   "he": "מדוע מביאים גם את הטף?"
+  },
+  "o": [
+   {
+    "en": "There was no one to watch them",
+    "he": "לא היה מי שישמור עליהם"
+   },
+   {
+    "en": "To fill the courtyard",
+    "he": "כדי למלא את העזרה"
+   },
+   {
+    "en": "They absorb how precious the Torah is",
+    "he": "הם סופגים בנשמתם את מעלת התורה"
+   },
+   {
+    "en": "To teach them to read",
+    "he": "כדי ללמדם לקרוא"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "It also reminds parents of their task.",
+   "he": "וגם הוריהם מתעוררים לשליחות לחנכם."
+  }
+ },
+ {
+  "q": {
+   "en": "If there is no king, what happens?",
+   "he": "מה הדין כשאין מלך?"
+  },
+  "o": [
+   {
+    "en": "It is cancelled",
+    "he": "המצווה מתבטלת"
+   },
+   {
+    "en": "Another leading figure reads",
+    "he": "קורא הגדול שבישראל"
+   },
+   {
+    "en": "Everyone reads quietly",
+    "he": "כל אחד קורא לעצמו"
+   },
+   {
+    "en": "A child reads",
+    "he": "קורא קטן"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "For example the Kohen Gadol or a great sage.",
+   "he": "כגון נשיא, כהן גדול או גדול הדור."
+  }
+ },
+ {
+  "q": {
+   "en": "Is today's gathering the actual mitzva?",
+   "he": "האם מעמד הקהל של ימינו הוא המצווה עצמה?"
+  },
+  "o": [
+   {
+    "en": "No, it's a remembrance",
+    "he": "לא, הוא זכר לה"
+   },
+   {
+    "en": "Yes",
+    "he": "כן"
+   },
+   {
+    "en": "Yes, if the president reads",
+    "he": "כן, אם נשיא המדינה קורא"
+   },
+   {
+    "en": "Only for men",
+    "he": "כן, לגברים בלבד"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The mitzva depends on pilgrimage to the Temple.",
+   "he": "המצווה תלויה בעלייה לרגל ובמקדש."
+  }
+ },
+ {
+  "q": {
+   "en": "Who is exempt from the pilgrimage but obligated in Hak'hel?",
+   "he": "מי פטור מעלייה לרגל וחייב בהקהל?"
+  },
+  "o": [
+   {
+    "en": "The blind",
+    "he": "עיוורים"
+   },
+   {
+    "en": "Slaves",
+    "he": "עבדים"
+   },
+   {
+    "en": "The sick",
+    "he": "חולים"
+   },
+   {
+    "en": "Women",
+    "he": "נשים"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "The verse says it outright: \"the men, the women and the children.\"",
+   "he": "הפסוק אומר זאת במפורש: \"האנשים והנשים והטף\"."
+  }
+ },
+ {
+  "q": {
+   "en": "Why wasn't it held on the first day of Sukkot itself?",
+   "he": "מדוע לא קיימו אותו ביום הראשון עצמו?"
+  },
+  "o": [
+   {
+    "en": "The king was busy with his sukka",
+    "he": "המלך היה עסוק בסוכתו"
+   },
+   {
+    "en": "People hadn't arrived",
+    "he": "אנשים עוד לא הגיעו"
+   },
+   {
+    "en": "The platform couldn't be built on Yom Tov",
+    "he": "אי אפשר לבנות את הבימה ביום טוב"
+   },
+   {
+    "en": "The Torah isn't read that day",
+    "he": "לא קוראים בתורה באותו יום"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Building it earlier would have crowded the courtyard.",
+   "he": "ובנייתה לפני החג הייתה מצופפת את העזרה."
+  }
+ }
 ]

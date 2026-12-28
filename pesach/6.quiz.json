@@ -1,7 +1,205 @@
 [
-{"q": {"en": "What makes the sale real?", "he": "מה הופך את המכירה לאמיתית?"}, "o": [{"en": "He tastes it", "he": "הוא טועם ממנו"}, {"en": "The buyer may keep the ḥametz", "he": "הקונה רשאי להשאיר את החמץ אצלו"}, {"en": "He lives next door", "he": "הוא גר בשכנות"}, {"en": "The rabbi eats it after", "he": "הרב אוכל ממנו אחר כך"}], "a": 1, "w": {"en": "Selling it back is his choice.", "he": "המכירה בחזרה תלויה ברצונו."}},
-{"q": {"en": "Should you sell the ḥametz absorbed in your pots?", "he": "למכור את החמץ הבלוע בסירים?"}, "o": [{"en": "No, it makes the sale look unserious", "he": "לא, זה פוגע ברצינות המכירה"}, {"en": "Yes", "he": "כן"}, {"en": "Only metal pots", "he": "רק סירי מתכת"}, {"en": "Only if new", "he": "רק אם הם חדשים"}], "a": 0, "w": {"en": "And selling the pots themselves would require immersing them afterward.", "he": "ומכירת הכלים עצמם תחייב טבילה אחר כך."}},
-{"q": {"en": "You live in New York and are in Jerusalem for Pesaḥ. Which deadline?", "he": "אתה גר בניו יורק ונמצא בירושלים בפסח. לפי איזה זמן מוכרים?"}, "o": [{"en": "Israel's", "he": "של ישראל"}, {"en": "New York's", "he": "של ניו יורק"}, {"en": "Either one", "he": "לא משנה"}, {"en": "The later one", "he": "המאוחר"}], "a": 0, "w": {"en": "The prohibition applies according to where you are.", "he": "האיסור חל לפי המקום שבו אתה נמצא."}},
-{"q": {"en": "Where should sold ḥametz be kept at home?", "he": "היכן שומרים בבית חמץ שנמכר?"}, "o": [{"en": "On the counter", "he": "על השיש"}, {"en": "With Pesaḥ food", "he": "עם אוכל לפסח"}, {"en": "It can't stay at home", "he": "אסור שיישאר בבית"}, {"en": "Closed off and marked", "he": "במקום סגור ומסומן"}], "a": 3, "w": {"en": "So that no one eats it by mistake.", "he": "כדי שלא יאכלו בטעות."}},
-{"q": {"en": "Which is the best candidate for selling, according to all?", "he": "מה הכי מתאים למכירה לכולי עלמא?"}, "o": [{"en": "Half a loaf of bread", "he": "חצי כיכר לחם"}, {"en": "The ten pieces", "he": "עשרת הפתיתים"}, {"en": "Matza", "he": "מצה"}, {"en": "Products that might contain ḥametz", "he": "מוצרים שאולי יש בהם חמץ"}], "a": 3, "w": {"en": "No need to destroy them, and no worry about owning them.", "he": "אין צורך להשמידם, ואין חשש בבעלות עליהם."}}
+ {
+  "q": {
+   "en": "What makes the sale real?",
+   "he": "מה עושה את המכירה למכירה גמורה?"
+  },
+  "o": [
+   {
+    "en": "He tastes it",
+    "he": "הגוי טועם מהחמץ"
+   },
+   {
+    "en": "He lives next door",
+    "he": "הגוי גר בשכנות"
+   },
+   {
+    "en": "The buyer may keep the ḥametz",
+    "he": "הגוי רשאי שלא למכור בחזרה"
+   },
+   {
+    "en": "The rabbi eats it after",
+    "he": "הרב אוכל ממנו אחר כך"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Selling it back is his choice.",
+   "he": "לפי הדין והחוק החמץ שלו, גם אם בדרך כלל הוא מוכר בחזרה."
+  }
+ },
+ {
+  "q": {
+   "en": "Should you sell the ḥametz absorbed in your pots?",
+   "he": "האם למכור את החמץ הבלוע בכלים?"
+  },
+  "o": [
+   {
+    "en": "Yes",
+    "he": "כן"
+   },
+   {
+    "en": "No, it makes the sale look unserious",
+    "he": "לא, זה עושה את המכירה חוכא ואיטלולא"
+   },
+   {
+    "en": "Only metal pots",
+    "he": "רק בכלי מתכת"
+   },
+   {
+    "en": "Only if new",
+    "he": "רק בכלים חדשים"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "And selling the pots themselves would require immersing them afterward.",
+   "he": "אין לו שום שווי, ואין גוי שירצה לקנותו."
+  }
+ },
+ {
+  "q": {
+   "en": "You live in New York and are in Jerusalem for Pesaḥ. Which deadline?",
+   "he": "תושב אמריקה נמצא בפסח בישראל. היכן ימכור?"
+  },
+  "o": [
+   {
+    "en": "Israel's",
+    "he": "בישראל"
+   },
+   {
+    "en": "New York's",
+    "he": "באמריקה"
+   },
+   {
+    "en": "Either one",
+    "he": "אין הבדל"
+   },
+   {
+    "en": "The later one",
+    "he": "במקום המאוחר יותר"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The prohibition applies according to where you are.",
+   "he": "האיסור חל לפי מקומו של האדם, ובארץ השעה מקדימה בכשבע שעות."
+  }
+ },
+ {
+  "q": {
+   "en": "Where should sold ḥametz be kept at home?",
+   "he": "כיצד שומרים בבית חמץ שנמכר?"
+  },
+  "o": [
+   {
+    "en": "On the counter",
+    "he": "על השיש"
+   },
+   {
+    "en": "With Pesaḥ food",
+    "he": "יחד עם מאכלי פסח"
+   },
+   {
+    "en": "It can't stay at home",
+    "he": "אסור שיישאר בבית"
+   },
+   {
+    "en": "Closed off and marked",
+    "he": "מאחורי מחיצה או בארון סגור ומסומן"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "So that no one eats it by mistake.",
+   "he": "שלא יבואו לאוכלו בטעות."
+  }
+ },
+ {
+  "q": {
+   "en": "Which is the best candidate for selling, according to all?",
+   "he": "מה מומלץ לכולם למכור?"
+  },
+  "o": [
+   {
+    "en": "Half a loaf of bread",
+    "he": "חצי כיכר לחם"
+   },
+   {
+    "en": "The ten pieces",
+    "he": "את עשרת הפתיתים"
+   },
+   {
+    "en": "Products that might contain ḥametz",
+    "he": "מוצרים שיש בהם ספק חמץ"
+   },
+   {
+    "en": "Matza",
+    "he": "מצות"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "No need to destroy them, and no worry about owning them.",
+   "he": "אין ראוי לאבדם מספק, ואין להשהותם. חמץ גמור מועט – נוהגים לא למכור."
+  }
+ },
+ {
+  "q": {
+   "en": "What answers the claim that the buyer pays only a small part?",
+   "he": "מה עונים על הטענה שהגוי משלם רק חלק קטן?"
+  },
+  "o": [
+   {
+    "en": "He'll never really pay",
+    "he": "הוא לא ישלם לעולם"
+   },
+   {
+    "en": "The rest is a debt, as in normal trade",
+    "he": "השאר הוא חוב, כמקובל אצל סוחרים"
+   },
+   {
+    "en": "The rabbi pays for him",
+    "he": "הרב משלם במקומו"
+   },
+   {
+    "en": "Price doesn't matter in a sale",
+    "he": "אין חשיבות למחיר במכירה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "If he sells back after Pesaḥ, the debt is cancelled.",
+   "he": "אם ימכור בחזרה אחרי פסח, החוב נמחל."
+  }
+ },
+ {
+  "q": {
+   "en": "You need the sold cereal ten minutes after Pesaḥ. May you take it?",
+   "he": "עשר דקות אחרי פסח אתה צריך דגני בוקר שנמכרו. מותר לקחת?"
+  },
+  "o": [
+   {
+    "en": "Yes, if you're ready to pay the buyer if he asks",
+    "he": "כן, מתוך נכונות לשלם לגוי אם ידרוש"
+   },
+   {
+    "en": "No, it's forbidden forever",
+    "he": "לא, הם נאסרו לעולם"
+   },
+   {
+    "en": "Only the next morning",
+    "he": "רק למחרת בבוקר"
+   },
+   {
+    "en": "Only with a new sale",
+    "he": "רק אחרי מכירה חדשה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Ideally wait until it has likely been bought back.",
+   "he": "טוב להמתין עד שמן הסתם נקנו בחזרה."
+  }
+ }
 ]

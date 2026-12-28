@@ -1,7 +1,205 @@
 [
-{"q": {"en": "You're alone at the Seder. Do you say Ma Nishtana?", "he": "אתה לבד בסדר. אומרים מה נשתנה?"}, "o": [{"en": "No", "he": "לא"}, {"en": "Only silently", "he": "רק בהרהור"}, {"en": "Only if you're a child", "he": "רק אם אתה ילד"}, {"en": "Yes", "he": "כן"}], "a": 3, "w": {"en": "The story is told as question and answer even then.", "he": "גם אז מספרים בדרך שאלה ותשובה."}},
-{"q": {"en": "How is tonight different from remembering the Exodus daily?", "he": "במה שונה הלילה מהזכירה היומית?"}, "o": [{"en": "It's in Aramaic", "he": "זה בארמית"}, {"en": "Only men do it", "he": "רק גברים עושים זאת"}, {"en": "We tell it at length, with matza and maror before us", "he": "מספרים באריכות, כשמצה ומרור לפנינו"}, {"en": "It must be sung", "he": "חייבים לשיר"}], "a": 2, "w": {"en": "On other days a mention is enough.", "he": "בשאר הימים די באזכור."}},
-{"q": {"en": "What does \"from shame to praise\" include?", "he": "מה כולל \"מגנות לשבח\"?"}, "o": [{"en": "Only the plagues", "he": "רק את המכות"}, {"en": "The sins in the desert", "he": "את חטאי המדבר"}, {"en": "Slavery and our ancestors' idolatry", "he": "העבדות ועבודה זרה של אבותינו"}, {"en": "The kings of Egypt", "he": "את מלכי מצרים"}], "a": 2, "w": {"en": "The Haggada follows both opinions in the Talmud.", "he": "ההגדה הולכת לפי שתי הדעות בתלמוד."}},
-{"q": {"en": "A child is falling asleep. What must he hear first?", "he": "ילד עומד להירדם. מה חשוב שישמע קודם?"}, "o": [{"en": "Dayenu", "he": "דיינו"}, {"en": "Pesaḥ, matza and maror explained", "he": "הסבר על פסח, מצה ומרור"}, {"en": "The four cups", "he": "ארבע הכוסות"}, {"en": "Ḥad Gadya", "he": "חד גדיא"}], "a": 1, "w": {"en": "Rabban Gamliel calls this the essential part.", "he": "רבן גמליאל קבע שזה העיקר."}},
-{"q": {"en": "Why do we do odd things like dipping before the meal?", "he": "מדוע עושים דברים מוזרים כמו טיבול לפני הסעודה?"}, "o": [{"en": "To clean the vegetables", "he": "כדי לנקות את הירקות"}, {"en": "So that the children ask", "he": "כדי שהילדים ישאלו"}, {"en": "To save time", "he": "כדי לחסוך זמן"}, {"en": "To fill up", "he": "כדי לשבוע"}], "a": 1, "w": {"en": "Curiosity opens them to the answer.", "he": "הסקרנות פותחת אותם לתשובה."}}
+ {
+  "q": {
+   "en": "You're alone at the Seder. Do you say Ma Nishtana?",
+   "he": "אדם עורך סדר לבדו. האם יאמר \"מה נשתנה\"?"
+  },
+  "o": [
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Only silently",
+    "he": "רק בהרהור"
+   },
+   {
+    "en": "Only if you're a child",
+    "he": "רק אם הוא צעיר"
+   },
+   {
+    "en": "Yes",
+    "he": "כן"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "The story is told as question and answer even then.",
+   "he": "הסדר הוא לפתוח בשאלה, וכך הסיפור שלם יותר."
+  }
+ },
+ {
+  "q": {
+   "en": "How is tonight different from remembering the Exodus daily?",
+   "he": "במה שונה הלילה מזכירת יציאת מצרים שבכל יום?"
+  },
+  "o": [
+   {
+    "en": "It's in Aramaic",
+    "he": "אומרים בארמית"
+   },
+   {
+    "en": "Only men do it",
+    "he": "חייבים רק הגברים"
+   },
+   {
+    "en": "We tell it at length, with matza and maror before us",
+    "he": "מספרים בהרחבה, ומצה ומרור מונחים לפנינו"
+   },
+   {
+    "en": "It must be sung",
+    "he": "חייבים לשיר"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "On other days a mention is enough.",
+   "he": "ועוד: לילדים, בשאלה ותשובה, וגם נשים חייבות."
+  }
+ },
+ {
+  "q": {
+   "en": "What does \"from shame to praise\" include?",
+   "he": "מהי הגנות שבה פותחים?"
+  },
+  "o": [
+   {
+    "en": "Only the plagues",
+    "he": "עשר המכות"
+   },
+   {
+    "en": "Slavery and our ancestors' idolatry",
+    "he": "העבדות, ועבודת הזרה של אבות אבותינו"
+   },
+   {
+    "en": "The sins in the desert",
+    "he": "חטאי המדבר"
+   },
+   {
+    "en": "The kings of Egypt",
+    "he": "מלכי מצרים"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The Haggada follows both opinions in the Talmud.",
+   "he": "שמואל ורב נחלקו, ואנו נוהגים כשניהם."
+  }
+ },
+ {
+  "q": {
+   "en": "A child is falling asleep. What must he hear first?",
+   "he": "ילד עומד להירדם. מה חשוב שישמע?"
+  },
+  "o": [
+   {
+    "en": "Pesaḥ, matza and maror explained",
+    "he": "פסח, מצה ומרור, ומשמעותם"
+   },
+   {
+    "en": "Dayenu",
+    "he": "דיינו"
+   },
+   {
+    "en": "The four cups",
+    "he": "ארבע הכוסות"
+   },
+   {
+    "en": "Ḥad Gadya",
+    "he": "חד גדיא"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Rabban Gamliel calls this the essential part.",
+   "he": "כדברי רבן גמליאל: בלי זה לא יצא ידי חובתו."
+  }
+ },
+ {
+  "q": {
+   "en": "Why do we do odd things like dipping before the meal?",
+   "he": "מדוע מטבילים ירק לפני הסעודה?"
+  },
+  "o": [
+   {
+    "en": "To clean the vegetables",
+    "he": "כדי לנקות אותו"
+   },
+   {
+    "en": "To save time",
+    "he": "כדי לחסוך זמן"
+   },
+   {
+    "en": "To fill up",
+    "he": "כדי לשבוע"
+   },
+   {
+    "en": "So that the children ask",
+    "he": "כדי שהילדים יתמהו וישאלו"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Curiosity opens them to the answer.",
+   "he": "השאלה פותחת את הלב לקבל את התשובה."
+  }
+ },
+ {
+  "q": {
+   "en": "Are women obligated in telling the story at the Seder?",
+   "he": "האם נשים חייבות בסיפור יציאת מצרים בליל הסדר?"
+  },
+  "o": [
+   {
+    "en": "No, it's time-bound",
+    "he": "לא, זו מצווה שהזמן גרמה"
+   },
+   {
+    "en": "Only if they have children",
+    "he": "רק אם יש להן ילדים"
+   },
+   {
+    "en": "Yes",
+    "he": "כן"
+   },
+   {
+    "en": "Only to listen",
+    "he": "רק לשמוע"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Unlike the daily mention, from which they're exempt.",
+   "he": "שלא כמו הזכירה היומית, שממנה הן פטורות."
+  }
+ },
+ {
+  "q": {
+   "en": "How does the Torah want us to treat the \"wicked\" child?",
+   "he": "איך התורה רוצה שנתייחס ל\"בן הרשע\"?"
+  },
+  "o": [
+   {
+    "en": "Send him away",
+    "he": "להרחיק אותו מהשולחן"
+   },
+   {
+    "en": "Explain to him; it may enter his heart",
+    "he": "להסביר לו, אולי הדברים ייכנסו לליבו"
+   },
+   {
+    "en": "Ignore him",
+    "he": "להתעלם ממנו"
+   },
+   {
+    "en": "Argue until he gives in",
+    "he": "להתווכח עד שייכנע"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "He's given the meaning of the Pesaḥ: Israel's special role.",
+   "he": "מסבירים לו את עניין הפסח: סגולת ישראל."
+  }
+ }
 ]
