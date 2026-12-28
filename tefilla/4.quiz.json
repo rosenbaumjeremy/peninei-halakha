@@ -1,7 +1,205 @@
 [
-{"q": {"en": "The gabbai asks you to lead for the first time. What's the polite response?", "he": "הגבאי מבקש ממך לראשונה להיות חזן. מה דרך הנימוס?"}, "o": [{"en": "Go up immediately", "he": "לגשת מיד"}, {"en": "Decline at first", "he": "לסרב תחילה"}, {"en": "Refuse three times", "he": "לסרב שלוש פעמים"}, {"en": "Ask to be paid", "he": "לבקש תשלום"}], "a": 1, "w": {"en": "But if an important person asks, agree at once.", "he": "אבל אם אדם חשוב מבקש, נענים מיד."}},
-{"q": {"en": "Until when do Ashkenazim say Kaddish for a parent?", "he": "עד מתי אומרים האשכנזים קדיש על הורה?"}, "o": [{"en": "Eleven months", "he": "אחד עשר חודש"}, {"en": "Thirty days", "he": "שלושים יום"}, {"en": "Twelve full months", "he": "שנים עשר חודש מלאים"}, {"en": "Two years", "he": "שנתיים"}], "a": 0, "w": {"en": "A full twelve would suggest the parent was wicked.", "he": "שנים עשר מלאים ייראו כאילו ההורה היה רשע."}},
-{"q": {"en": "Two mourners want to lead. Who comes first?", "he": "שני אבלים רוצים להיות חזן. מי קודם?"}, "o": [{"en": "The one in shiva", "he": "מי שבתוך השבעה"}, {"en": "The one in sheloshim", "he": "מי שבתוך השלושים"}, {"en": "The older one", "he": "המבוגר יותר"}, {"en": "The one who arrived first", "he": "מי שהגיע ראשון"}], "a": 0, "w": {"en": "After him comes sheloshim, equal to a yahrzeit.", "he": "אחריו מי שבשלושים, ששווה ליורצייט."}},
-{"q": {"en": "What helps a departed parent most?", "he": "מה מועיל ביותר לנשמת ההורה?"}, "o": [{"en": "A louder Kaddish", "he": "קדיש בקול חזק"}, {"en": "Leading every single prayer", "he": "להיות חזן בכל תפילה"}, {"en": "Visiting the grave weekly", "he": "לבקר בקבר בכל שבוע"}, {"en": "More Torah, charity and mitzvot", "he": "להוסיף תורה, צדקה ומצוות"}], "a": 3, "w": {"en": "Kaddish matters, but it comes second to this.", "he": "הקדיש חשוב, אך זה קודם לו."}},
-{"q": {"en": "May a ḥazan repeat words of a berakha to fit the tune?", "he": "האם חזן רשאי לכפול מילים בברכה כדי להתאים למנגינה?"}, "o": [{"en": "Yes, on Shabbat", "he": "כן, בשבת"}, {"en": "Yes, if his voice is good", "he": "כן, אם קולו ערב"}, {"en": "Only in Kaddish", "he": "רק בקדיש"}, {"en": "No, it changes the set text", "he": "לא, זה משנה את המטבע"}], "a": 3, "w": {"en": "If the meaning changes, the berakha must be repeated.", "he": "אם המשמעות השתנתה, צריך לחזור על הברכה."}}
+ {
+  "q": {
+   "en": "The gabbai asks you to lead for the first time. What's the polite response?",
+   "he": "הגבאי פונה אליך לראשונה לעבור לפני התיבה. מה מנומס?"
+  },
+  "o": [
+   {
+    "en": "Decline at first",
+    "he": "לסרב תחילה"
+   },
+   {
+    "en": "Go up immediately",
+    "he": "לעלות מיד"
+   },
+   {
+    "en": "Refuse three times",
+    "he": "לסרב שלוש פעמים"
+   },
+   {
+    "en": "Ask to be paid",
+    "he": "לבקש תשלום"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "But if an important person asks, agree at once.",
+   "he": "בפעם השנייה מתכוננים, ובשלישית עולים. לאדם גדול נענים מיד."
+  }
+ },
+ {
+  "q": {
+   "en": "Until when do Ashkenazim say Kaddish for a parent?",
+   "he": "עד מתי אומרים אשכנזים קדיש על הורה?"
+  },
+  "o": [
+   {
+    "en": "Thirty days",
+    "he": "שלושים יום"
+   },
+   {
+    "en": "Twelve full months",
+    "he": "שנים עשר חודשים מלאים"
+   },
+   {
+    "en": "Two years",
+    "he": "שנתיים"
+   },
+   {
+    "en": "Eleven months",
+    "he": "אחד עשר חודשים"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "A full twelve would suggest the parent was wicked.",
+   "he": "שלא ייראה כאילו ההורה נידון כרשע, שנים עשר חודש."
+  }
+ },
+ {
+  "q": {
+   "en": "Two mourners want to lead. Who comes first?",
+   "he": "שני אבלים רוצים להיות חזנים. מי קודם?"
+  },
+  "o": [
+   {
+    "en": "The one in sheloshim",
+    "he": "מי שבתוך השלושים"
+   },
+   {
+    "en": "The older one",
+    "he": "המבוגר"
+   },
+   {
+    "en": "The one in shiva",
+    "he": "מי שבתוך השבעה"
+   },
+   {
+    "en": "The one who arrived first",
+    "he": "מי שהגיע ראשון"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "After him comes sheloshim, equal to a yahrzeit.",
+   "he": "אחריו מי שבשלושים או ביום היורצייט, ואז מי שבשנתו."
+  }
+ },
+ {
+  "q": {
+   "en": "What helps a departed parent most?",
+   "he": "מה מועיל ביותר לנשמת ההורה?"
+  },
+  "o": [
+   {
+    "en": "A louder Kaddish",
+    "he": "קדיש בקול חזק יותר"
+   },
+   {
+    "en": "More Torah, charity and mitzvot",
+    "he": "שבניו ירבו בתורה, בצדקה ובמצוות"
+   },
+   {
+    "en": "Leading every single prayer",
+    "he": "להיות חזן בכל תפילה"
+   },
+   {
+    "en": "Visiting the grave weekly",
+    "he": "לפקוד את הקבר בכל שבוע"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Kaddish matters, but it comes second to this.",
+   "he": "הקדיש והחזנות חשובים, אבל אלה מועילים יותר."
+  }
+ },
+ {
+  "q": {
+   "en": "May a ḥazan repeat words of a berakha to fit the tune?",
+   "he": "האם חזן רשאי לכפול מילים כדי להתאים למנגינה?"
+  },
+  "o": [
+   {
+    "en": "No, it changes the set text",
+    "he": "לא, זהו שינוי ממטבע שתיקנו חכמים"
+   },
+   {
+    "en": "Yes, on Shabbat",
+    "he": "כן, בשבת"
+   },
+   {
+    "en": "Yes, if his voice is good",
+    "he": "כן, אם קולו ערב"
+   },
+   {
+    "en": "Only in Kaddish",
+    "he": "כן, רק בקדיש"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "If the meaning changes, the berakha must be repeated.",
+   "he": "אם המשמעות השתנתה, הוא חוזר לתחילת הברכה."
+  }
+ },
+ {
+  "q": {
+   "en": "What does a yahrzeit date follow?",
+   "he": "לפי מה נקבע יום היורצייט?"
+  },
+  "o": [
+   {
+    "en": "The day of burial",
+    "he": "יום הקבורה"
+   },
+   {
+    "en": "The end of shiva",
+    "he": "סוף השבעה"
+   },
+   {
+    "en": "The nearest Shabbat",
+    "he": "השבת הקרובה"
+   },
+   {
+    "en": "The day of death",
+    "he": "יום הפטירה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "This is so even in the first year.",
+   "he": "כך גם בשנה הראשונה."
+  }
+ },
+ {
+  "q": {
+   "en": "Your clothes are neat but your sleeves are very short. May you lead?",
+   "he": "בגדיך נקיים, אבל השרוולים קצרים מאוד. האם תהיה חזן?"
+  },
+  "o": [
+   {
+    "en": "No, in any case",
+    "he": "לא, בשום אופן"
+   },
+   {
+    "en": "Yes, as you are",
+    "he": "כן, כמו שאתה"
+   },
+   {
+    "en": "Yes, if you cover your arms with a tallit",
+    "he": "כן, אם תכסה את הזרועות בטלית"
+   },
+   {
+    "en": "Only at Minḥa",
+    "he": "רק במנחה"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "The ḥazan's arms should be covered to about the elbow.",
+   "he": "זרועות החזן צריכות להיות מכוסות עד קרוב למרפק."
+  }
+ }
 ]

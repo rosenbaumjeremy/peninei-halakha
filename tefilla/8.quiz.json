@@ -1,7 +1,205 @@
 [
-{"q": {"en": "According to the Rashba, why do we wash in the morning?", "he": "לפי הרשב\"א, מדוע נוטלים ידיים בבוקר?"}, "o": [{"en": "Hands surely got dirty", "he": "הידיים ודאי התלכלכו"}, {"en": "We are like a new creation", "he": "אנחנו כבריה חדשה"}, {"en": "To wake up faster", "he": "כדי להתעורר מהר"}, {"en": "Before eating bread", "he": "לקראת אכילת לחם"}], "a": 1, "w": {"en": "The Rosh is the one who speaks of dirty hands before prayer.", "he": "הרא\"ש הוא שמדבר על ידיים שהתלכלכו לקראת התפילה."}},
-{"q": {"en": "When is the berakha normally said?", "he": "מתי מברכים בדרך כלל?"}, "o": [{"en": "After the bathroom, on the second washing", "he": "אחרי ההתפנות, בנטילה השנייה"}, {"en": "Before the first washing", "he": "לפני הנטילה הראשונה"}, {"en": "After drying", "he": "אחרי הניגוב"}, {"en": "At the end of Shaḥarit", "he": "בסוף שחרית"}], "a": 0, "w": {"en": "It's said after washing and before drying.", "he": "מברכים אחרי הנטילה ולפני הניגוב."}},
-{"q": {"en": "You touched bread before washing. What do you do with it?", "he": "נגעת בלחם לפני הנטילה. מה עושים?"}, "o": [{"en": "It may be eaten", "he": "מותר לאכול אותו"}, {"en": "Throw it out", "he": "זורקים אותו"}, {"en": "Give it to an animal", "he": "נותנים לבעל חיים"}, {"en": "Wait until evening", "he": "מחכים לערב"}], "a": 0, "w": {"en": "Most poskim: the touch doesn't make food forbidden.", "he": "לרוב הפוסקים הנגיעה אינה אוסרת את האוכל."}},
-{"q": {"en": "You woke from a long afternoon nap. What is proper?", "he": "קמת משינה ארוכה בצהריים. מה ראוי?"}, "o": [{"en": "Wash with a berakha", "he": "ליטול בברכה"}, {"en": "Say Birkhot Ha-shaḥar again", "he": "לומר שוב ברכות השחר"}, {"en": "Nothing is ever needed", "he": "אין צורך בדבר לעולם"}, {"en": "Wash three times without a berakha", "he": "ליטול שלוש פעמים בלי ברכה"}], "a": 3, "w": {"en": "It's a doubt whether ruaḥ ra'a comes from sleep or from night.", "he": "ספק אם הרוח הרעה באה מהשינה או מהלילה."}},
-{"q": {"en": "Which hand gets the first pour?", "he": "על איזו יד שופכים ראשונה?"}, "o": [{"en": "The left", "he": "שמאל"}, {"en": "Both together", "he": "שתיהן יחד"}, {"en": "The weaker one", "he": "החלשה"}, {"en": "The right", "he": "ימין"}], "a": 3, "w": {"en": "Then left, alternating, three times each.", "he": "אחר כך שמאל, לסירוגין, שלוש פעמים לכל אחת."}}
+ {
+  "q": {
+   "en": "According to the Rashba, why do we wash in the morning?",
+   "he": "לפי הרשב\"א, למה נוטלים ידיים בבוקר?"
+  },
+  "o": [
+   {
+    "en": "We are like a new creation",
+    "he": "אנחנו כבריאה חדשה"
+   },
+   {
+    "en": "Hands surely got dirty",
+    "he": "הידיים ודאי התלכלכו"
+   },
+   {
+    "en": "To wake up faster",
+    "he": "כדי להתעורר מהר"
+   },
+   {
+    "en": "Before eating bread",
+    "he": "כמו לפני סעודה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The Rosh is the one who speaks of dirty hands before prayer.",
+   "he": "הרא\"ש: כי הידיים נגעו בלילה במקומות מכוסים."
+  }
+ },
+ {
+  "q": {
+   "en": "When is the berakha normally said?",
+   "he": "מתי מברכים בדרך כלל?"
+  },
+  "o": [
+   {
+    "en": "Before the first washing",
+    "he": "לפני הנטילה הראשונה"
+   },
+   {
+    "en": "After drying",
+    "he": "אחרי הניגוב"
+   },
+   {
+    "en": "At the end of Shaḥarit",
+    "he": "בסוף שחרית"
+   },
+   {
+    "en": "After the bathroom, on the second washing",
+    "he": "אחרי השירותים, בנטילה השנייה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "It's said after washing and before drying.",
+   "he": "מברכים אחרי הנטילה ולפני הניגוב."
+  }
+ },
+ {
+  "q": {
+   "en": "You touched bread before washing. What do you do with it?",
+   "he": "נגעת בלחם לפני הנטילה. מה עושים בו?"
+  },
+  "o": [
+   {
+    "en": "Throw it out",
+    "he": "זורקים אותו"
+   },
+   {
+    "en": "Give it to an animal",
+    "he": "נותנים אותו לבעל חיים"
+   },
+   {
+    "en": "It may be eaten",
+    "he": "מותר לאוכלו"
+   },
+   {
+    "en": "Wait until evening",
+    "he": "מחכים לערב"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Most poskim: the touch doesn't make food forbidden.",
+   "he": "לרוב הפוסקים המאכל אינו נפגם, ואין להשחית אוכל."
+  }
+ },
+ {
+  "q": {
+   "en": "You woke from a long afternoon nap. What is proper?",
+   "he": "קמת משינה ארוכה בצהריים. מה ראוי?"
+  },
+  "o": [
+   {
+    "en": "Wash with a berakha",
+    "he": "ליטול בברכה"
+   },
+   {
+    "en": "Wash three times without a berakha",
+    "he": "ליטול שלוש פעמים בלי ברכה"
+   },
+   {
+    "en": "Say Birkhot Ha-shaḥar again",
+    "he": "לומר שוב ברכות השחר"
+   },
+   {
+    "en": "Nothing is ever needed",
+    "he": "אין צורך בכלום"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "It's a doubt whether ruaḥ ra'a comes from sleep or from night.",
+   "he": "אין צורך למהר, ומותר לגעת בפנים לפני כן."
+  }
+ },
+ {
+  "q": {
+   "en": "Which hand gets the first pour?",
+   "he": "על איזו יד שופכים קודם?"
+  },
+  "o": [
+   {
+    "en": "The right",
+    "he": "ימין"
+   },
+   {
+    "en": "The left",
+    "he": "שמאל"
+   },
+   {
+    "en": "Both together",
+    "he": "שתיהן יחד"
+   },
+   {
+    "en": "The weaker one",
+    "he": "היד החלשה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Then left, alternating, three times each.",
+   "he": "הימין רומז לחסד. שלוש פעמים לסירוגין."
+  }
+ },
+ {
+  "q": {
+   "en": "A mother gets up at 3 a.m. to nurse and it's hard to go wash. What may she do?",
+   "he": "אם קמה בשלוש בלילה להניק וקשה לה ללכת ליטול. מה מותר לה?"
+  },
+  "o": [
+   {
+    "en": "She must wash with a berakha",
+    "he": "חייבת ליטול בברכה"
+   },
+   {
+    "en": "She may not nurse",
+    "he": "אסור לה להניק"
+   },
+   {
+    "en": "Say Asher Yatzar first",
+    "he": "לומר קודם אשר יצר"
+   },
+   {
+    "en": "Rely on the lenient and nurse",
+    "he": "לסמוך על המקילים ולהניק"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Washing is preferable, but no berakha is said at night.",
+   "he": "רצוי ליטול, אבל בלילה אין מברכים."
+  }
+ },
+ {
+  "q": {
+   "en": "Why is this berakha said after washing and not before?",
+   "he": "מדוע הברכה הזו נאמרת אחרי הנטילה ולא לפניה?"
+  },
+  "o": [
+   {
+    "en": "So as not to forget",
+    "he": "כדי שלא לשכוח"
+   },
+   {
+    "en": "It's a berakha of thanks",
+    "he": "זו ברכת הודאה"
+   },
+   {
+    "en": "One doesn't bless with unclean hands",
+    "he": "אין מברכים בידיים שאינן נקיות"
+   },
+   {
+    "en": "The hands must dry first",
+    "he": "הידיים צריכות להתייבש קודם"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "But it's said before drying, to stay close to the act.",
+   "he": "אבל לפני הניגוב, כדי להישאר צמוד למעשה."
+  }
+ }
 ]

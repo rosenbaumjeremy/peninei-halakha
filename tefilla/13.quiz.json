@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Which passages are most important to say daily?", "he": "אילו קטעים הכי חשוב לומר בכל יום?"}, "o": [{"en": "The Akeda only", "he": "רק העקדה"}, {"en": "Rabbi Yishmael's rules", "he": "הברייתא דרבי ישמעאל"}, {"en": "Ana Be-kho'aḥ", "he": "אנא בכוח"}, {"en": "Tamid and Ketoret", "he": "התמיד והקטורת"}], "a": 3, "w": {"en": "Both were offered every day and have a Talmudic basis.", "he": "שניהם הוקרבו בכל יום, ויש לכך יסוד בתלמוד."}},
-{"q": {"en": "What is the order of the four stages of prayer?", "he": "מהו סדר ארבעת שלבי התפילה?"}, "o": [{"en": "Praise, Korbanot, Amida, Shema", "he": "פסוקי דזמרה, קורבנות, עמידה, שמע"}, {"en": "Shema, Korbanot, praise, Amida", "he": "שמע, קורבנות, פסוקי דזמרה, עמידה"}, {"en": "Korbanot, praise, Shema, Amida", "he": "קורבנות, פסוקי דזמרה, שמע, עמידה"}, {"en": "Amida, Shema, praise, Korbanot", "he": "עמידה, שמע, פסוקי דזמרה, קורבנות"}], "a": 2, "w": {"en": "Each stage prepares for the next.", "he": "כל שלב מכין לשלב הבא."}},
-{"q": {"en": "What replaces the offerings when there is no Temple?", "he": "מה בא במקום הקורבנות כשאין מקדש?"}, "o": [{"en": "Fasting weekly", "he": "צום שבועי"}, {"en": "Lighting candles", "he": "הדלקת נרות"}, {"en": "Reading and learning about them", "he": "קריאה ולימוד של פרשותיהם"}, {"en": "Nothing", "he": "שום דבר"}], "a": 2, "w": {"en": "The Sages describe this as Hashem's promise to Avraham.", "he": "חז\"ל מתארים זאת כהבטחת ה' לאברהם."}},
-{"q": {"en": "What do we learn from the bad-smelling spice?", "he": "מה לומדים מהסממן שריחו רע?"}, "o": [{"en": "Bad smells are harmless", "he": "ריח רע אינו מזיק"}, {"en": "Sinners belong to the community too", "he": "גם החוטאים שייכים לציבור"}, {"en": "Incense must be strong", "he": "הקטורת צריכה להיות חזקה"}, {"en": "Spices were expensive", "he": "הבשמים היו יקרים"}], "a": 1, "w": {"en": "Together with the rest, it made the whole better.", "he": "יחד עם השאר הוא שיפר את הכול."}},
-{"q": {"en": "Why read Eizehu Mekoman?", "he": "מדוע אומרים \"איזהו מקומן\"?"}, "o": [{"en": "It is a song of praise", "he": "הוא שיר שבח"}, {"en": "It covers the offerings and gives daily Mishna study", "he": "הוא עוסק בקורבנות ונותן לימוד משנה יומי"}, {"en": "It replaces Shema", "he": "הוא במקום קריאת שמע"}, {"en": "It lists the matriarchs", "he": "הוא מונה את האימהות"}], "a": 1, "w": {"en": "The other parts supply Torah verses and Talmud.", "he": "שאר החלקים משלימים מקרא ותלמוד."}}
+ {
+  "q": {
+   "en": "Which passages are most important to say daily?",
+   "he": "אילו קטעים הכי חשוב לומר בכל יום?"
+  },
+  "o": [
+   {
+    "en": "The Akeda only",
+    "he": "רק העקדה"
+   },
+   {
+    "en": "Tamid and Ketoret",
+    "he": "התמיד והקטורת"
+   },
+   {
+    "en": "Rabbi Yishmael's rules",
+    "he": "שלוש עשרה המידות של ר' ישמעאל"
+   },
+   {
+    "en": "Ana Be-kho'aḥ",
+    "he": "אנא בכוח"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Both were offered every day and have a Talmudic basis.",
+   "he": "שני אלה היו נעשים במקדש בכל יום."
+  }
+ },
+ {
+  "q": {
+   "en": "What is the order of the four stages of prayer?",
+   "he": "מהו סדר ארבעת שלבי התפילה?"
+  },
+  "o": [
+   {
+    "en": "Korbanot, praise, Shema, Amida",
+    "he": "קורבנות, זמירות, שמע, עמידה"
+   },
+   {
+    "en": "Praise, Korbanot, Amida, Shema",
+    "he": "זמירות, קורבנות, עמידה, שמע"
+   },
+   {
+    "en": "Shema, Korbanot, praise, Amida",
+    "he": "שמע, קורבנות, זמירות, עמידה"
+   },
+   {
+    "en": "Amida, Shema, praise, Korbanot",
+    "he": "עמידה, שמע, זמירות, קורבנות"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Each stage prepares for the next.",
+   "he": "עולים שלב אחר שלב עד העמידה."
+  }
+ },
+ {
+  "q": {
+   "en": "What replaces the offerings when there is no Temple?",
+   "he": "מה בא במקום הקורבנות כשאין מקדש?"
+  },
+  "o": [
+   {
+    "en": "Fasting weekly",
+    "he": "צום שבועי"
+   },
+   {
+    "en": "Lighting candles",
+    "he": "הדלקת נרות"
+   },
+   {
+    "en": "Nothing",
+    "he": "שום דבר"
+   },
+   {
+    "en": "Reading and learning about them",
+    "he": "קריאה ולימוד בהם"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "The Sages describe this as Hashem's promise to Avraham.",
+   "he": "כך ענה ה' לאברהם, לפי חכמים."
+  }
+ },
+ {
+  "q": {
+   "en": "What do we learn from the bad-smelling spice?",
+   "he": "מה לומדים מהחלבנה, שריחה רע?"
+  },
+  "o": [
+   {
+    "en": "Bad smells are harmless",
+    "he": "ריח רע אינו מזיק"
+   },
+   {
+    "en": "Incense must be strong",
+    "he": "הקטורת צריכה להיות חזקה"
+   },
+   {
+    "en": "Sinners belong to the community too",
+    "he": "גם הפושעים שייכים לכלל ישראל"
+   },
+   {
+    "en": "Spices were expensive",
+    "he": "הבשמים היו יקרים"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Together with the rest, it made the whole better.",
+   "he": "בתערובת היא אפילו השביחה את הריח."
+  }
+ },
+ {
+  "q": {
+   "en": "Why read Eizehu Mekoman?",
+   "he": "מדוע אומרים \"איזהו מקומן\"?"
+  },
+  "o": [
+   {
+    "en": "It is a song of praise",
+    "he": "הוא מזמור שבח"
+   },
+   {
+    "en": "It covers the offerings and gives daily Mishna study",
+    "he": "הוא מזכיר את כל הקורבנות, ויש בו לימוד משנה יומי"
+   },
+   {
+    "en": "It replaces Shema",
+    "he": "הוא במקום שמע"
+   },
+   {
+    "en": "It lists the matriarchs",
+    "he": "הוא רשימת האימהות"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The other parts supply Torah verses and Talmud.",
+   "he": "תמיד – מקרא; איזהו מקומן – משנה; ר' ישמעאל – תלמוד."
+  }
+ },
+ {
+  "q": {
+   "en": "You're short of time. Which would you skip to say the Tamid?",
+   "he": "אין לך זמן. על מה תדלג כדי לומר את פרשת התמיד?"
+  },
+  "o": [
+   {
+    "en": "Psalm 30 and Hodu",
+    "he": "מזמור ל והודו"
+   },
+   {
+    "en": "Ashrei",
+    "he": "אשרי"
+   },
+   {
+    "en": "Barukh She-amar",
+    "he": "ברוך שאמר"
+   },
+   {
+    "en": "Yishtabaḥ",
+    "he": "ישתבח"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The core of Pesukei De-zimra has berakhot and isn't skipped for it.",
+   "he": "על עיקר פסוקי דזמרה יש ברכות, ואין מדלגים עליו."
+  }
+ },
+ {
+  "q": {
+   "en": "What does the inner altar, where the Ketoret was burned, express?",
+   "he": "מה מבטא המזבח הפנימי, שעליו הקטירו את הקטורת?"
+  },
+  "o": [
+   {
+    "en": "The kohanim's honor",
+    "he": "את כבוד הכוהנים"
+   },
+   {
+    "en": "The wealth of the Temple",
+    "he": "את עושר המקדש"
+   },
+   {
+    "en": "Fear of outsiders",
+    "he": "את החשש מזרים"
+   },
+   {
+    "en": "The deep inner bond with Hashem",
+    "he": "את הקשר הפנימי והעמוק עם ה'"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "The tamid, on the outer altar, shows the visible bond.",
+   "he": "התמיד, על המזבח החיצון, מראה את הקשר הגלוי."
+  }
+ }
 ]

@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Which shoe do you tie first (if right-handed)?", "he": "איזו נעל קושרים תחילה (מי שאינו איטר)?"}, "o": [{"en": "The right", "he": "את הימנית"}, {"en": "Whichever is closer", "he": "את הקרובה יותר"}, {"en": "Both at once", "he": "את שתיהן יחד"}, {"en": "The left", "he": "את השמאלית"}], "a": 3, "w": {"en": "Tying is learned from tefillin on the left arm; putting on starts right.", "he": "קשירה נלמדת מתפילין שביד שמאל; הנעילה עצמה מתחילה בימין."}},
-{"q": {"en": "Why dress modestly even alone?", "he": "מדוע להתלבש בצניעות גם כשאדם לבדו?"}, "o": [{"en": "Someone may walk in", "he": "אולי מישהו ייכנס"}, {"en": "To stay warm", "he": "כדי לא להתקרר"}, {"en": "Hashem's presence fills the world", "he": "כבוד ה' מלא עולם"}, {"en": "It is quicker", "he": "זה מהיר יותר"}], "a": 2, "w": {"en": "Halakha isn't based only on who can see you.", "he": "ההלכה אינה תלויה רק במי שרואה."}},
-{"q": {"en": "What does Modeh Ani teach?", "he": "מה מלמד \"מודה אני\"?"}, "o": [{"en": "That sleep is forbidden", "he": "שאסור לישון"}, {"en": "That I must be first in shul", "he": "שעליי להיות ראשון בבית הכנסת"}, {"en": "That my life has value to Hashem", "he": "שלחיי יש ערך לפני ה'"}, {"en": "That morning is the only time to pray", "he": "שרק בבוקר מתפללים"}], "a": 2, "w": {"en": "He returned my soul, so there's a reason to get up.", "he": "הוא החזיר את נשמתי, ולכן יש סיבה לקום."}},
-{"q": {"en": "When undressing, which side comes off first?", "he": "בפשיטת בגדים, איזה צד קודם?"}, "o": [{"en": "Right", "he": "ימין"}, {"en": "Left", "he": "שמאל"}, {"en": "It is forbidden to choose", "he": "אסור לבחור"}, {"en": "The side nearest the bed", "he": "הצד הקרוב למיטה"}], "a": 1, "w": {"en": "The right is honored, so it stays covered longer.", "he": "מכבדים את הימין, ולכן הוא נשאר לבוש יותר."}},
-{"q": {"en": "You put on the left shoe first by mistake. What now?", "he": "נעלת בטעות קודם את השמאלית. מה עושים?"}, "o": [{"en": "Take both off and restart", "he": "חולצים ומתחילים מחדש"}, {"en": "Leave it as it is", "he": "משאירים כך"}, {"en": "Wash your hands", "he": "נוטלים ידיים"}, {"en": "Give tzedaka", "he": "נותנים צדקה"}], "a": 1, "w": {"en": "It's a fine detail of conduct, not something that must be redone.", "he": "זו הנהגה טובה, לא דבר שחייבים לתקן."}}
+ {
+  "q": {
+   "en": "Which shoe do you tie first (if right-handed)?",
+   "he": "איזו נעל קושרים ראשונה (לימני)?"
+  },
+  "o": [
+   {
+    "en": "The right",
+    "he": "ימין"
+   },
+   {
+    "en": "Whichever is closer",
+    "he": "הקרובה יותר"
+   },
+   {
+    "en": "Both at once",
+    "he": "שתיהן יחד"
+   },
+   {
+    "en": "The left",
+    "he": "שמאל"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Tying is learned from tefillin on the left arm; putting on starts right.",
+   "he": "נועלים ימין קודם בלי לקשור, ואז קושרים את השמאלית, כמו תפילין על שמאל."
+  }
+ },
+ {
+  "q": {
+   "en": "Why dress modestly even alone?",
+   "he": "מדוע להתלבש בצניעות גם כשאתה לבד?"
+  },
+  "o": [
+   {
+    "en": "Someone may walk in",
+    "he": "אולי ייכנס מישהו"
+   },
+   {
+    "en": "To stay warm",
+    "he": "כדי לא להתקרר"
+   },
+   {
+    "en": "Hashem's presence fills the world",
+    "he": "מלוא כל הארץ כבודו"
+   },
+   {
+    "en": "It is quicker",
+    "he": "כך מהר יותר"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Halakha isn't based only on who can see you.",
+   "he": "הצניעות מדגישה את הפנימיות, לא רק מול אחרים."
+  }
+ },
+ {
+  "q": {
+   "en": "What does Modeh Ani teach?",
+   "he": "מה מלמד \"מודה אני\"?"
+  },
+  "o": [
+   {
+    "en": "That sleep is forbidden",
+    "he": "שהשינה אסורה"
+   },
+   {
+    "en": "That my life has value to Hashem",
+    "he": "שיש לחיי ערך בעיני ה'"
+   },
+   {
+    "en": "That I must be first in shul",
+    "he": "שצריך להיות ראשון בבית הכנסת"
+   },
+   {
+    "en": "That morning is the only time to pray",
+    "he": "שמתפללים רק בבוקר"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "He returned my soul, so there's a reason to get up.",
+   "he": "אם ה' נתן לי עוד יום, יש לי תפקיד בו."
+  }
+ },
+ {
+  "q": {
+   "en": "When undressing, which side comes off first?",
+   "he": "כשמתפשטים, איזה צד מסירים קודם?"
+  },
+  "o": [
+   {
+    "en": "Left",
+    "he": "שמאל"
+   },
+   {
+    "en": "Right",
+    "he": "ימין"
+   },
+   {
+    "en": "It is forbidden to choose",
+    "he": "אסור לבחור"
+   },
+   {
+    "en": "The side nearest the bed",
+    "he": "הצד הקרוב למיטה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The right is honored, so it stays covered longer.",
+   "he": "כך הימין נשאר לבוש יותר זמן."
+  }
+ },
+ {
+  "q": {
+   "en": "You put on the left shoe first by mistake. What now?",
+   "he": "נעלת בטעות את שמאל קודם. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Take both off and restart",
+    "he": "חולצים ומתחילים מחדש"
+   },
+   {
+    "en": "Wash your hands",
+    "he": "נוטלים ידיים"
+   },
+   {
+    "en": "Give tzedaka",
+    "he": "נותנים צדקה"
+   },
+   {
+    "en": "Leave it as it is",
+    "he": "משאירים כך"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "It's a fine detail of conduct, not something that must be redone.",
+   "he": "ההלכה מלמדת תשומת לב, לא לחץ."
+  }
+ },
+ {
+  "q": {
+   "en": "Most of us don't pray at sunrise. How else can you \"wake the dawn\"?",
+   "he": "רובנו לא מתפללים בנץ. איך אפשר לקיים \"מעורר השחר\" בדרך אחרת?"
+  },
+  "o": [
+   {
+    "en": "Stay awake all night",
+    "he": "להישאר ער כל הלילה"
+   },
+   {
+    "en": "Wake the neighbors",
+    "he": "להעיר את השכנים"
+   },
+   {
+    "en": "Come to shul before the prayer starts",
+    "he": "להגיע לבית הכנסת לפני תחילת התפילה"
+   },
+   {
+    "en": "Pray before dawn",
+    "he": "להתפלל לפני עלות השחר"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "The point is to lead the day and not be dragged by it.",
+   "he": "העיקר הוא להוביל את היום ולא להיגרר אחריו."
+  }
+ },
+ {
+  "q": {
+   "en": "A person left-handed and left-footed: which shoe is tied first?",
+   "he": "איטר ביד וברגל: איזו נעל קושרים קודם?"
+  },
+  "o": [
+   {
+    "en": "The left",
+    "he": "שמאל"
+   },
+   {
+    "en": "The right",
+    "he": "ימין"
+   },
+   {
+    "en": "Both together",
+    "he": "שתיהן יחד"
+   },
+   {
+    "en": "Either",
+    "he": "אין הבדל"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "For him the right comes first in both putting on and tying.",
+   "he": "אצלו הימין קודם גם בנעילה וגם בקשירה."
+  }
+ }
 ]

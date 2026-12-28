@@ -1,7 +1,205 @@
 [
-{"q": {"en": "What is the most important factor in choosing a shul?", "he": "מהו השיקול החשוב ביותר בבחירת בית כנסת?"}, "o": [{"en": "How close it is to home", "he": "כמה הוא קרוב לבית"}, {"en": "How old it is", "he": "כמה הוא עתיק"}, {"en": "How fast the davening is", "he": "כמה מהר מתפללים"}, {"en": "Where you have the best kavana", "he": "היכן שהכוונה טובה ביותר"}], "a": 3, "w": {"en": "Kavana is the essence, so it outweighs the other factors.", "he": "הכוונה היא העיקר, ולכן היא גוברת על שאר השיקולים."}},
-{"q": {"en": "You enter shul late and a guest is in your seat. Best approach?", "he": "אורח יושב במקומך הקבוע. מה עדיף?"}, "o": [{"en": "Always ask him to move", "he": "תמיד לבקש שיקום"}, {"en": "Leave and pray at home", "he": "ללכת להתפלל בבית"}, {"en": "Sit elsewhere if he may be hurt", "he": "לשבת במקום אחר אם הוא עלול להיפגע"}, {"en": "Stand over him", "he": "לעמוד לידו עד שיקום"}], "a": 2, "w": {"en": "Avoiding embarrassment outweighs a fixed seat.", "he": "מניעת פגיעה חשובה ממקום קבוע."}},
-{"q": {"en": "Which place is forbidden even with closed eyes?", "he": "היכן אסור להתפלל גם בעיניים עצומות?"}, "o": [{"en": "Behind a pillar", "he": "מאחורי עמוד"}, {"en": "Beside a bookcase", "he": "ליד ארון ספרים"}, {"en": "In front of a mirror", "he": "מול מראה"}, {"en": "On a rug", "he": "על שטיח"}], "a": 2, "w": {"en": "It looks like bowing to your own image.", "he": "זה נראה כמשתחווה לבבואה שלו."}},
-{"q": {"en": "Why don't we pray standing on a chair?", "he": "מדוע אין מתפללים בעמידה על כיסא?"}, "o": [{"en": "Chairs aren't clean enough", "he": "כיסאות אינם נקיים"}, {"en": "Before Hashem one stands with humility", "he": "לפני ה' עומדים בענווה"}, {"en": "It blocks others' view", "he": "זה מסתיר לאחרים"}, {"en": "It counts as sitting", "he": "זה נחשב כישיבה"}], "a": 1, "w": {"en": "\"From the depths I called You.\" It also harms concentration.", "he": "\"ממעמקים קראתיך\". וזה גם פוגע בריכוז."}},
-{"q": {"en": "You prayed the Amida next to filth in a place likely to have it. What now?", "he": "התפללת ליד צואה במקום שמצוי בו לכלוך. מה הדין?"}, "o": [{"en": "Nothing, it counts", "he": "אין צורך, יצאת"}, {"en": "Repeat the Amida", "he": "חוזרים על העמידה"}, {"en": "Wash hands and continue", "he": "ליטול ידיים ולהמשיך"}, {"en": "Say only the first berakha again", "he": "לחזור רק על הברכה הראשונה"}], "a": 1, "w": {"en": "If the place was unlikely to be dirty, be-di'avad you are yotzei.", "he": "אם לא היה סביר שיש שם לכלוך, בדיעבד יצא."}}
+ {
+  "q": {
+   "en": "What is the most important factor in choosing a shul?",
+   "he": "מה הדבר החשוב ביותר בבחירת בית כנסת?"
+  },
+  "o": [
+   {
+    "en": "How close it is to home",
+    "he": "כמה הוא קרוב לבית"
+   },
+   {
+    "en": "How old it is",
+    "he": "כמה הוא ותיק"
+   },
+   {
+    "en": "How fast the davening is",
+    "he": "כמה מהר מתפללים בו"
+   },
+   {
+    "en": "Where you have the best kavana",
+    "he": "היכן תוכל לכוון יותר"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Kavana is the essence, so it outweighs the other factors.",
+   "he": "זה גובר על כל שאר הכללים."
+  }
+ },
+ {
+  "q": {
+   "en": "You enter shul late and a guest is in your seat. Best approach?",
+   "he": "הגעת ואורח יושב במקומך הקבוע. מה עדיף?"
+  },
+  "o": [
+   {
+    "en": "Always ask him to move",
+    "he": "לבקש ממנו לקום בכל מקרה"
+   },
+   {
+    "en": "Leave and pray at home",
+    "he": "לחזור להתפלל בבית"
+   },
+   {
+    "en": "Sit elsewhere if he may be hurt",
+    "he": "לשבת במקום אחר, אם הוא עלול להיפגע"
+   },
+   {
+    "en": "Stand over him",
+    "he": "לעמוד מעליו"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Avoiding embarrassment outweighs a fixed seat.",
+   "he": "עדיף לוותר על המקום מאשר להיכנס לחשש הלבנת פנים."
+  }
+ },
+ {
+  "q": {
+   "en": "Which place is forbidden even with closed eyes?",
+   "he": "היכן אסור להתפלל גם בעיניים עצומות?"
+  },
+  "o": [
+   {
+    "en": "Behind a pillar",
+    "he": "מאחורי עמוד"
+   },
+   {
+    "en": "In front of a mirror",
+    "he": "מול ראי"
+   },
+   {
+    "en": "Beside a bookcase",
+    "he": "ליד ארון ספרים"
+   },
+   {
+    "en": "On a rug",
+    "he": "על שטיח"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "It looks like bowing to your own image.",
+   "he": "הוא נראה כמשתחווה לבבואתו."
+  }
+ },
+ {
+  "q": {
+   "en": "Why don't we pray standing on a chair?",
+   "he": "מדוע לא מתפללים בעמידה על כיסא?"
+  },
+  "o": [
+   {
+    "en": "Before Hashem one stands with humility",
+    "he": "אין גבהות לפני המקום"
+   },
+   {
+    "en": "Chairs aren't clean enough",
+    "he": "הכיסא אינו נקי"
+   },
+   {
+    "en": "It blocks others' view",
+    "he": "הוא מסתיר לאחרים"
+   },
+   {
+    "en": "It counts as sitting",
+    "he": "זה נחשב כישיבה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "\"From the depths I called You.\" It also harms concentration.",
+   "he": "\"ממעמקים קראתיך ה'\"."
+  }
+ },
+ {
+  "q": {
+   "en": "You prayed the Amida next to filth in a place likely to have it. What now?",
+   "he": "התפללת עמידה ליד צואה, במקום שסביר שתהיה בו. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Nothing, it counts",
+    "he": "כלום, יצאת"
+   },
+   {
+    "en": "Wash hands and continue",
+    "he": "נוטלים ידיים וממשיכים"
+   },
+   {
+    "en": "Say only the first berakha again",
+    "he": "חוזרים רק על הברכה הראשונה"
+   },
+   {
+    "en": "Repeat the Amida",
+    "he": "חוזרים על התפילה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "If the place was unlikely to be dirty, be-di'avad you are yotzei.",
+   "he": "היה עליו לבדוק. במקום שאין חשש סביר – יצא בדיעבד."
+  }
+ },
+ {
+  "q": {
+   "en": "Ten men pray in an office, or you can pray alone in shul. Which is better?",
+   "he": "עשרה מתפללים במשרד, או שתתפלל לבד בבית הכנסת. מה עדיף?"
+  },
+  "o": [
+   {
+    "en": "Alone in shul",
+    "he": "לבד בבית הכנסת"
+   },
+   {
+    "en": "Alone at home",
+    "he": "לבד בבית"
+   },
+   {
+    "en": "With the minyan in the office",
+    "he": "עם המניין במשרד"
+   },
+   {
+    "en": "Neither counts",
+    "he": "שתיהן אינן נחשבות"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "But a small minyan in shul beats a bigger one elsewhere.",
+   "he": "אבל מניין קטן בבית כנסת עדיף על מניין גדול במקום אחר."
+  }
+ },
+ {
+  "q": {
+   "en": "Is the open Kotel plaza a proper place for the Amida?",
+   "he": "האם רחבת הכותל הפתוחה ראויה לתפילת עמידה?"
+  },
+  "o": [
+   {
+    "en": "No, it has no roof",
+    "he": "לא, אין לה תקרה"
+   },
+   {
+    "en": "Yes, walls surround it on three sides",
+    "he": "כן, היא מוקפת קירות משלושה צדדים"
+   },
+   {
+    "en": "Only at night",
+    "he": "רק בלילה"
+   },
+   {
+    "en": "Only on festivals",
+    "he": "רק בחגים"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Walls are what matters, and the holiness of the place adds kavana.",
+   "he": "העיקר הוא המחיצות, וקדושת המקום מוסיפה כוונה."
+  }
+ }
 ]

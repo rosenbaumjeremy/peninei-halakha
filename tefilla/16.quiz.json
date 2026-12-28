@@ -1,7 +1,205 @@
 [
-{"q": {"en": "You arrive late for Shaḥarit, just as the Amida starts. What do you do?", "he": "הגעת לשחרית כשמתחילים עמידה. מה עושים?"}, "o": [{"en": "Say the Amida now, Shema later", "he": "עמידה עכשיו, שמע אחר כך"}, {"en": "Pray in order, linking redemption to the Amida", "he": "מתפללים לפי הסדר וסומכים גאולה לתפילה"}, {"en": "Say only Kedusha and leave", "he": "אומרים רק קדושה והולכים"}, {"en": "Wait for the next minyan only", "he": "מחכים רק למניין הבא"}], "a": 1, "w": {"en": "In Ma'ariv it's the other way round.", "he": "בערבית הדין הפוך."}},
-{"q": {"en": "In the middle of the berakhot you hear Kedusha. What do you answer?", "he": "באמצע הברכות שמעת קדושה. מה עונים?"}, "o": [{"en": "The verses themselves", "he": "את הפסוקים עצמם"}, {"en": "Everything the ḥazan says", "he": "כל מה שהחזן אומר"}, {"en": "Nothing", "he": "כלום"}, {"en": "Only amen", "he": "רק אמן"}], "a": 0, "w": {"en": "Not the connecting lines between the verses.", "he": "לא את קטעי הקישור שבין הפסוקים."}},
-{"q": {"en": "Where is any interruption forbidden, even for Kaddish?", "he": "היכן אסור להפסיק אפילו לקדיש?"}, "o": [{"en": "Between Ga'al Yisrael and the Amida", "he": "בין גאל ישראל לעמידה"}, {"en": "Between the first two berakhot", "he": "בין שתי הברכות הראשונות"}, {"en": "After Barkhu", "he": "אחרי ברכו"}, {"en": "Before Yishtabaḥ", "he": "לפני ישתבח"}], "a": 0, "w": {"en": "Many are lenient about this on Shabbat.", "he": "בשבת רבים מקילים בכך."}},
-{"q": {"en": "What is the theme of the berakha right before Shema?", "he": "מהו נושא הברכה שלפני שמע?"}, "o": [{"en": "Creation of light", "he": "בריאת האור"}, {"en": "Redemption from Egypt", "he": "גאולת מצרים"}, {"en": "Protection at night", "he": "שמירה בלילה"}, {"en": "Hashem's love for Israel and the Torah", "he": "אהבת ה' לישראל והתורה"}], "a": 3, "w": {"en": "The first is about light, and the one after Shema about redemption.", "he": "הראשונה על האור, וזו שאחרי שמע על הגאולה."}},
-{"q": {"en": "You said the berakhot but not Shema. Do they count?", "he": "אמרת את הברכות אך לא קראת שמע. האם יצאת בהן?"}, "o": [{"en": "No", "he": "לא"}, {"en": "Only the last one", "he": "רק האחרונה"}, {"en": "Only in a minyan", "he": "רק במניין"}, {"en": "Yes, they don't depend on each other", "he": "כן, הן אינן מעכבות זו את זו"}], "a": 3, "w": {"en": "But the proper way is all together, in order.", "he": "אבל לכתחילה אומרים הכול יחד לפי הסדר."}}
+ {
+  "q": {
+   "en": "You arrive late for Shaḥarit, just as the Amida starts. What do you do?",
+   "he": "הגעת לשחרית כשהציבור מתחיל עמידה. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Pray in order, linking redemption to the Amida",
+    "he": "מתפללים כסדר וסומכים גאולה לתפילה"
+   },
+   {
+    "en": "Say the Amida now, Shema later",
+    "he": "עמידה עכשיו, ושמע אחר כך"
+   },
+   {
+    "en": "Say only Kedusha and leave",
+    "he": "אומרים קדושה והולכים"
+   },
+   {
+    "en": "Wait for the next minyan only",
+    "he": "מחכים למניין הבא"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "In Ma'ariv it's the other way round.",
+   "he": "בערבית הדין שונה."
+  }
+ },
+ {
+  "q": {
+   "en": "In the middle of the berakhot you hear Kedusha. What do you answer?",
+   "he": "באמצע הברכות אתה שומע קדושה. מה עונים?"
+  },
+  "o": [
+   {
+    "en": "Everything the ḥazan says",
+    "he": "כל מה שהחזן אומר"
+   },
+   {
+    "en": "Nothing",
+    "he": "כלום"
+   },
+   {
+    "en": "Only amen",
+    "he": "רק אמן"
+   },
+   {
+    "en": "The verses themselves",
+    "he": "את הפסוקים עצמם"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Not the connecting lines between the verses.",
+   "he": "קדוש, ברוך, ולפי המנהג גם ימלוך."
+  }
+ },
+ {
+  "q": {
+   "en": "Where is any interruption forbidden, even for Kaddish?",
+   "he": "היכן אסור להפסיק אפילו לקדיש?"
+  },
+  "o": [
+   {
+    "en": "Between the first two berakhot",
+    "he": "בין הברכה הראשונה לשנייה"
+   },
+   {
+    "en": "After Barkhu",
+    "he": "אחרי ברכו"
+   },
+   {
+    "en": "Between Ga'al Yisrael and the Amida",
+    "he": "בין גאל ישראל לעמידה"
+   },
+   {
+    "en": "Before Yishtabaḥ",
+    "he": "לפני ישתבח"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Many are lenient about this on Shabbat.",
+   "he": "המזכיר גאולה דופק על דלת המלך, ולא הולך משם."
+  }
+ },
+ {
+  "q": {
+   "en": "What is the theme of the berakha right before Shema?",
+   "he": "מה הנושא של הברכה שממש לפני שמע?"
+  },
+  "o": [
+   {
+    "en": "Creation of light",
+    "he": "בריאת האור"
+   },
+   {
+    "en": "Hashem's love for Israel and the Torah",
+    "he": "אהבת ה' לישראל והתורה"
+   },
+   {
+    "en": "Redemption from Egypt",
+    "he": "גאולת מצרים"
+   },
+   {
+    "en": "Protection at night",
+    "he": "שמירה בלילה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The first is about light, and the one after Shema about redemption.",
+   "he": "היא מרחיבה את המילים \"שמע ישראל\"."
+  }
+ },
+ {
+  "q": {
+   "en": "You said the berakhot but not Shema. Do they count?",
+   "he": "אמרת את הברכות ולא קראת שמע. האם יצאת ידי הברכות?"
+  },
+  "o": [
+   {
+    "en": "Yes, they don't depend on each other",
+    "he": "כן, הן אינן מעכבות זו את זו"
+   },
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Only the last one",
+    "he": "רק באחרונה"
+   },
+   {
+    "en": "Only in a minyan",
+    "he": "רק במניין"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "But the proper way is all together, in order.",
+   "he": "לכתחילה כמובן אומרים הכול כסדר."
+  }
+ },
+ {
+  "q": {
+   "en": "In the berakhot of Shema, you see a friend about to do something forbidden. You:",
+   "he": "באמצע ברכות שמע אתה רואה חבר שעומד לעבור איסור. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Ignore it",
+    "he": "מתעלמים"
+   },
+   {
+    "en": "Only pray for him",
+    "he": "רק מתפללים עליו"
+   },
+   {
+    "en": "Leave the shul",
+    "he": "יוצאים מבית הכנסת"
+   },
+   {
+    "en": "Hint, and if that fails, speak",
+    "he": "רומזים, ואם לא עזר – מדברים"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "If speaking was allowed for a person's honor, all the more for Heaven's.",
+   "he": "אם התירו לכבוד אדם, קל וחומר לכבוד שמיים."
+  }
+ },
+ {
+  "q": {
+   "en": "What does the first berakha, \"yotzer or,\" stress by also mentioning darkness?",
+   "he": "מה מדגישה הברכה הראשונה כשהיא מזכירה גם את החושך?"
+  },
+  "o": [
+   {
+    "en": "Evil is separate",
+    "he": "הרע הוא כוח נפרד"
+   },
+   {
+    "en": "Night is better",
+    "he": "הלילה עדיף"
+   },
+   {
+    "en": "One Creator made everything",
+    "he": "בורא אחד ברא את הכול"
+   },
+   {
+    "en": "We should fear the dark",
+    "he": "צריך לפחד מהחושך"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "It expands \"Hashem is one.\"",
+   "he": "היא מרחיבה את \"ה' אחד\"."
+  }
+ }
 ]

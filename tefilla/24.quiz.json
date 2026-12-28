@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Which time for Minḥa is preferred?", "he": "איזה זמן למנחה עדיף?"}, "o": [{"en": "Minḥa gedola", "he": "מנחה גדולה"}, {"en": "Minḥa ketana", "he": "מנחה קטנה"}, {"en": "After nightfall", "he": "אחרי צאת הכוכבים"}, {"en": "Exactly midday", "he": "בדיוק בחצות"}], "a": 1, "w": {"en": "That's when the Tamid was normally brought.", "he": "אז בדרך כלל הוקרב התמיד."}},
-{"q": {"en": "You can pray minḥa gedola with a minyan or ketana alone. Which?", "he": "מנחה גדולה במניין או קטנה ביחיד?"}, "o": [{"en": "Gedola with the minyan", "he": "גדולה במניין"}, {"en": "Ketana alone", "he": "קטנה ביחיד"}, {"en": "Neither", "he": "אף אחת"}, {"en": "Both", "he": "שתיהן"}], "a": 0, "w": {"en": "The minyan outweighs the better hour.", "he": "המניין גובר על השעה העדיפה."}},
-{"q": {"en": "When is plag ha-minḥa?", "he": "מתי פלג המנחה?"}, "o": [{"en": "1¼ seasonal hours before the end of the day", "he": "שעה ורבע זמנית לפני סוף היום"}, {"en": "At midday", "he": "בחצות"}, {"en": "At sunset", "he": "בשקיעה"}, {"en": "Half an hour after midday", "he": "חצי שעה אחרי חצות"}], "a": 0, "w": {"en": "It halves the 2½ hours of minḥa ketana.", "he": "הוא חוצה את שעתיים וחצי של מנחה קטנה."}},
-{"q": {"en": "What's wrong with praying Minḥa after plag and Ma'ariv before nightfall the same day?", "he": "מה הבעיה במנחה אחרי פלג וערבית לפני צאת הכוכבים באותו יום?"}, "o": [{"en": "Both prayers are too short", "he": "שתי התפילות קצרות מדי"}, {"en": "It's allowed only on weekdays", "he": "זה מותר רק בחול"}, {"en": "Nothing", "he": "אין בעיה"}, {"en": "It mixes two systems that contradict", "he": "זה מערבב שתי שיטות סותרות"}], "a": 3, "w": {"en": "Either Minḥa ended at plag, or Ma'ariv hasn't begun.", "he": "או שמנחה נגמרה בפלג, או שערבית עוד לא התחילה."}},
-{"q": {"en": "You began a long job before Minḥa and it will run past the time. What do you do?", "he": "התחלת עבודה ארוכה והיא תימשך מעבר לזמן. מה עושים?"}, "o": [{"en": "Finish, then make it up", "he": "מסיימים ומשלימים אחר כך"}, {"en": "Pray while working", "he": "מתפללים תוך כדי עבודה"}, {"en": "Skip it", "he": "מוותרים"}, {"en": "Stop and pray", "he": "מפסיקים ומתפללים"}], "a": 3, "w": {"en": "If there would still be time after, you could finish first.", "he": "אם יישאר זמן, מותר לסיים קודם."}}
+ {
+  "q": {
+   "en": "Which time for Minḥa is preferred?",
+   "he": "איזה זמן עדיף למנחה?"
+  },
+  "o": [
+   {
+    "en": "Minḥa ketana",
+    "he": "מנחה קטנה"
+   },
+   {
+    "en": "Minḥa gedola",
+    "he": "מנחה גדולה"
+   },
+   {
+    "en": "After nightfall",
+    "he": "אחרי צאת הכוכבים"
+   },
+   {
+    "en": "Exactly midday",
+    "he": "בדיוק בחצות"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "That's when the Tamid was normally brought.",
+   "he": "אז היו מקריבים בפועל את התמיד."
+  }
+ },
+ {
+  "q": {
+   "en": "You can pray minḥa gedola with a minyan or ketana alone. Which?",
+   "he": "מנחה גדולה במניין או קטנה ביחיד?"
+  },
+  "o": [
+   {
+    "en": "Ketana alone",
+    "he": "קטנה ביחיד"
+   },
+   {
+    "en": "Neither",
+    "he": "אף אחת"
+   },
+   {
+    "en": "Both",
+    "he": "שתיהן"
+   },
+   {
+    "en": "Gedola with the minyan",
+    "he": "גדולה במניין"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "The minyan outweighs the better hour.",
+   "he": "בשעת צורך מתפללים מנחה גדולה לכתחילה."
+  }
+ },
+ {
+  "q": {
+   "en": "When is plag ha-minḥa?",
+   "he": "מתי פלג המנחה?"
+  },
+  "o": [
+   {
+    "en": "At midday",
+    "he": "בחצות"
+   },
+   {
+    "en": "At sunset",
+    "he": "בשקיעה"
+   },
+   {
+    "en": "1¼ seasonal hours before the end of the day",
+    "he": "שעה ורבע זמניות לפני סוף היום"
+   },
+   {
+    "en": "Half an hour after midday",
+    "he": "חצי שעה אחרי חצות"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "It halves the 2½ hours of minḥa ketana.",
+   "he": "\"פלג\" הוא חצי: מחצית שעתיים וחצי."
+  }
+ },
+ {
+  "q": {
+   "en": "What's wrong with praying Minḥa after plag and Ma'ariv before nightfall the same day?",
+   "he": "מה הבעיה במנחה אחרי פלג וערבית לפני הלילה באותו יום?"
+  },
+  "o": [
+   {
+    "en": "Both prayers are too short",
+    "he": "שתי התפילות קצרות"
+   },
+   {
+    "en": "It mixes two systems that contradict",
+    "he": "שתי שיטות שסותרות זו את זו"
+   },
+   {
+    "en": "It's allowed only on weekdays",
+    "he": "מותר רק בחול"
+   },
+   {
+    "en": "Nothing",
+    "he": "אין בעיה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Either Minḥa ended at plag, or Ma'ariv hasn't begun.",
+   "he": "בוחרים: חכמים או ר' יהודה."
+  }
+ },
+ {
+  "q": {
+   "en": "You began a long job before Minḥa and it will run past the time. What do you do?",
+   "he": "התחלת לפני מנחה עבודה ארוכה, והיא תימשך מעבר לזמן. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Stop and pray",
+    "he": "עוצרים ומתפללים"
+   },
+   {
+    "en": "Finish, then make it up",
+    "he": "מסיימים ומשלימים אחר כך"
+   },
+   {
+    "en": "Pray while working",
+    "he": "מתפללים תוך כדי עבודה"
+   },
+   {
+    "en": "Skip it",
+    "he": "מוותרים"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "If there would still be time after, you could finish first.",
+   "he": "אם תסיים בזמן – מותר להמשיך, ואז להתפלל."
+  }
+ },
+ {
+  "q": {
+   "en": "You can pray Minḥa alone before sunset or with a minyan just after. Most poskim?",
+   "he": "אפשר מנחה ביחיד לפני השקיעה, או במניין מיד אחריה. מה דעת רוב הפוסקים?"
+  },
+  "o": [
+   {
+    "en": "Alone before sunset",
+    "he": "ביחיד לפני השקיעה"
+   },
+   {
+    "en": "Skip and make it up",
+    "he": "לוותר ולהשלים"
+   },
+   {
+    "en": "Both",
+    "he": "שתיהן"
+   },
+   {
+    "en": "With the minyan",
+    "he": "במניין"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Be-di'avad the time goes on about 14 minutes past sunset.",
+   "he": "בדיעבד הזמן נמשך כ־14 דקות אחרי השקיעה."
+  }
+ },
+ {
+  "q": {
+   "en": "You're eating an afternoon meal with an alarm set for Minḥa. It rings mid-meal. You:",
+   "he": "אתה אוכל אחר הצהריים וכיוונת שעון למנחה. הוא מצלצל באמצע. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Finish the course",
+    "he": "מסיימים את המנה"
+   },
+   {
+    "en": "Set it again",
+    "he": "מכוונים אותו שוב"
+   },
+   {
+    "en": "Get up and pray at once",
+    "he": "קמים להתפלל מיד"
+   },
+   {
+    "en": "Pray after the meal ends",
+    "he": "מתפללים בסוף הסעודה"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "That's the condition for relying on an alarm.",
+   "he": "זה התנאי לסמוך על שעון."
+  }
+ }
 ]

@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Everyone in shul can pray. Why still repeat the Amida?", "he": "כולם יודעים להתפלל. מדוע עדיין חוזרים?"}, "o": [{"en": "To give the ḥazan practice", "he": "כדי שהחזן יתאמן"}, {"en": "To fill the time", "he": "כדי למלא את הזמן"}, {"en": "Only for guests", "he": "רק בשביל אורחים"}, {"en": "The Sages' decree stays in force", "he": "תקנת חכמים לא בטלה"}], "a": 3, "w": {"en": "It also brings Kedusha and Birkat Kohanim.", "he": "היא גם מביאה קדושה וברכת כהנים."}},
-{"q": {"en": "What may you do during the repetition?", "he": "מה מותר בזמן החזרה?"}, "o": [{"en": "Learn Torah quietly", "he": "ללמוד בשקט"}, {"en": "Catch up with a neighbor", "he": "לדבר עם השכן"}, {"en": "Listen and answer amen", "he": "להקשיב ולענות אמן"}, {"en": "Go over your messages", "he": "לבדוק הודעות"}], "a": 2, "w": {"en": "Even learning is out of place then.", "he": "אפילו לימוד אינו במקומו אז."}},
-{"q": {"en": "What is an \"orphaned\" amen?", "he": "מהו \"אמן יתומה\"?"}, "o": [{"en": "One said by an orphan", "he": "אמן שאומר יתום"}, {"en": "One said too loudly", "he": "אמן בקול רם מדי"}, {"en": "One said too long after the berakha", "he": "אמן שנאמר זמן רב אחרי הברכה"}, {"en": "One said before the end", "he": "אמן לפני סוף הברכה"}], "a": 2, "w": {"en": "Said too early, it's a \"snatched\" amen.", "he": "לפני הסוף הוא \"חטופה\"."}},
-{"q": {"en": "Ten gather: six haven't prayed, four have. May they hold a full service?", "he": "התאספו עשרה: שישה לא התפללו וארבעה כן. אפשר תפילה מלאה?"}, "o": [{"en": "No, all ten are needed", "he": "לא, צריך עשרה שלא התפללו"}, {"en": "Yes, a majority hasn't prayed", "he": "כן, הרוב עוד לא התפלל"}, {"en": "Only Kaddish", "he": "רק קדיש"}, {"en": "Only at Minḥa", "he": "רק במנחה"}], "a": 1, "w": {"en": "With five or fewer they get Kaddish, Barkhu and Kedusha only.", "he": "בחמישה או פחות – רק קדיש, ברכו וקדושה."}},
-{"q": {"en": "How do we stand for Kedusha?", "he": "איך עומדים בקדושה?"}, "o": [{"en": "Feet apart", "he": "ברגליים מפושקות"}, {"en": "Feet together", "he": "ברגליים צמודות"}, {"en": "Bowing", "he": "בכריעה"}, {"en": "Facing the ḥazan", "he": "מול החזן"}], "a": 1, "w": {"en": "Like the angels, and rising slightly at the verses.", "he": "כמלאכים, ומתרוממים מעט בפסוקים."}}
+ {
+  "q": {
+   "en": "Everyone in shul can pray. Why still repeat the Amida?",
+   "he": "כולם בבית הכנסת יודעים להתפלל. למה עוד חוזרים?"
+  },
+  "o": [
+   {
+    "en": "To give the ḥazan practice",
+    "he": "כדי לאמן את החזן"
+   },
+   {
+    "en": "To fill the time",
+    "he": "כדי למלא זמן"
+   },
+   {
+    "en": "Only for guests",
+    "he": "רק בשביל אורחים"
+   },
+   {
+    "en": "The Sages' decree stays in force",
+    "he": "תקנת חכמים לא זזה ממקומה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "It also brings Kedusha and Birkat Kohanim.",
+   "he": "ועוד: קדושה וברכת כהנים, וטעם על פי הסוד."
+  }
+ },
+ {
+  "q": {
+   "en": "What may you do during the repetition?",
+   "he": "מה מותר בזמן חזרת הש\"ץ?"
+  },
+  "o": [
+   {
+    "en": "Learn Torah quietly",
+    "he": "ללמוד תורה בשקט"
+   },
+   {
+    "en": "Catch up with a neighbor",
+    "he": "לדבר עם השכן"
+   },
+   {
+    "en": "Listen and answer amen",
+    "he": "להקשיב ולענות אמן"
+   },
+   {
+    "en": "Go over your messages",
+    "he": "לעבור על הודעות"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Even learning is out of place then.",
+   "he": "טוב גם לעמוד, אבל לא חובה."
+  }
+ },
+ {
+  "q": {
+   "en": "What is an \"orphaned\" amen?",
+   "he": "מהו \"אמן יתומה\"?"
+  },
+  "o": [
+   {
+    "en": "One said by an orphan",
+    "he": "אמן שאומר יתום"
+   },
+   {
+    "en": "One said too long after the berakha",
+    "he": "אמן שנאמר מאוחר מדי אחרי הברכה"
+   },
+   {
+    "en": "One said too loudly",
+    "he": "אמן בקול רם מדי"
+   },
+   {
+    "en": "One said before the end",
+    "he": "אמן לפני סוף הברכה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Said too early, it's a \"snatched\" amen.",
+   "he": "לפני הסוף – \"חטופה\"; בליעת אותיות – \"קטופה\"."
+  }
+ },
+ {
+  "q": {
+   "en": "Ten gather: six haven't prayed, four have. May they hold a full service?",
+   "he": "התאספו עשרה: שישה לא התפללו וארבעה כבר. האם מקיימים תפילה מלאה?"
+  },
+  "o": [
+   {
+    "en": "Yes, a majority hasn't prayed",
+    "he": "כן, הרוב לא התפללו"
+   },
+   {
+    "en": "No, all ten are needed",
+    "he": "לא, צריך עשרה"
+   },
+   {
+    "en": "Only Kaddish",
+    "he": "רק קדיש"
+   },
+   {
+    "en": "Only at Minḥa",
+    "he": "רק במנחה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "With five or fewer they get Kaddish, Barkhu and Kedusha only.",
+   "he": "כשרק חמישה לא התפללו, דינם כיחיד: אומרים קדיש, ברכו, ושלוש ברכות בקול לקדושה."
+  }
+ },
+ {
+  "q": {
+   "en": "How do we stand for Kedusha?",
+   "he": "איך עומדים בקדושה?"
+  },
+  "o": [
+   {
+    "en": "Feet apart",
+    "he": "רגליים פשוקות"
+   },
+   {
+    "en": "Bowing",
+    "he": "בכריעה"
+   },
+   {
+    "en": "Facing the ḥazan",
+    "he": "בפנים לחזן"
+   },
+   {
+    "en": "Feet together",
+    "he": "רגליים צמודות"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Like the angels, and rising slightly at the verses.",
+   "he": "כמו המלאכים, \"רגל ישרה\"."
+  }
+ },
+ {
+  "q": {
+   "en": "You forgot Ya'aleh Ve-yavo in the silent Minḥa. What's the easy fix now?",
+   "he": "שכחת יעלה ויבוא במנחה בלחש. מה הפתרון הקל עכשיו?"
+  },
+  "o": [
+   {
+    "en": "Say it after Aleinu",
+    "he": "לומר אחרי עלינו"
+   },
+   {
+    "en": "Only answer amen as usual",
+    "he": "רק לענות אמן כרגיל"
+   },
+   {
+    "en": "Listen to the whole repetition with intent to be yotzei",
+    "he": "להקשיב לכל החזרה ולכוון לצאת בה"
+   },
+   {
+    "en": "Nothing can be done",
+    "he": "אי אפשר לתקן"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Since you've already prayed for yourself, this is allowed.",
+   "he": "הואיל וכבר התפללת על עצמך, מותר."
+  }
+ },
+ {
+  "q": {
+   "en": "Why don't we answer \"Barukh Hu u-varukh Shemo\" at kiddush?",
+   "he": "מדוע אין עונים \"ברוך הוא וברוך שמו\" בקידוש?"
+  },
+  "o": [
+   {
+    "en": "Hashem's name isn't in it",
+    "he": "אין בה שם ה'"
+   },
+   {
+    "en": "We're yotzei with that berakha and it would interrupt",
+    "he": "יוצאים בברכה הזו, וזה הפסק"
+   },
+   {
+    "en": "It's said only in shul",
+    "he": "אומרים רק בבית כנסת"
+   },
+   {
+    "en": "Kiddush is too short",
+    "he": "הקידוש קצר מדי"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Be-di'avad, if you said it, you're yotzei.",
+   "he": "בדיעבד, מי שענה – יצא."
+  }
+ }
 ]

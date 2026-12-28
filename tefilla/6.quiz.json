@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Which nusaḥ is objectively the best?", "he": "איזה נוסח הוא הטוב ביותר?"}, "o": [{"en": "Sephardi", "he": "ספרדי"}, {"en": "None; each has its own strengths", "he": "אף אחד; לכל אחד מעלות משלו"}, {"en": "Ashkenazi", "he": "אשכנזי"}, {"en": "Yemenite", "he": "תימני"}], "a": 1, "w": {"en": "So one stays with the family's tradition.", "he": "לכן נשארים במסורת המשפחה."}},
-{"q": {"en": "You are a guest in a different nusaḥ. What do you do, per most poskim?", "he": "אתה מתארח במניין בנוסח אחר. מה עושים, לרוב הפוסקים?"}, "o": [{"en": "Your own silently, theirs aloud", "he": "בלחש כמנהגך, בקול כמנהגם"}, {"en": "Theirs for everything", "he": "הכול כמנהגם"}, {"en": "Yours aloud too", "he": "גם בקול כמנהגך"}, {"en": "Say nothing aloud", "he": "לא לומר דבר בקול"}], "a": 0, "w": {"en": "This avoids friction and keeps your minhag.", "he": "כך נמנעים ממחלוקת ושומרים על המנהג."}},
-{"q": {"en": "When is it right to leave the family nusaḥ?", "he": "מתי נכון לעזוב את נוסח המשפחה?"}, "o": [{"en": "When elsewhere you'd clearly have more kavana", "he": "כשברור שבמקום אחר תהיה לך יותר כוונה"}, {"en": "When the other shul has better food", "he": "כשבבית הכנסת האחר הקידוש טוב יותר"}, {"en": "When you find a more exact text", "he": "כשמצאת נוסח מדויק יותר"}, {"en": "Never", "he": "לעולם לא"}], "a": 0, "w": {"en": "Kavana is the essence. If in doubt, stay.", "he": "הכוונה היא העיקר. בספק – נשארים."}},
-{"q": {"en": "A whole community moves to a new city. Which customs apply?", "he": "קהילה שלמה עברה לעיר אחרת. אילו מנהגים?"}, "o": [{"en": "The new city's", "he": "מנהגי העיר"}, {"en": "The stricter of the two", "he": "המחמיר מביניהם"}, {"en": "A new mixture", "he": "תערובת חדשה"}, {"en": "Its own", "he": "מנהגיה שלה"}], "a": 3, "w": {"en": "An individual, by contrast, adopts the local custom.", "he": "יחיד, לעומת זאת, מקבל את מנהג המקום."}},
-{"q": {"en": "Keeping separate shuls would leave each too weak. What's preferred?", "he": "שמירה על בתי כנסת נפרדים תחליש את כולם. מה עדיף?"}, "o": [{"en": "Keep separate at any cost", "he": "להישאר נפרדים בכל מחיר"}, {"en": "Everyone prays alone", "he": "כל אחד יתפלל לבדו"}, {"en": "Let the oldest member decide", "he": "שהוותיק ביותר יחליט"}, {"en": "Merge into one strong community", "he": "להתאחד לקהילה אחת חזקה"}], "a": 3, "w": {"en": "The local rav weighs minhag against community.", "he": "רב המקום שוקל את המנהג מול הקהילה."}}
+ {
+  "q": {
+   "en": "Which nusaḥ is objectively the best?",
+   "he": "איזה נוסח הוא המשובח ביותר?"
+  },
+  "o": [
+   {
+    "en": "Sephardi",
+    "he": "ספרדי"
+   },
+   {
+    "en": "Ashkenazi",
+    "he": "אשכנזי"
+   },
+   {
+    "en": "None; each has its own strengths",
+    "he": "אי אפשר להכריע; לכל אחד יתרון"
+   },
+   {
+    "en": "Yemenite",
+    "he": "תימני"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "So one stays with the family's tradition.",
+   "he": "האר\"י: שנים עשר שערים בשמיים, כנגד השבטים."
+  }
+ },
+ {
+  "q": {
+   "en": "You are a guest in a different nusaḥ. What do you do, per most poskim?",
+   "he": "אתה אורח במניין בנוסח אחר. מה הדין לרוב הפוסקים?"
+  },
+  "o": [
+   {
+    "en": "Theirs for everything",
+    "he": "הכול כנוסחם"
+   },
+   {
+    "en": "Your own silently, theirs aloud",
+    "he": "בשקט – כנוסח שלך; בקול – כנוסחם"
+   },
+   {
+    "en": "Yours aloud too",
+    "he": "גם בקול כנוסח שלך"
+   },
+   {
+    "en": "Say nothing aloud",
+    "he": "לא אומרים דבר בקול"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "This avoids friction and keeps your minhag.",
+   "he": "כך אין מחלוקת גלויה, ואין \"לא תתגודדו\"."
+  }
+ },
+ {
+  "q": {
+   "en": "When is it right to leave the family nusaḥ?",
+   "he": "מתי נכון לעזוב את נוסח האבות?"
+  },
+  "o": [
+   {
+    "en": "When elsewhere you'd clearly have more kavana",
+    "he": "כשבמקום אחר ודאי תכוון יותר"
+   },
+   {
+    "en": "When the other shul has better food",
+    "he": "כשבמקום אחר הקידוש טוב יותר"
+   },
+   {
+    "en": "When you find a more exact text",
+    "he": "כשמצאת נוסח מדויק יותר"
+   },
+   {
+    "en": "Never",
+    "he": "לעולם לא"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Kavana is the essence. If in doubt, stay.",
+   "he": "בספק נשארים; לטווח ארוך הקשר לנוסח האבות עמוק יותר."
+  }
+ },
+ {
+  "q": {
+   "en": "A whole community moves to a new city. Which customs apply?",
+   "he": "קהילה שלמה עברה לעיר חדשה. באילו מנהגים תנהג?"
+  },
+  "o": [
+   {
+    "en": "The new city's",
+    "he": "במנהגי העיר"
+   },
+   {
+    "en": "The stricter of the two",
+    "he": "במחמיר מבין השניים"
+   },
+   {
+    "en": "A new mixture",
+    "he": "במנהג חדש משולב"
+   },
+   {
+    "en": "Its own",
+    "he": "במנהגיה שלה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "An individual, by contrast, adopts the local custom.",
+   "he": "יחידים בטלים במקום החדש, וקהילה לא."
+  }
+ },
+ {
+  "q": {
+   "en": "Keeping separate shuls would leave each too weak. What's preferred?",
+   "he": "אם כל עדה תתפלל לבד, הקהילות יהיו חלשות. מה עדיף?"
+  },
+  "o": [
+   {
+    "en": "Keep separate at any cost",
+    "he": "להישאר נפרדים בכל מחיר"
+   },
+   {
+    "en": "Everyone prays alone",
+    "he": "שכל אחד יתפלל לבדו"
+   },
+   {
+    "en": "Merge into one strong community",
+    "he": "להתאחד לקהילה אחת חזקה"
+   },
+   {
+    "en": "Let the oldest member decide",
+    "he": "שהזקן שבחבורה יחליט"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "The local rav weighs minhag against community.",
+   "he": "קהילה חזקה שומרת על כולם, ובמיוחד על הילדים."
+  }
+ },
+ {
+  "q": {
+   "en": "You lead the prayers in a shul with a different nusaḥ. Which do you use?",
+   "he": "אתה חזן בבית כנסת בנוסח אחר. באיזה נוסח תתפלל?"
+  },
+  "o": [
+   {
+    "en": "Yours",
+    "he": "בנוסח שלך"
+   },
+   {
+    "en": "Theirs",
+    "he": "בנוסח שלהם"
+   },
+   {
+    "en": "A mix",
+    "he": "בתערובת"
+   },
+   {
+    "en": "Whatever the gabbai doesn't notice",
+    "he": "במה שהגבאי לא ישים לב"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The ḥazan prays as their messenger.",
+   "he": "החזן מתפלל בשליחותם."
+  }
+ },
+ {
+  "q": {
+   "en": "In a mixed minyan, customs differ greatly in length. What's the practice described?",
+   "he": "במניין משותף יש הבדל גדול באורך בין המנהגים. מה המנהג המתואר בספר?"
+  },
+  "o": [
+   {
+    "en": "Follow the shorter custom",
+    "he": "הולכים אחרי המקצרים"
+   },
+   {
+    "en": "Follow the longer custom",
+    "he": "הולכים אחרי המאריכים"
+   },
+   {
+    "en": "Vote each time",
+    "he": "מצביעים בכל פעם"
+   },
+   {
+    "en": "Say both",
+    "he": "אומרים את שניהם"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "In small matters they follow the ḥazan.",
+   "he": "בדברים קטנים הולכים אחרי החזן."
+  }
+ }
 ]

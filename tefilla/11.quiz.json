@@ -1,7 +1,205 @@
 [
-{"q": {"en": "What is vatikin?", "he": "מהי תפילת ותיקין?"}, "o": [{"en": "Praying at dawn", "he": "תפילה בעלות השחר"}, {"en": "Praying in the fourth hour", "he": "תפילה בשעה הרביעית"}, {"en": "Praying with elders", "he": "תפילה עם זקנים"}, {"en": "Shema just before sunrise, Amida at sunrise", "he": "שמע סמוך לפני הנץ ועמידה בנץ"}], "a": 3, "w": {"en": "It is the finest time, though most people today pray later.", "he": "זה הזמן המובחר, אם כי רוב האנשים היום מתפללים אחר כך."}},
-{"q": {"en": "Until when is the Shaḥarit Amida on time?", "he": "עד מתי עמידה של שחרית בזמנה?"}, "o": [{"en": "End of the third hour", "he": "סוף השעה השלישית"}, {"en": "Sunset", "he": "שקיעה"}, {"en": "End of the fourth seasonal hour", "he": "סוף השעה הזמנית הרביעית"}, {"en": "Midday exactly", "he": "חצות היום"}], "a": 2, "w": {"en": "Be-di'avad it can be said until midday.", "he": "בדיעבד אפשר עד חצות."}},
-{"q": {"en": "Magen Avraham and the Gra differ about what?", "he": "במה נחלקו מגן אברהם והגר\"א?"}, "o": [{"en": "How many hours are in a day", "he": "כמה שעות יש ביום"}, {"en": "If Shema needs a minyan", "he": "אם שמע צריכה מניין"}, {"en": "Whether the day is counted from dawn or sunrise", "he": "אם מחשבים את היום מעלות השחר או מהנץ"}, {"en": "If one may pray at night", "he": "אם מתפללים בלילה"}], "a": 2, "w": {"en": "So the Magen Avraham's deadlines come earlier.", "he": "לכן הזמנים של מגן אברהם מוקדמים יותר."}},
-{"q": {"en": "Your minyan will reach Shema too late. What do you do?", "he": "המניין יגיע לשמע אחרי הזמן. מה עושים?"}, "o": [{"en": "Skip Shema", "he": "מדלגים על שמע"}, {"en": "Say Shema beforehand", "he": "קוראים שמע לפני כן"}, {"en": "Say Shema at night", "he": "קוראים שמע בלילה"}, {"en": "Leave out the Amida", "he": "מוותרים על העמידה"}], "a": 1, "w": {"en": "The first paragraph suffices; all three is better.", "he": "די בפרשה הראשונה; שלושתן עדיף."}},
-{"q": {"en": "Your tefillin will arrive after the time ends. What now?", "he": "התפילין יגיעו רק אחרי סוף הזמן. מה עושים?"}, "o": [{"en": "Wait for them", "he": "מחכים להן"}, {"en": "Pray on time without them", "he": "מתפללים בזמן בלעדיהן"}, {"en": "Say only Kaddish", "he": "אומרים רק קדיש"}, {"en": "Pray twice", "he": "מתפללים פעמיים"}], "a": 1, "w": {"en": "Shema and tefillin are separate mitzvot.", "he": "שמע ותפילין הן מצוות נפרדות."}}
+ {
+  "q": {
+   "en": "What is vatikin?",
+   "he": "מהי תפילת ותיקין?"
+  },
+  "o": [
+   {
+    "en": "Praying at dawn",
+    "he": "תפילה בעלות השחר"
+   },
+   {
+    "en": "Praying in the fourth hour",
+    "he": "תפילה בשעה הרביעית"
+   },
+   {
+    "en": "Praying with elders",
+    "he": "תפילה עם זקנים"
+   },
+   {
+    "en": "Shema just before sunrise, Amida at sunrise",
+    "he": "שמע מעט לפני הנץ, ועמידה עם הנץ"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "It is the finest time, though most people today pray later.",
+   "he": "הם מקדימים את הטבע ולא נגררים אחריו."
+  }
+ },
+ {
+  "q": {
+   "en": "Until when is the Shaḥarit Amida on time?",
+   "he": "עד מתי זמן עמידה של שחרית?"
+  },
+  "o": [
+   {
+    "en": "End of the third hour",
+    "he": "סוף שעה שלישית"
+   },
+   {
+    "en": "Sunset",
+    "he": "שקיעה"
+   },
+   {
+    "en": "End of the fourth seasonal hour",
+    "he": "סוף שעה רביעית זמנית"
+   },
+   {
+    "en": "Midday exactly",
+    "he": "בדיוק חצות"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Be-di'avad it can be said until midday.",
+   "he": "בדיעבד אפשר עד חצות, אבל בלי שכר תפילה בזמנה."
+  }
+ },
+ {
+  "q": {
+   "en": "Magen Avraham and the Gra differ about what?",
+   "he": "במה נחלקו המגן אברהם והגר\"א?"
+  },
+  "o": [
+   {
+    "en": "How many hours are in a day",
+    "he": "כמה שעות יש ביום"
+   },
+   {
+    "en": "Whether the day is counted from dawn or sunrise",
+    "he": "אם היום נמדד מעלות השחר או מהנץ"
+   },
+   {
+    "en": "If Shema needs a minyan",
+    "he": "אם שמע צריכה מניין"
+   },
+   {
+    "en": "If one may pray at night",
+    "he": "אם מתפללים בלילה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "So the Magen Avraham's deadlines come earlier.",
+   "he": "לכן סוף הזמן לפי המגן אברהם מוקדם יותר."
+  }
+ },
+ {
+  "q": {
+   "en": "Your minyan will reach Shema too late. What do you do?",
+   "he": "המניין יגיע לשמע מאוחר מדי. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Say Shema beforehand",
+    "he": "קוראים שמע לפני כן"
+   },
+   {
+    "en": "Skip Shema",
+    "he": "מדלגים על שמע"
+   },
+   {
+    "en": "Say Shema at night",
+    "he": "קוראים בלילה"
+   },
+   {
+    "en": "Leave out the Amida",
+    "he": "מוותרים על העמידה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The first paragraph suffices; all three is better.",
+   "he": "די בפרשה הראשונה, והמהדר קורא את שלושתן."
+  }
+ },
+ {
+  "q": {
+   "en": "Your tefillin will arrive after the time ends. What now?",
+   "he": "התפילין יגיעו אליך רק אחרי שיעבור הזמן. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Wait for them",
+    "he": "מחכים להם"
+   },
+   {
+    "en": "Say only Kaddish",
+    "he": "אומרים רק קדיש"
+   },
+   {
+    "en": "Pray twice",
+    "he": "מתפללים פעמיים"
+   },
+   {
+    "en": "Pray on time without them",
+    "he": "מתפללים בזמן בלי תפילין"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Shema and tefillin are separate mitzvot.",
+   "he": "שמע ותפילה מתקיימות גם בלי תפילין."
+  }
+ },
+ {
+  "q": {
+   "en": "It's after four hours and you haven't prayed. What can you still say?",
+   "he": "עברו ארבע שעות ועוד לא התפללת. מה עוד אפשר?"
+  },
+  "o": [
+   {
+    "en": "Nothing",
+    "he": "כלום"
+   },
+   {
+    "en": "Everything, all day",
+    "he": "הכול, כל היום"
+   },
+   {
+    "en": "The Amida until midday",
+    "he": "את העמידה, עד חצות"
+   },
+   {
+    "en": "Only Shema's berakhot",
+    "he": "רק את ברכות שמע"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "For most poskim, Shema's berakhot are lost by then.",
+   "he": "לרוב הפוסקים ברכות שמע כבר אבדו."
+  }
+ },
+ {
+  "q": {
+   "en": "Waking for vatikin would leave you too tired to learn. What's better?",
+   "he": "קימה לוותיקין תשאיר אותך עייף ללימוד. מה עדיף?"
+  },
+  "o": [
+   {
+    "en": "Always vatikin",
+    "he": "תמיד ותיקין"
+   },
+   {
+    "en": "Pray later",
+    "he": "להתפלל מאוחר יותר"
+   },
+   {
+    "en": "Skip learning",
+    "he": "לוותר על הלימוד"
+   },
+   {
+    "en": "Pray at night",
+    "he": "להתפלל בלילה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "For most people, arriving before the start is today's version.",
+   "he": "לרוב האנשים ההידור היום הוא להגיע לפני ההתחלה."
+  }
+ }
 ]

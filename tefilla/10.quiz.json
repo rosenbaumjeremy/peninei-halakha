@@ -1,7 +1,205 @@
 [
-{"q": {"en": "What did skipping this berakha show, according to the Sages?", "he": "מה העיד, לפי חז\"ל, הזלזול בברכה זו?"}, "o": [{"en": "That no one was learning", "he": "שאיש לא למד"}, {"en": "Torah wasn't treated as Hashem's word", "he": "שלא התייחסו לתורה כדבר ה'"}, {"en": "That people forgot Hebrew", "he": "ששכחו עברית"}, {"en": "That there were no teachers", "he": "שלא היו מורים"}], "a": 1, "w": {"en": "They learned, but as if it were ordinary wisdom.", "he": "למדו, אך כאילו זו חכמה ככל החכמות."}},
-{"q": {"en": "You learned in the morning, worked all day and open a sefer at night. New berakha?", "he": "למדת בבוקר, עבדת כל היום, ובערב פתחת ספר. לברך שוב?"}, "o": [{"en": "No, the morning berakha still covers you", "he": "לא, ברכת הבוקר עדיין מועילה"}, {"en": "Yes, work is a break", "he": "כן, העבודה הפסיקה"}, {"en": "Yes, night is a new day", "he": "כן, הלילה הוא יום חדש"}, {"en": "Only for Gemara", "he": "רק לגמרא"}], "a": 0, "w": {"en": "The mitzva to learn applies at all hours.", "he": "מצוות הלימוד נוהגת בכל שעה."}},
-{"q": {"en": "You aren't sure you said it, and there's no one to hear it from and it isn't yet time to pray. What do Ashkenazim do?", "he": "ספק אם בירכת, אין ממי לשמוע ועוד לא הגיע זמן התפילה. מה עושים אשכנזים?"}, "o": [{"en": "Say the last berakha, \"who chose us\"", "he": "אומרים את הברכה האחרונה, \"אשר בחר בנו\""}, {"en": "Don't learn that day", "he": "לא לומדים באותו יום"}, {"en": "Say all three twice", "he": "אומרים את כולן פעמיים"}, {"en": "Say it without Hashem's name", "he": "אומרים בלי שם ה'"}], "a": 0, "w": {"en": "They follow the view that the berakha is a Torah obligation.", "he": "הם נוהגים כדעה שהחיוב מהתורה."}},
-{"q": {"en": "Which berakha in davening can replace it?", "he": "איזו ברכה בתפילה יכולה לבוא במקומה?"}, "o": [{"en": "Yotzer Or", "he": "יוצר אור"}, {"en": "Yishtabaḥ", "he": "ישתבח"}, {"en": "Modim", "he": "מודים"}, {"en": "Ahava Rabba / Ahavat Olam", "he": "אהבה רבה / אהבת עולם"}], "a": 3, "w": {"en": "It speaks of Torah and of Hashem's love for Israel. Learn something afterward.", "he": "היא עוסקת בתורה ובאהבת ה' לישראל. אחרי התפילה לומדים משהו."}},
-{"q": {"en": "After a long daytime nap, do you repeat it?", "he": "אחרי שינה ארוכה ביום, מברכים שוב?"}, "o": [{"en": "Yes, always", "he": "כן, תמיד"}, {"en": "Yes, if you dreamt", "he": "כן, אם חלמת"}, {"en": "Only on a fast day", "he": "רק ביום צום"}, {"en": "No, that's the custom", "he": "לא, כך המנהג"}], "a": 3, "w": {"en": "Only regular night sleep is treated as a break.", "he": "רק שינת קבע בלילה נחשבת הפסק."}}
+ {
+  "q": {
+   "en": "What did skipping this berakha show, according to the Sages?",
+   "he": "מה הראה הזלזול בברכת התורה, לפי חכמים?"
+  },
+  "o": [
+   {
+    "en": "That no one was learning",
+    "he": "שאיש לא למד"
+   },
+   {
+    "en": "That people forgot Hebrew",
+    "he": "ששכחו עברית"
+   },
+   {
+    "en": "Torah wasn't treated as Hashem's word",
+    "he": "שלא התייחסו לתורה כאל דבר ה'"
+   },
+   {
+    "en": "That there were no teachers",
+    "he": "שלא היו מורים"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "They learned, but as if it were ordinary wisdom.",
+   "he": "למדו, אבל כמו חוכמה אנושית."
+  }
+ },
+ {
+  "q": {
+   "en": "You learned in the morning, worked all day and open a sefer at night. New berakha?",
+   "he": "למדת בבוקר, עבדת כל היום ופתחת ספר בערב. לברך שוב?"
+  },
+  "o": [
+   {
+    "en": "Yes, work is a break",
+    "he": "כן, העבודה היא הפסק"
+   },
+   {
+    "en": "No, the morning berakha still covers you",
+    "he": "לא, ברכת הבוקר עוד מועילה"
+   },
+   {
+    "en": "Yes, night is a new day",
+    "he": "כן, הלילה הוא יום חדש"
+   },
+   {
+    "en": "Only for Gemara",
+    "he": "רק על גמרא"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The mitzva to learn applies at all hours.",
+   "he": "התורה מלווה אותנו גם בעבודה."
+  }
+ },
+ {
+  "q": {
+   "en": "You aren't sure you said it, and there's no one to hear it from and it isn't yet time to pray. What do Ashkenazim do?",
+   "he": "אינך בטוח שבירכת, אין ממי לשמוע וזמן התפילה לא הגיע. מה עושים אשכנזים?"
+  },
+  "o": [
+   {
+    "en": "Say the last berakha, \"who chose us\"",
+    "he": "מברכים רק את האחרונה, \"אשר בחר בנו\""
+   },
+   {
+    "en": "Don't learn that day",
+    "he": "לא לומדים היום"
+   },
+   {
+    "en": "Say all three twice",
+    "he": "אומרים את שלושתן פעמיים"
+   },
+   {
+    "en": "Say it without Hashem's name",
+    "he": "מברכים בלי שם ה'"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "They follow the view that the berakha is a Torah obligation.",
+   "he": "רוב הראשונים: מהתורה, ולכן ספק לחומרא. ספרדים – לקולא."
+  }
+ },
+ {
+  "q": {
+   "en": "Which berakha in davening can replace it?",
+   "he": "איזו ברכה בתפילה יכולה להחליף אותה?"
+  },
+  "o": [
+   {
+    "en": "Yotzer Or",
+    "he": "יוצר אור"
+   },
+   {
+    "en": "Yishtabaḥ",
+    "he": "ישתבח"
+   },
+   {
+    "en": "Modim",
+    "he": "מודים"
+   },
+   {
+    "en": "Ahava Rabba / Ahavat Olam",
+    "he": "אהבה רבה או אהבת עולם"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "It speaks of Torah and of Hashem's love for Israel. Learn something afterward.",
+   "he": "צריך לכוון לצאת בה, וללמוד משהו אחרי התפילה."
+  }
+ },
+ {
+  "q": {
+   "en": "After a long daytime nap, do you repeat it?",
+   "he": "אחרי שינה ארוכה בצהריים, מברכים שוב?"
+  },
+  "o": [
+   {
+    "en": "Yes, always",
+    "he": "כן, תמיד"
+   },
+   {
+    "en": "Yes, if you dreamt",
+    "he": "כן, אם חלמת"
+   },
+   {
+    "en": "No, that's the custom",
+    "he": "לא, כך המנהג"
+   },
+   {
+    "en": "Only on a fast day",
+    "he": "רק ביום צום"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Only regular night sleep is treated as a break.",
+   "he": "נהגו להחשיב כל שינת יום כשינת ארעי."
+  }
+ },
+ {
+  "q": {
+   "en": "What practical step on Erev Shavuot solves the doubt about Birkot Ha-Torah?",
+   "he": "איזה מעשה בערב שבועות פותר את הספק בברכות התורה?"
+  },
+  "o": [
+   {
+    "en": "Eat a big meal",
+    "he": "לאכול סעודה גדולה"
+   },
+   {
+    "en": "Sleep at least half an hour in the day",
+    "he": "לישון ביום לפחות חצי שעה"
+   },
+   {
+    "en": "Start learning after midnight",
+    "he": "להתחיל ללמוד אחרי חצות"
+   },
+   {
+    "en": "Say the berakhot twice",
+    "he": "לומר את הברכות פעמיים"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Then all agree you say them in the morning.",
+   "he": "ואז לכל הדעות מברכים בבוקר."
+  }
+ },
+ {
+  "q": {
+   "en": "Why isn't work a break for Birkot Ha-Torah?",
+   "he": "מדוע עבודה אינה הפסק לברכות התורה?"
+  },
+  "o": [
+   {
+    "en": "The mitzva applies always, and Torah guides us even then",
+    "he": "המצווה תמידית, והתורה מדריכה אותנו גם אז"
+   },
+   {
+    "en": "Work is also a mitzva",
+    "he": "גם עבודה היא מצווה"
+   },
+   {
+    "en": "Work is short",
+    "he": "העבודה קצרה"
+   },
+   {
+    "en": "It is a break",
+    "he": "היא כן הפסק"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "In sukka or tallit each time is a new mitzva and a new berakha.",
+   "he": "בסוכה ובטלית כל פעם היא מצווה חדשה וברכה חדשה."
+  }
+ }
 ]

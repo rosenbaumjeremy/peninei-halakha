@@ -1,7 +1,205 @@
 [
-{"q": {"en": "What is the core of praying be-tzibur?", "he": "מהו עיקר התפילה בציבור?"}, "o": [{"en": "Hearing Kaddish", "he": "שמיעת קדיש"}, {"en": "Ten saying the Amida together", "he": "עשרה שמתפללים עמידה יחד"}, {"en": "Praying inside a synagogue", "he": "תפילה בתוך בית כנסת"}, {"en": "Singing Pesukei De-zimra together", "he": "שירת פסוקי דזמרה יחד"}], "a": 1, "w": {"en": "If you missed it, praying with the ḥazan's repetition also counts, per most.", "he": "מי שהפסיד, גם תפילה עם חזרת הש\"ץ נחשבת, לרוב הפוסקים."}},
-{"q": {"en": "The minyan is not on your route. How far must you go?", "he": "המניין אינו בדרכך. כמה עליך לטרוח?"}, "o": [{"en": "About 18 minutes", "he": "כ־18 דקות"}, {"en": "About 5 minutes", "he": "כ־5 דקות"}, {"en": "72 minutes", "he": "72 דקות"}, {"en": "Any distance", "he": "כל מרחק"}], "a": 0, "w": {"en": "72 minutes applies when it's ahead of you on your way.", "he": "72 דקות נאמרו כשהמניין בהמשך דרכך."}},
-{"q": {"en": "Kaddish began with ten, and three left. What now?", "he": "התחילו קדיש בעשרה ושלושה יצאו. מה עושים?"}, "o": [{"en": "Finish it, since most of the ten remain", "he": "מסיימים, כי נשאר רוב המניין"}, {"en": "Stop immediately", "he": "מפסיקים מיד"}, {"en": "Start again from the beginning", "he": "מתחילים מההתחלה"}, {"en": "Finish it silently", "he": "מסיימים בלחש"}], "a": 0, "w": {"en": "At least six must remain, and no new section is begun.", "he": "צריכים להישאר לפחות שישה, ואין מתחילים עניין חדש."}},
-{"q": {"en": "You concentrate better alone. What should you do?", "he": "אתה מכוון טוב יותר ביחיד. מה תעשה?"}, "o": [{"en": "Always pray alone", "he": "תתפלל תמיד ביחיד"}, {"en": "Alternate each day", "he": "תחליף בכל יום"}, {"en": "Come only for Kaddish", "he": "תבוא רק לקדיש"}, {"en": "Pray with the minyan if you can manage the first berakha", "he": "תתפלל במניין אם אתה מצליח לכוון בברכה הראשונה"}], "a": 3, "w": {"en": "Over time, praying with others usually strengthens kavana.", "he": "לאורך זמן התפילה בציבור בדרך כלל מחזקת את הכוונה."}},
-{"q": {"en": "You hear a live broadcast of the megilla. What works?", "he": "אתה שומע מגילה בשידור חי. מה מועיל?"}, "o": [{"en": "You are fully yotzei", "he": "יוצאים לגמרי"}, {"en": "You may not answer amen", "he": "אסור לענות אמן"}, {"en": "You are yotzei if you stand", "he": "יוצאים אם עומדים"}, {"en": "You may answer amen, but you aren't yotzei", "he": "אפשר לענות אמן, אך לא יוצאים"}], "a": 3, "w": {"en": "It isn't the reader's own voice.", "he": "זה אינו קולו של הקורא עצמו."}}
+ {
+  "q": {
+   "en": "What is the core of praying be-tzibur?",
+   "he": "מהו עיקר התפילה בציבור?"
+  },
+  "o": [
+   {
+    "en": "Hearing Kaddish",
+    "he": "שמיעת קדיש"
+   },
+   {
+    "en": "Praying inside a synagogue",
+    "he": "תפילה בתוך בית כנסת"
+   },
+   {
+    "en": "Ten saying the Amida together",
+    "he": "שעשרה מתפללים יחד שמונה עשרה"
+   },
+   {
+    "en": "Singing Pesukei De-zimra together",
+    "he": "אמירת פסוקי דזמרה יחד"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "If you missed it, praying with the ḥazan's repetition also counts, per most.",
+   "he": "מי שאיחר מצטרף לחזרת הש\"ץ, ולרוב הפוסקים גם זו תפילה במניין."
+  }
+ },
+ {
+  "q": {
+   "en": "The minyan is not on your route. How far must you go?",
+   "he": "המניין אינו בדרכך. כמה חייבים לטרוח?"
+  },
+  "o": [
+   {
+    "en": "About 5 minutes",
+    "he": "עד 5 דקות"
+   },
+   {
+    "en": "About 18 minutes",
+    "he": "עד מהלך 18 דקות"
+   },
+   {
+    "en": "72 minutes",
+    "he": "עד 72 דקות"
+   },
+   {
+    "en": "Any distance",
+    "he": "בלי גבול"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "72 minutes applies when it's ahead of you on your way.",
+   "he": "אם הוא בכיוון הנסיעה שלך – עד 72 דקות."
+  }
+ },
+ {
+  "q": {
+   "en": "Kaddish began with ten, and three left. What now?",
+   "he": "התחילו קדיש בעשרה, ושלושה יצאו. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Finish it, since most of the ten remain",
+    "he": "מסיימים, כי נשאר רוב מניין"
+   },
+   {
+    "en": "Stop immediately",
+    "he": "מפסיקים מיד"
+   },
+   {
+    "en": "Start again from the beginning",
+    "he": "מתחילים מההתחלה"
+   },
+   {
+    "en": "Finish it silently",
+    "he": "מסיימים בלחש"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "At least six must remain, and no new section is begun.",
+   "he": "צריך לפחות שישה, כולל החזן. דבר חדש אין מתחילים."
+  }
+ },
+ {
+  "q": {
+   "en": "You concentrate better alone. What should you do?",
+   "he": "ביחיד אתה מתרכז יותר. מה נכון?"
+  },
+  "o": [
+   {
+    "en": "Always pray alone",
+    "he": "להתפלל תמיד לבד"
+   },
+   {
+    "en": "Alternate each day",
+    "he": "להחליף יום ויום"
+   },
+   {
+    "en": "Come only for Kaddish",
+    "he": "לבוא רק לקדיש"
+   },
+   {
+    "en": "Pray with the minyan if you can manage the first berakha",
+    "he": "להתפלל במניין, אם אתה מצליח לכוון בברכה הראשונה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Over time, praying with others usually strengthens kavana.",
+   "he": "לטווח ארוך הקביעות עם הציבור מחזקת את הכוונה."
+  }
+ },
+ {
+  "q": {
+   "en": "You hear a live broadcast of the megilla. What works?",
+   "he": "שמעת מגילה בשידור חי. מה הדין?"
+  },
+  "o": [
+   {
+    "en": "You are fully yotzei",
+    "he": "יצאת לגמרי"
+   },
+   {
+    "en": "You may not answer amen",
+    "he": "אסור לענות אמן"
+   },
+   {
+    "en": "You may answer amen, but you aren't yotzei",
+    "he": "מותר לענות אמן, אבל לא יצאת"
+   },
+   {
+    "en": "You are yotzei if you stand",
+    "he": "יצאת אם עמדת"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "It isn't the reader's own voice.",
+   "he": "אינך שומע את קולו של הקורא עצמו."
+  }
+ },
+ {
+  "q": {
+   "en": "You can pray alone at sunrise or with a minyan later. Which is better?",
+   "he": "אפשר להתפלל לבד בנץ, או אחר כך במניין. מה עדיף?"
+  },
+  "o": [
+   {
+    "en": "Alone at sunrise",
+    "he": "לבד בנץ"
+   },
+   {
+    "en": "With the minyan",
+    "he": "במניין"
+   },
+   {
+    "en": "Both",
+    "he": "שתי התפילות"
+   },
+   {
+    "en": "It makes no difference",
+    "he": "אין הבדל"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "A minyan is worth more than the ideal time alone.",
+   "he": "מעלת המניין גדולה ממעלת הזמן ביחיד."
+  }
+ },
+ {
+  "q": {
+   "en": "A Jew who drives on Shabbat wants to be the tenth. Does he count?",
+   "he": "יהודי שנוסע בשבת רוצה להשלים למניין. האם מצטרף?"
+  },
+  "o": [
+   {
+    "en": "Yes",
+    "he": "כן"
+   },
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Only on weekdays",
+    "he": "רק בימות החול"
+   },
+   {
+    "en": "Only for Kaddish",
+    "he": "רק לקדיש"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Today breaking Shabbat isn't defiance of the whole people. But he isn't made ḥazan.",
+   "he": "היום חילול שבת אינו התרסה נגד הכלל. אבל אין ממנים אותו חזן."
+  }
+ }
 ]

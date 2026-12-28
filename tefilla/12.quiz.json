@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Work starts at 6:30 and the only minyan is at 7:30. What's best?", "he": "העבודה מתחילה ב־6:30 והמניין היחיד ב־7:30. מה עדיף?"}, "o": [{"en": "Work, then join the minyan", "he": "לעבוד ואז ללכת למניין"}, {"en": "Pray alone before work", "he": "להתפלל ביחיד לפני העבודה"}, {"en": "Skip Shaḥarit", "he": "לוותר על שחרית"}, {"en": "Pray both times", "he": "להתפלל פעמיים"}], "a": 1, "w": {"en": "Working before prayer puts your needs ahead of Hashem's honor.", "he": "עבודה לפני התפילה מקדימה את צרכיך לכבוד שמיים."}},
-{"q": {"en": "You can't focus without coffee. May you drink it first?", "he": "אינך מרוכז בלי קפה. מותר לשתות קודם?"}, "o": [{"en": "Yes", "he": "כן"}, {"en": "No, never", "he": "לא, לעולם"}, {"en": "Only on weekdays", "he": "רק בימי חול"}, {"en": "Only decaf", "he": "רק נטול קפאין"}], "a": 0, "w": {"en": "It's for kavana, not indulgence.", "he": "זה לצורך הכוונה ולא לתענוג."}},
-{"q": {"en": "Why isn't cake allowed the same way?", "he": "מדוע עוגה אינה מותרת באותה מידה?"}, "o": [{"en": "It's real eating, not needed to settle the mind", "he": "זו אכילה ממש, ואינה נצרכת ליישוב הדעת"}, {"en": "It is too sweet", "he": "היא מתוקה מדי"}, {"en": "It needs kiddush every day", "he": "היא טעונה קידוש בכל יום"}, {"en": "It takes too long", "he": "זה לוקח זמן רב"}], "a": 0, "w": {"en": "Someone too hungry to concentrate may eat a little.", "he": "מי שרעב עד שאינו מרוכז רשאי לאכול מעט."}},
-{"q": {"en": "You have no tefillin now, but a friend will lend his after the minyan. Most poskim?", "he": "אין לך תפילין, וחבר ישאיל לך אחרי המניין. לרוב הפוסקים?"}, "o": [{"en": "Skip tefillin that day", "he": "לוותר על תפילין באותו יום"}, {"en": "Pray at night", "he": "להתפלל בלילה"}, {"en": "Take his mid-prayer", "he": "לקחת ממנו באמצע תפילתו"}, {"en": "Better to pray alone with tefillin", "he": "עדיף להתפלל ביחיד עם תפילין"}], "a": 3, "w": {"en": "Praying with the minyan and putting them on later is also allowed.", "he": "מותר גם להתפלל במניין ולהניח אחר כך."}},
-{"q": {"en": "What comes first, tallit or tefillin?", "he": "מה קודם, טלית או תפילין?"}, "o": [{"en": "Tefillin", "he": "תפילין"}, {"en": "Whichever you touch first", "he": "מה שנגעת בו קודם"}, {"en": "It changes on Mondays", "he": "זה משתנה בימי שני"}, {"en": "Tallit", "he": "טלית"}], "a": 3, "w": {"en": "We rise in holiness, and tefillin are holier.", "he": "מעלין בקודש, והתפילין קדושות יותר."}}
+ {
+  "q": {
+   "en": "Work starts at 6:30 and the only minyan is at 7:30. What's best?",
+   "he": "העבודה מתחילה ב־6:30 והמניין היחיד ב־7:30. מה עדיף?"
+  },
+  "o": [
+   {
+    "en": "Pray alone before work",
+    "he": "להתפלל ביחיד לפני העבודה"
+   },
+   {
+    "en": "Work, then join the minyan",
+    "he": "לעבוד, ואז ללכת למניין"
+   },
+   {
+    "en": "Skip Shaḥarit",
+    "he": "לוותר על שחרית"
+   },
+   {
+    "en": "Pray both times",
+    "he": "להתפלל פעמיים"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Working before prayer puts your needs ahead of Hashem's honor.",
+   "he": "כבוד שמיים קודם לצרכינו."
+  }
+ },
+ {
+  "q": {
+   "en": "You can't focus without coffee. May you drink it first?",
+   "he": "בלי קפה אינך מתרכז. מותר לשתות לפני התפילה?"
+  },
+  "o": [
+   {
+    "en": "No, never",
+    "he": "לא, לעולם"
+   },
+   {
+    "en": "Only on weekdays",
+    "he": "רק בימות החול"
+   },
+   {
+    "en": "Only decaf",
+    "he": "רק נטול קפאין"
+   },
+   {
+    "en": "Yes",
+    "he": "כן"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "It's for kavana, not indulgence.",
+   "he": "הוא נחוץ ליישוב הדעת, ואין בו גאווה."
+  }
+ },
+ {
+  "q": {
+   "en": "Why isn't cake allowed the same way?",
+   "he": "מדוע עוגה אינה מותרת באותו אופן?"
+  },
+  "o": [
+   {
+    "en": "It is too sweet",
+    "he": "היא מתוקה מדי"
+   },
+   {
+    "en": "It needs kiddush every day",
+    "he": "היא טעונה קידוש בכל יום"
+   },
+   {
+    "en": "It's real eating, not needed to settle the mind",
+    "he": "זו אכילה ממש, ואינה נחוצה ליישוב הדעת"
+   },
+   {
+    "en": "It takes too long",
+    "he": "היא לוקחת זמן"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Someone too hungry to concentrate may eat a little.",
+   "he": "רעב מאוד, שלא יוכל לכוון – מותר מעט."
+  }
+ },
+ {
+  "q": {
+   "en": "You have no tefillin now, but a friend will lend his after the minyan. Most poskim?",
+   "he": "אין לך תפילין, וחבר ייתן לך את שלו אחרי המניין. מה עדיף לרוב הפוסקים?"
+  },
+  "o": [
+   {
+    "en": "Skip tefillin that day",
+    "he": "לוותר על תפילין היום"
+   },
+   {
+    "en": "Better to pray alone with tefillin",
+    "he": "להתפלל ביחיד עם תפילין"
+   },
+   {
+    "en": "Pray at night",
+    "he": "להתפלל בלילה"
+   },
+   {
+    "en": "Take his mid-prayer",
+    "he": "לקחת ממנו באמצע התפילה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Praying with the minyan and putting them on later is also allowed.",
+   "he": "הרוצה להתפלל במניין ואחר כך להניח – רשאי."
+  }
+ },
+ {
+  "q": {
+   "en": "What comes first, tallit or tefillin?",
+   "he": "מה מקדימים, טלית או תפילין?"
+  },
+  "o": [
+   {
+    "en": "Tallit",
+    "he": "טלית"
+   },
+   {
+    "en": "Tefillin",
+    "he": "תפילין"
+   },
+   {
+    "en": "Whichever you touch first",
+    "he": "מה שנגעת בו קודם"
+   },
+   {
+    "en": "It changes on Mondays",
+    "he": "משתנה בימי שני"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "We rise in holiness, and tefillin are holier.",
+   "he": "עולים בקודש: התפילין מקודשים יותר."
+  }
+ },
+ {
+  "q": {
+   "en": "You drive an hour to work, and there's a minyan there on time. What may you do?",
+   "he": "הנסיעה לעבודה אורכת שעה, ויש שם מניין בזמן. מה מותר?"
+  },
+  "o": [
+   {
+    "en": "You must pray alone at home",
+    "he": "חייבים להתפלל ביחיד בבית"
+   },
+   {
+    "en": "Pray while driving",
+    "he": "להתפלל בזמן הנהיגה"
+   },
+   {
+    "en": "Skip the minyan and pray at noon",
+    "he": "לוותר על המניין ולהתפלל בצהריים"
+   },
+   {
+    "en": "Travel first and pray there",
+    "he": "לנסוע ולהתפלל שם"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Only a trip over 72 minutes counts as a \"journey\" here.",
+   "he": "רק נסיעה של יותר מ־72 דקות נחשבת \"דרך\"."
+  }
+ },
+ {
+  "q": {
+   "en": "Your seven-year-old is hungry on Shabbat morning. May he eat before prayer?",
+   "he": "בנך בן השבע רעב בשבת בבוקר. מותר לו לאכול לפני התפילה?"
+  },
+  "o": [
+   {
+    "en": "No, train him not to",
+    "he": "לא, צריך לחנכו"
+   },
+   {
+    "en": "Only fruit",
+    "he": "רק פירות"
+   },
+   {
+    "en": "Yes",
+    "he": "כן"
+   },
+   {
+    "en": "Only after kiddush",
+    "he": "רק אחרי קידוש"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "The food isn't forbidden in itself; it's a safeguard for adults.",
+   "he": "האוכל אינו אסור מצד עצמו; זה סייג למבוגרים."
+  }
+ }
 ]

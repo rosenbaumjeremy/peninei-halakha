@@ -1,7 +1,205 @@
 [
-{"q": {"en": "You don't know whether today is a Taḥanun day. What do you do?", "he": "אינך יודע אם היום אומרים תחנון. מה עושים?"}, "o": [{"en": "Say it to be safe", "he": "אומרים ליתר ביטחון"}, {"en": "Say half", "he": "אומרים חצי"}, {"en": "Ask to repeat the Amida", "he": "חוזרים על העמידה"}, {"en": "Don't say it", "he": "לא אומרים"}], "a": 3, "w": {"en": "It is voluntary at its root, so doubt means skipping.", "he": "ביסודו הוא רשות, ולכן בספק מוותרים."}},
-{"q": {"en": "Why did people stop prostrating fully?", "he": "מדוע פסקו להשתחוות בפישוט ידיים ורגליים?"}, "o": [{"en": "Shuls became crowded", "he": "בתי הכנסת הצטופפו"}, {"en": "It was forbidden by rulers", "he": "השלטונות אסרו"}, {"en": "We may lack the full sincerity it needs", "he": "אולי חסרה לנו הכנות הנדרשת"}, {"en": "Floors became dirty", "he": "הרצפות התלכלכו"}], "a": 2, "w": {"en": "The Zohar warns against surrendering in words only.", "he": "הזוהר מזהיר מפני מסירות נפש שהיא רק מן השפה."}},
-{"q": {"en": "You're praying alone. May you say the Thirteen Attributes?", "he": "אתה מתפלל ביחיד. מותר לומר י\"ג מידות?"}, "o": [{"en": "Yes, as usual", "he": "כן, כרגיל"}, {"en": "Never, even as verses", "he": "לא, גם לא כפסוקים"}, {"en": "Only as if reading from the Torah", "he": "רק כקורא בתורה"}, {"en": "Only on Mondays", "he": "רק בימי שני"}], "a": 2, "w": {"en": "As a prayer it's a davar she-bikdusha and needs ten.", "he": "כתפילה זהו דבר שבקדושה הטעון מניין."}},
-{"q": {"en": "Whose presence cancels Taḥanun for the whole minyan?", "he": "נוכחות של מי מבטלת תחנון לכל המניין?"}, "o": [{"en": "A guest from abroad", "he": "אורח מחו\"ל"}, {"en": "A groom in his seven days", "he": "חתן בשבעת ימי המשתה"}, {"en": "A kohen", "he": "כהן"}, {"en": "The gabbai", "he": "הגבאי"}], "a": 1, "w": {"en": "Likewise the father, mohel and sandak on the day of a brit.", "he": "וכן אבי הבן, המוהל והסנדק ביום הברית."}},
-{"q": {"en": "In the Ashkenazi custom, on which arm do you lean in the morning?", "he": "לפי מנהג אשכנז, על איזו זרוע נשענים בבוקר?"}, "o": [{"en": "The left always", "he": "תמיד שמאל"}, {"en": "The right, since tefillin are on the left", "he": "ימין, כי התפילין על שמאל"}, {"en": "Both", "he": "שתיהן"}, {"en": "Neither", "he": "אף אחת"}], "a": 1, "w": {"en": "At Minḥa it's the left.", "he": "במנחה על שמאל."}}
+ {
+  "q": {
+   "en": "You don't know whether today is a Taḥanun day. What do you do?",
+   "he": "אינך יודע אם היום אומרים תחנון. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Say it to be safe",
+    "he": "אומרים ליתר ביטחון"
+   },
+   {
+    "en": "Don't say it",
+    "he": "לא אומרים"
+   },
+   {
+    "en": "Say half",
+    "he": "אומרים חצי"
+   },
+   {
+    "en": "Ask to repeat the Amida",
+    "he": "חוזרים על העמידה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "It is voluntary at its root, so doubt means skipping.",
+   "he": "מעיקר הדין הוא רשות, ובספק לא אומרים."
+  }
+ },
+ {
+  "q": {
+   "en": "Why did people stop prostrating fully?",
+   "he": "מדוע הפסיקו להשתחוות ממש?"
+  },
+  "o": [
+   {
+    "en": "We may lack the full sincerity it needs",
+    "he": "חוששים שאין לנו הכוונה השלמה הנדרשת"
+   },
+   {
+    "en": "Shuls became crowded",
+    "he": "בתי הכנסת נעשו צפופים"
+   },
+   {
+    "en": "It was forbidden by rulers",
+    "he": "השלטון אסר"
+   },
+   {
+    "en": "Floors became dirty",
+    "he": "הרצפות התלכלכו"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The Zohar warns against surrendering in words only.",
+   "he": "הזוהר מזהיר מפני מי שאומר \"נפשי אשא\" בלב רחוק."
+  }
+ },
+ {
+  "q": {
+   "en": "You're praying alone. May you say the Thirteen Attributes?",
+   "he": "אתה מתפלל ביחיד. מותר לומר י\"ג מידות?"
+  },
+  "o": [
+   {
+    "en": "Yes, as usual",
+    "he": "כן, כרגיל"
+   },
+   {
+    "en": "Never, even as verses",
+    "he": "לעולם לא"
+   },
+   {
+    "en": "Only on Mondays",
+    "he": "רק בשני"
+   },
+   {
+    "en": "Only as if reading from the Torah",
+    "he": "רק כמי שקורא בתורה, בטעמים"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "As a prayer it's a davar she-bikdusha and needs ten.",
+   "he": "זהו דבר שבקדושה, והוא דורש עשרה."
+  }
+ },
+ {
+  "q": {
+   "en": "Whose presence cancels Taḥanun for the whole minyan?",
+   "he": "נוכחותו של מי מבטלת את התחנון לכל המניין?"
+  },
+  "o": [
+   {
+    "en": "A guest from abroad",
+    "he": "אורח מחו\"ל"
+   },
+   {
+    "en": "A kohen",
+    "he": "כוהן"
+   },
+   {
+    "en": "A groom in his seven days",
+    "he": "חתן בשבעת ימי המשתה"
+   },
+   {
+    "en": "The gabbai",
+    "he": "הגבאי"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Likewise the father, mohel and sandak on the day of a brit.",
+   "he": "גם אבי הבן, המוהל והסנדק ביום הברית."
+  }
+ },
+ {
+  "q": {
+   "en": "In the Ashkenazi custom, on which arm do you lean in the morning?",
+   "he": "למנהג אשכנז, על איזו יד נופלים בבוקר?"
+  },
+  "o": [
+   {
+    "en": "The left always",
+    "he": "תמיד שמאל"
+   },
+   {
+    "en": "The right, since tefillin are on the left",
+    "he": "ימין, כי התפילין בשמאל"
+   },
+   {
+    "en": "Both",
+    "he": "שתיהן"
+   },
+   {
+    "en": "Neither",
+    "he": "אף אחת"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "At Minḥa it's the left.",
+   "he": "במנחה – על שמאל. השו\"ע: תמיד שמאל."
+  }
+ },
+ {
+  "q": {
+   "en": "In a room with no holy books, outside Jerusalem, how do you say Taḥanun?",
+   "he": "בחדר בלי ספרי קודש, מחוץ לירושלים, איך אומרים תחנון?"
+  },
+  "o": [
+   {
+    "en": "Sitting, without putting your head on your arm",
+    "he": "בישיבה, בלי לנפול על הזרוע"
+   },
+   {
+    "en": "As usual",
+    "he": "כרגיל"
+   },
+   {
+    "en": "You don't say it",
+    "he": "לא אומרים"
+   },
+   {
+    "en": "Bowing to the ground",
+    "he": "בהשתחוויה לארץ"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "In Jerusalem the city's holiness takes the place of books.",
+   "he": "בירושלים קדושת העיר היא במקום הספרים."
+  }
+ },
+ {
+  "q": {
+   "en": "Why isn't Taḥanun said in a mourner's home?",
+   "he": "מדוע אין אומרים תחנון בבית האבל?"
+  },
+  "o": [
+   {
+    "en": "Mourners can't pray",
+    "he": "אבלים אינם מתפללים"
+   },
+   {
+    "en": "It's a joyful prayer",
+    "he": "זו תפילה שמחה"
+   },
+   {
+    "en": "There's no ark",
+    "he": "אין שם ארון"
+   },
+   {
+    "en": "Strict judgment is present, and he already feels his dependence",
+    "he": "מידת הדין מתוחה שם, והוא כבר חש את תלותו בה'"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Its aim is to feel that we depend wholly on Hashem.",
+   "he": "מטרתו להרגיש שאנו תלויים לגמרי בה'."
+  }
+ }
 ]

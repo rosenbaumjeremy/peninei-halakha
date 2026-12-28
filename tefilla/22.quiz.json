@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Why Monday and Thursday?", "he": "מדוע דווקא שני וחמישי?"}, "o": [{"en": "They were court days only", "he": "רק כי היו ימי דין"}, {"en": "So three days never pass without Torah", "he": "שלא יעברו שלושה ימים בלי תורה"}, {"en": "To balance the parsha length", "he": "כדי לאזן את אורך הפרשה"}, {"en": "In memory of the Temple", "he": "זכר למקדש"}], "a": 1, "w": {"en": "Learned from Israel's thirst in the desert.", "he": "נלמד מהצמא של ישראל במדבר."}},
-{"q": {"en": "A clear mistake is found in the middle of the reading. What do we do?", "he": "נמצאה טעות ודאית באמצע הקריאה. מה עושים?"}, "o": [{"en": "Take another scroll and continue", "he": "מוציאים ספר אחר וממשיכים"}, {"en": "Start the whole reading over", "he": "מתחילים הכול מחדש"}, {"en": "Finish from the same scroll", "he": "מסיימים באותו ספר"}, {"en": "Cancel the reading", "he": "מבטלים את הקריאה"}], "a": 0, "w": {"en": "What was already read counts be-di'avad.", "he": "מה שנקרא כבר מועיל בדיעבד."}},
-{"q": {"en": "Why does the kohen go first, even before a scholar?", "he": "מדוע הכהן ראשון, גם לפני תלמיד חכם?"}, "o": [{"en": "To keep the peace", "he": "מפני דרכי שלום"}, {"en": "He knows more", "he": "כי הוא יודע יותר"}, {"en": "He pays more", "he": "כי הוא תורם יותר"}, {"en": "He must leave early", "he": "כי הוא יוצא מוקדם"}], "a": 0, "w": {"en": "No one fights over the first aliya.", "he": "כך אין מריבות על העלייה הראשונה."}},
-{"q": {"en": "Pray with a minyan and leave before the reading, or pray alone and hear the reading?", "he": "להתפלל במניין ולצאת לפני הקריאה, או להתפלל ביחיד ולשמוע קריאה?"}, "o": [{"en": "Hear the reading", "he": "לשמוע את הקריאה"}, {"en": "Neither matters", "he": "אין הבדל"}, {"en": "Do neither", "he": "לוותר על שניהם"}, {"en": "Pray with the minyan", "he": "להתפלל במניין"}], "a": 3, "w": {"en": "Minyan is a personal duty; the reading is the community's.", "he": "המניין מוטל על היחיד; הקריאה על הציבור."}},
-{"q": {"en": "What does the person called up do during the reading?", "he": "מה עושה העולה בזמן הקריאה?"}, "o": [{"en": "Stays silent", "he": "שותק לגמרי"}, {"en": "Reads aloud over the reader", "he": "קורא בקול מעל הקורא"}, {"en": "Says Tehillim", "he": "אומר תהילים"}, {"en": "Reads along quietly", "he": "קורא יחד בלחש"}], "a": 3, "w": {"en": "Otherwise his berakha might be in vain.", "he": "אחרת ברכתו עלולה להיות לבטלה."}}
+ {
+  "q": {
+   "en": "Why Monday and Thursday?",
+   "he": "מדוע קוראים דווקא בשני ובחמישי?"
+  },
+  "o": [
+   {
+    "en": "They were court days only",
+    "he": "היו ימי דין בלבד"
+   },
+   {
+    "en": "To balance the parsha length",
+    "he": "כדי לחלק את הפרשה"
+   },
+   {
+    "en": "So three days never pass without Torah",
+    "he": "שלא יעברו שלושה ימים בלי תורה"
+   },
+   {
+    "en": "In memory of the Temple",
+    "he": "לזכר המקדש"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Learned from Israel's thirst in the desert.",
+   "he": "כמו \"וילכו שלושת ימים במדבר ולא מצאו מים\"."
+  }
+ },
+ {
+  "q": {
+   "en": "A clear mistake is found in the middle of the reading. What do we do?",
+   "he": "באמצע הקריאה נמצאה טעות ודאית. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Start the whole reading over",
+    "he": "קוראים הכול מהתחלה"
+   },
+   {
+    "en": "Take another scroll and continue",
+    "he": "מוציאים ספר אחר וממשיכים"
+   },
+   {
+    "en": "Finish from the same scroll",
+    "he": "מסיימים באותו ספר"
+   },
+   {
+    "en": "Cancel the reading",
+    "he": "מבטלים את הקריאה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "What was already read counts be-di'avad.",
+   "he": "על מה שנקרא סומכים בדיעבד. ספק – ממשיכים באותו ספר."
+  }
+ },
+ {
+  "q": {
+   "en": "Why does the kohen go first, even before a scholar?",
+   "he": "מדוע הכוהן עולה ראשון, אפילו לפני תלמיד חכם?"
+  },
+  "o": [
+   {
+    "en": "To keep the peace",
+    "he": "מפני דרכי שלום"
+   },
+   {
+    "en": "He knows more",
+    "he": "הוא יודע יותר"
+   },
+   {
+    "en": "He pays more",
+    "he": "הוא משלם יותר"
+   },
+   {
+    "en": "He must leave early",
+    "he": "הוא צריך לצאת מוקדם"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "No one fights over the first aliya.",
+   "he": "כך לא רבים על הכיבוד."
+  }
+ },
+ {
+  "q": {
+   "en": "Pray with a minyan and leave before the reading, or pray alone and hear the reading?",
+   "he": "להתפלל במניין ולצאת לפני הקריאה, או להתפלל ביחיד ולשמוע אותה?"
+  },
+  "o": [
+   {
+    "en": "Hear the reading",
+    "he": "לשמוע את הקריאה"
+   },
+   {
+    "en": "Neither matters",
+    "he": "אין הבדל"
+   },
+   {
+    "en": "Do neither",
+    "he": "לא זה ולא זה"
+   },
+   {
+    "en": "Pray with the minyan",
+    "he": "להתפלל במניין"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Minyan is a personal duty; the reading is the community's.",
+   "he": "התפילה במניין היא חובת היחיד, והקריאה – חובת הציבור."
+  }
+ },
+ {
+  "q": {
+   "en": "What does the person called up do during the reading?",
+   "he": "מה עושה העולה בזמן הקריאה?"
+  },
+  "o": [
+   {
+    "en": "Stays silent",
+    "he": "שותק"
+   },
+   {
+    "en": "Reads aloud over the reader",
+    "he": "קורא בקול מעליו"
+   },
+   {
+    "en": "Reads along quietly",
+    "he": "קורא בלחש עם בעל הקורא"
+   },
+   {
+    "en": "Says Tehillim",
+    "he": "אומר תהלים"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Otherwise his berakha might be in vain.",
+   "he": "אחרת יש חשש לברכה לבטלה."
+  }
+ },
+ {
+  "q": {
+   "en": "The reader mispronounced a word but its meaning didn't change. What now?",
+   "he": "הקורא טעה בהגיית מילה, והמשמעות לא השתנתה. מה הדין?"
+  },
+  "o": [
+   {
+    "en": "Start the portion over",
+    "he": "מתחילים את הקריאה מחדש"
+   },
+   {
+    "en": "Go on",
+    "he": "ממשיכים"
+   },
+   {
+    "en": "Take another scroll",
+    "he": "מוציאים ספר אחר"
+   },
+   {
+    "en": "Repeat the berakha",
+    "he": "חוזרים על הברכה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Only a mistake that changes meaning is repeated.",
+   "he": "חוזרים רק על טעות שמשנה משמעות."
+  }
+ },
+ {
+  "q": {
+   "en": "On a Monday two yisraelim grooms come and there's one kohen and one levi. What's the tip?",
+   "he": "ביום שני הגיעו שני חתנים ישראלים, ויש כוהן ולוי. מה העצה?"
+  },
+  "o": [
+   {
+    "en": "The kohen steps out for the call",
+    "he": "הכוהן יוצא בזמן הקריאה לעלייה"
+   },
+   {
+    "en": "Call five people",
+    "he": "קוראים לחמישה"
+   },
+   {
+    "en": "One groom waits until Shabbat",
+    "he": "חתן אחד מחכה לשבת"
+   },
+   {
+    "en": "Skip the reading",
+    "he": "מוותרים על הקריאה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Then three yisraelim can be called.",
+   "he": "ואז אפשר להעלות שלושה ישראלים."
+  }
+ }
 ]

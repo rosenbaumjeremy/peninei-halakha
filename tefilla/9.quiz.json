@@ -1,7 +1,205 @@
 [
-{"q": {"en": "Why are the berakhot now said all together?", "he": "מדוע אומרים היום את הברכות ברצף?"}, "o": [{"en": "Because the berakhot were shortened", "he": "כי קיצרו את הברכות"}, {"en": "Because the Rambam ruled so", "he": "כי כך פסק הרמב\"ם"}, {"en": "To finish faster", "he": "כדי לסיים מהר"}, {"en": "To say them properly, clean and focused", "he": "כדי לומר אותן בנקיות ובכוונה"}], "a": 3, "w": {"en": "Originally each was said with its own morning act.", "he": "במקור כל אחת נאמרה עם המעשה שלה."}},
-{"q": {"en": "May a blind person say Poke'aḥ Ivrim, per the Rema?", "he": "לפי הרמ\"א, האם עיוור מברך \"פוקח עיוורים\"?"}, "o": [{"en": "No", "he": "לא"}, {"en": "Only without Hashem's name", "he": "רק בלי שם ה'"}, {"en": "Yes, he benefits from others who see", "he": "כן, הוא נהנה מכך שאחרים רואים"}, {"en": "Only on Shabbat", "he": "רק בשבת"}], "a": 2, "w": {"en": "The berakhot thank Hashem for the general good.", "he": "הברכות נתקנו על הטוב הכללי."}},
-{"q": {"en": "Which berakha can't be made up after davening?", "he": "איזו ברכה אי אפשר להשלים אחרי התפילה?"}, "o": [{"en": "Malbish Arumim", "he": "מלביש ערומים"}, {"en": "Poke'aḥ Ivrim", "he": "פוקח עיוורים"}, {"en": "Elokai Neshama", "he": "אלוקי נשמה"}, {"en": "Oter Yisrael", "he": "עוטר ישראל"}], "a": 2, "w": {"en": "Some hold that Meḥayei Ha-metim in the Amida already covered it.", "he": "יש אומרים שכבר יצא בה ב\"מחיה המתים\" שבעמידה."}},
-{"q": {"en": "You wake at 10 p.m. and stay up. When may you say them?", "he": "קמת בעשר בלילה ונשארת ער. מתי תברך?"}, "o": [{"en": "Right away", "he": "מיד"}, {"en": "After midnight", "he": "אחרי חצות הלילה"}, {"en": "Only at sunrise", "he": "רק בנץ"}, {"en": "Only in shul", "he": "רק בבית הכנסת"}], "a": 1, "w": {"en": "Said before midnight, they don't count.", "he": "לפני חצות לא יוצאים בהן."}},
-{"q": {"en": "A guard wakes at 2 a.m. for an hour, then sleeps until 6. When does he say them (basic halakha)?", "he": "שומר קם בשתיים לשעה וחזר לישון עד שש. מתי יברך מעיקר הדין?"}, "o": [{"en": "Twice", "he": "פעמיים"}, {"en": "After his main waking", "he": "אחרי הקימה העיקרית"}, {"en": "Not at all", "he": "לא יברך"}, {"en": "The next night", "he": "בלילה הבא"}], "a": 1, "w": {"en": "The kabbalistic custom is to say them after the first waking.", "he": "מנהג המקובלים לברך אחרי הקימה הראשונה."}}
+ {
+  "q": {
+   "en": "Why are the berakhot now said all together?",
+   "he": "מדוע אומרים היום את הברכות יחד?"
+  },
+  "o": [
+   {
+    "en": "Because the berakhot were shortened",
+    "he": "כי הברכות קוצרו"
+   },
+   {
+    "en": "To say them properly, clean and focused",
+    "he": "כדי לאומרן כראוי, נקיים ומרוכזים"
+   },
+   {
+    "en": "Because the Rambam ruled so",
+    "he": "כי כך פסק הרמב\"ם"
+   },
+   {
+    "en": "To finish faster",
+    "he": "כדי לסיים מהר"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Originally each was said with its own morning act.",
+   "he": "גם כדי שלא לשכוח, וכדי שהחזן יוציא את מי שאינו יודע."
+  }
+ },
+ {
+  "q": {
+   "en": "May a blind person say Poke'aḥ Ivrim, per the Rema?",
+   "he": "האם עיוור מברך \"פוקח עיוורים\", לפי הרמ\"א?"
+  },
+  "o": [
+   {
+    "en": "Yes, he benefits from others who see",
+    "he": "כן, הוא נהנה מראייתם של אחרים"
+   },
+   {
+    "en": "No",
+    "he": "לא"
+   },
+   {
+    "en": "Only without Hashem's name",
+    "he": "רק בלי שם ה'"
+   },
+   {
+    "en": "Only on Shabbat",
+    "he": "רק בשבת"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The berakhot thank Hashem for the general good.",
+   "he": "הברכות הן על טובת העולם כולו."
+  }
+ },
+ {
+  "q": {
+   "en": "Which berakha can't be made up after davening?",
+   "he": "איזו ברכה אי אפשר להשלים אחרי התפילה?"
+  },
+  "o": [
+   {
+    "en": "Malbish Arumim",
+    "he": "מלביש ערומים"
+   },
+   {
+    "en": "Poke'aḥ Ivrim",
+    "he": "פוקח עיוורים"
+   },
+   {
+    "en": "Oter Yisrael",
+    "he": "עוטר ישראל"
+   },
+   {
+    "en": "Elokai Neshama",
+    "he": "אלוהי נשמה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Some hold that Meḥayei Ha-metim in the Amida already covered it.",
+   "he": "יש אומרים שכבר יצא ב\"מחיה המתים\". גם נטילת ידיים וברכות התורה אינן נשלמות."
+  }
+ },
+ {
+  "q": {
+   "en": "You wake at 10 p.m. and stay up. When may you say them?",
+   "he": "קמת בעשר בלילה ואתה נשאר ער. ממתי מותר לברך?"
+  },
+  "o": [
+   {
+    "en": "Right away",
+    "he": "מיד"
+   },
+   {
+    "en": "Only at sunrise",
+    "he": "רק בנץ"
+   },
+   {
+    "en": "After midnight",
+    "he": "אחרי חצות"
+   },
+   {
+    "en": "Only in shul",
+    "he": "רק בבית הכנסת"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Said before midnight, they don't count.",
+   "he": "בירך לפני חצות – לא יצא."
+  }
+ },
+ {
+  "q": {
+   "en": "A guard wakes at 2 a.m. for an hour, then sleeps until 6. When does he say them (basic halakha)?",
+   "he": "שומר קם לשעה בשתיים בלילה, וחוזר לישון עד שש. מתי יברך (מעיקר הדין)?"
+  },
+  "o": [
+   {
+    "en": "Twice",
+    "he": "פעמיים"
+   },
+   {
+    "en": "After his main waking",
+    "he": "אחרי הקימה העיקרית שלו"
+   },
+   {
+    "en": "Not at all",
+    "he": "לא יברך בכלל"
+   },
+   {
+    "en": "The next night",
+    "he": "בלילה הבא"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The kabbalistic custom is to say them after the first waking.",
+   "he": "מנהג המקובלים: אחרי הקימה הראשונה, אם היא אחר חצות."
+  }
+ },
+ {
+  "q": {
+   "en": "You're late and can say only a few berakhot before the minyan. Which matter most?",
+   "he": "איחרת ותספיק רק מעט ברכות לפני המניין. אילו הכי חשובות?"
+  },
+  "o": [
+   {
+    "en": "Netilat Yadayim, Elokai Neshama and Birkot Ha-Torah",
+    "he": "נטילת ידיים, אלוהי נשמה וברכות התורה"
+   },
+   {
+    "en": "Poke'aḥ Ivrim and Malbish Arumim",
+    "he": "פוקח עיוורים ומלביש ערומים"
+   },
+   {
+    "en": "The last three",
+    "he": "שלוש האחרונות"
+   },
+   {
+    "en": "None; all can be made up",
+    "he": "אף אחת; את כולן אפשר להשלים"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The rest can be said after prayer.",
+   "he": "את השאר אפשר לומר אחרי התפילה."
+  }
+ },
+ {
+  "q": {
+   "en": "You slept in your clothes. May you say \"Malbish Arumim\" by common custom?",
+   "he": "ישנת בבגדיך. האם לפי המנהג הרווח מברכים \"מלביש ערומים\"?"
+  },
+  "o": [
+   {
+    "en": "No, never",
+    "he": "לא, בשום אופן"
+   },
+   {
+    "en": "Only if you change a shirt",
+    "he": "רק אם תחליף חולצה"
+   },
+   {
+    "en": "Only on Shabbat",
+    "he": "רק בשבת"
+   },
+   {
+    "en": "Yes, it thanks for the world's good",
+    "he": "כן, מודים על טובת העולם"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Rambam disagrees, and some Yemenites follow him.",
+   "he": "הרמב\"ם חולק, ויש תימנים שנוהגים כמותו."
+  }
+ }
 ]

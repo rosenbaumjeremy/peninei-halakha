@@ -1,7 +1,205 @@
 [
-{"q": {"en": "What's a good thing to do right before praying?", "he": "מה טוב לעשות ממש לפני התפילה?"}, "o": [{"en": "Tell a joke", "he": "לספר בדיחה"}, {"en": "Study a very complex sugya", "he": "ללמוד סוגיה מורכבת מאוד"}, {"en": "Catch up on news with a friend", "he": "להתעדכן בחדשות עם חבר"}, {"en": "Give tzedaka", "he": "לתת צדקה"}], "a": 3, "w": {"en": "You arrive lifted by a mitzva, having shown the kindness you ask for.", "he": "מגיעים מתוך מצווה, ואחרי שהראינו את החסד שאנו מבקשים."}},
-{"q": {"en": "Going home for your jacket means missing the minyan. What's better?", "he": "אם תלך להביא חליפה תפסיד מניין. מה עדיף?"}, "o": [{"en": "Get the jacket and pray alone", "he": "להביא חליפה ולהתפלל ביחיד"}, {"en": "Skip this prayer", "he": "לוותר על התפילה"}, {"en": "Pray with the minyan in simple clothes", "he": "להתפלל במניין בבגדים פשוטים"}, {"en": "Pray outside the shul", "he": "להתפלל מחוץ לבית הכנסת"}], "a": 2, "w": {"en": "Unless the clothes are truly disgraceful, like dirty yard clothes.", "he": "אלא אם הבגדים ממש מבישים, כמו בגדי עבודה מלוכלכים."}},
-{"q": {"en": "You need the bathroom slightly but could wait hours. Le-khatḥila?", "he": "אתה צריך להתפנות ויכול לחכות שעתיים. לכתחילה?"}, "o": [{"en": "Pray first, go after", "he": "להתפלל ואז להתפנות"}, {"en": "Pray sitting down", "he": "להתפלל בישיבה"}, {"en": "Go first", "he": "להתפנות קודם"}, {"en": "Say only Shema", "he": "לומר רק קריאת שמע"}], "a": 2, "w": {"en": "Be-di'avad the Amida counts if you could wait 72 minutes.", "he": "בדיעבד העמידה מועילה אם היה יכול להתאפק 72 דקות."}},
-{"q": {"en": "What is the difference between tipsy and drunk?", "he": "מה ההבדל בין שתוי לשיכור?"}, "o": [{"en": "Tipsy means only wine", "he": "שתוי הוא רק מיין"}, {"en": "A tipsy person can still speak properly before a king", "he": "שתוי עדיין יכול לדבר כראוי לפני מלך"}, {"en": "Drunk means over a revi'it", "he": "שיכור הוא מי ששתה יותר מרביעית"}, {"en": "There is no difference", "he": "אין הבדל"}], "a": 1, "w": {"en": "So a tipsy person's prayer counts be-di'avad; a drunk's doesn't.", "he": "לכן תפילת שתוי מועילה בדיעבד, ושל שיכור לא."}},
-{"q": {"en": "When should you bring children to shul?", "he": "מתי מביאים ילדים לבית הכנסת?"}, "o": [{"en": "From birth, to every prayer", "he": "מלידה, לכל תפילה"}, {"en": "When they can sit respectfully and answer", "he": "כשהם יודעים לשבת בכבוד ולענות"}, {"en": "Only after bar mitzva", "he": "רק אחרי בר מצווה"}, {"en": "Whenever parents want", "he": "מתי שההורים רוצים"}], "a": 1, "w": {"en": "A child who disrupts should be taken out, even mid-Amida.", "he": "ילד שמפריע מוציאים החוצה, גם באמצע העמידה."}}
+ {
+  "q": {
+   "en": "What's a good thing to do right before praying?",
+   "he": "מה טוב לעשות ממש לפני התפילה?"
+  },
+  "o": [
+   {
+    "en": "Tell a joke",
+    "he": "לספר בדיחה"
+   },
+   {
+    "en": "Give tzedaka",
+    "he": "לתת צדקה"
+   },
+   {
+    "en": "Study a very complex sugya",
+    "he": "ללמוד סוגיה מסובכת"
+   },
+   {
+    "en": "Catch up on news with a friend",
+    "he": "לשוחח עם חבר על החדשות"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "You arrive lifted by a mitzva, having shown the kindness you ask for.",
+   "he": "המבקש רחמים – ראוי שירחם בעצמו."
+  }
+ },
+ {
+  "q": {
+   "en": "Going home for your jacket means missing the minyan. What's better?",
+   "he": "אם תלך להביא חליפה תפסיד את המניין. מה עדיף?"
+  },
+  "o": [
+   {
+    "en": "Pray with the minyan in simple clothes",
+    "he": "להתפלל במניין בבגדים פשוטים"
+   },
+   {
+    "en": "Get the jacket and pray alone",
+    "he": "להביא חליפה ולהתפלל ביחיד"
+   },
+   {
+    "en": "Skip this prayer",
+    "he": "לוותר על התפילה"
+   },
+   {
+    "en": "Pray outside the shul",
+    "he": "להתפלל מחוץ לבית הכנסת"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Unless the clothes are truly disgraceful, like dirty yard clothes.",
+   "he": "אבל בבגדים בזויים, כמו בגדי עבודה מלוכלכים, עדיף להחליף."
+  }
+ },
+ {
+  "q": {
+   "en": "You need the bathroom slightly but could wait hours. Le-khatḥila?",
+   "he": "יש לך צורך קל בשירותים, ואתה יכול להתאפק שעות. לכתחילה?"
+  },
+  "o": [
+   {
+    "en": "Pray first, go after",
+    "he": "מתפללים, ואחר כך הולכים"
+   },
+   {
+    "en": "Pray sitting down",
+    "he": "מתפללים בישיבה"
+   },
+   {
+    "en": "Say only Shema",
+    "he": "אומרים רק שמע"
+   },
+   {
+    "en": "Go first",
+    "he": "מתפנים קודם"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Be-di'avad the Amida counts if you could wait 72 minutes.",
+   "he": "בצורך קל לא מפסידים בשביל זה תפילה בציבור."
+  }
+ },
+ {
+  "q": {
+   "en": "What is the difference between tipsy and drunk?",
+   "he": "מה ההבדל בין שתוי לשיכור?"
+  },
+  "o": [
+   {
+    "en": "Tipsy means only wine",
+    "he": "שתוי הוא רק מי ששתה יין"
+   },
+   {
+    "en": "Drunk means over a revi'it",
+    "he": "שיכור הוא מי ששתה יותר מרביעית"
+   },
+   {
+    "en": "A tipsy person can still speak properly before a king",
+    "he": "שתוי עוד מסוגל לדבר לפני המלך"
+   },
+   {
+    "en": "There is no difference",
+    "he": "אין הבדל"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "So a tipsy person's prayer counts be-di'avad; a drunk's doesn't.",
+   "he": "תפילת שתוי מועילה בדיעבד, ותפילת שיכור – תועבה, וחוזר."
+  }
+ },
+ {
+  "q": {
+   "en": "When should you bring children to shul?",
+   "he": "ממתי מביאים ילדים לתפילה?"
+  },
+  "o": [
+   {
+    "en": "From birth, to every prayer",
+    "he": "מלידה, לכל תפילה"
+   },
+   {
+    "en": "When they can sit respectfully and answer",
+    "he": "כשהם יודעים לשבת בכבוד ולענות"
+   },
+   {
+    "en": "Only after bar mitzva",
+    "he": "רק אחרי בר מצווה"
+   },
+   {
+    "en": "Whenever parents want",
+    "he": "מתי שההורים רוצים"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "A child who disrupts should be taken out, even mid-Amida.",
+   "he": "קטן שמפריע פוגע בכוונת הציבור, ואף מתרגל לזלזל במקום."
+  }
+ },
+ {
+  "q": {
+   "en": "During the Amida your small son starts running and shouting. What do you do?",
+   "he": "באמצע העמידה בנך הקטן מתחיל לרוץ ולצעוק. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Take him outside and continue there",
+    "he": "מוציאים אותו החוצה וממשיכים שם"
+   },
+   {
+    "en": "Ignore him",
+    "he": "מתעלמים"
+   },
+   {
+    "en": "Scold him aloud",
+    "he": "נוזפים בו בקול"
+   },
+   {
+    "en": "Stop praying for the day",
+    "he": "מפסיקים את התפילה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The public's kavana comes before staying in your place.",
+   "he": "כוונת הציבור קודמת להישארות במקום."
+  }
+ },
+ {
+  "q": {
+   "en": "The need for the toilet came during the Amida and you're holding back hard. You:",
+   "he": "הצורך להתפנות התעורר באמצע העמידה, ואתה ממש מתאפק. מה הדין?"
+  },
+  "o": [
+   {
+    "en": "Leave at once",
+    "he": "יוצאים מיד"
+   },
+   {
+    "en": "Skip to the end",
+    "he": "מדלגים לסוף"
+   },
+   {
+    "en": "Sit down",
+    "he": "מתיישבים"
+   },
+   {
+    "en": "Finish, unless you really can't",
+    "he": "מסיימים, אלא אם אין אפשרות"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "In Pesukei De-zimra or the berakhot of Shema you'd leave at once.",
+   "he": "בפסוקי דזמרה או בברכות שמע יוצאים מיד."
+  }
+ }
 ]

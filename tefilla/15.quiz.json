@@ -1,7 +1,205 @@
 [
-{"q": {"en": "You said the first verse with your mind elsewhere. What now?", "he": "אמרת את הפסוק הראשון והמחשבה הייתה במקום אחר. מה עושים?"}, "o": [{"en": "Continue, it counts", "he": "ממשיכים, יצאת"}, {"en": "Say Barukh Shem twice", "he": "אומרים פעמיים ברוך שם"}, {"en": "Wait for Ma'ariv", "he": "מחכים לערבית"}, {"en": "Repeat it with kavana", "he": "חוזרים עליו בכוונה"}], "a": 3, "w": {"en": "The verse is about accepting Hashem's rule, so meaning is essential.", "he": "עיקר הפסוק הוא קבלת מלכות שמיים, ולכן הכוונה מעכבת."}},
-{"q": {"en": "Why is Barukh Shem said quietly?", "he": "מדוע אומרים \"ברוך שם\" בלחש?"}, "o": [{"en": "It is a secret name", "he": "זהו שם סודי"}, {"en": "So the ḥazan is heard", "he": "כדי שישמעו את החזן"}, {"en": "It's Yaakov's words, not part of the Torah passage", "he": "אלו דברי יעקב ולא חלק מהפרשה"}, {"en": "Because it's in Aramaic", "he": "כי זה בארמית"}], "a": 2, "w": {"en": "The Sages found a middle way between saying it and leaving it out.", "he": "חכמים מצאו דרך ביניים בין אמירה להשמטה."}},
-{"q": {"en": "Which mitzva does the third paragraph chiefly fulfill at night?", "he": "איזו מצווה מקיימת הפרשה השלישית בלילה?"}, "o": [{"en": "Tzitzit", "he": "ציצית"}, {"en": "Mezuza", "he": "מזוזה"}, {"en": "Remembering the Exodus", "he": "זכירת יציאת מצרים"}, {"en": "Shabbat", "he": "שבת"}], "a": 2, "w": {"en": "Tzitzit is a daytime mitzva, but the Exodus is recalled at night too.", "he": "ציצית נוהגת ביום, אך יציאת מצרים נזכרת גם בלילה."}},
-{"q": {"en": "You are walking when it's time for Shema. What must you do?", "he": "אתה הולך והגיע זמן שמע. מה חייבים לעשות?"}, "o": [{"en": "Sit for all of it", "he": "לשבת בכולה"}, {"en": "Stop for the first verse", "he": "לעצור בפסוק הראשון"}, {"en": "Wait until you're home", "he": "לחכות עד הבית"}, {"en": "Lie down on your side", "he": "לשכב על הצד"}], "a": 1, "w": {"en": "Accepting Hashem's kingship shouldn't be casual.", "he": "אין מקבלים מלכות שמיים כלאחר יד."}},
-{"q": {"en": "Why does the ḥazan repeat three words at the end?", "he": "מדוע החזן חוזר על שלוש מילים בסוף?"}, "o": [{"en": "To wake people up", "he": "כדי לעורר את הציבור"}, {"en": "To reach 248 words", "he": "כדי להשלים לרמ\"ח תיבות"}, {"en": "To give latecomers time", "he": "כדי לתת זמן למאחרים"}, {"en": "To mark the Amida", "he": "כדי לסמן את העמידה"}], "a": 1, "w": {"en": "248 matches the number of organs in the body.", "he": "רמ\"ח כנגד איברי האדם."}}
+ {
+  "q": {
+   "en": "You said the first verse with your mind elsewhere. What now?",
+   "he": "אמרת את הפסוק הראשון והמחשבה הייתה במקום אחר. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Continue, it counts",
+    "he": "ממשיכים, זה נחשב"
+   },
+   {
+    "en": "Say Barukh Shem twice",
+    "he": "אומרים \"ברוך שם\" פעמיים"
+   },
+   {
+    "en": "Wait for Ma'ariv",
+    "he": "מחכים לערבית"
+   },
+   {
+    "en": "Repeat it with kavana",
+    "he": "חוזרים עליו בכוונה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "The verse is about accepting Hashem's rule, so meaning is essential.",
+   "he": "הבנה כללית של קבלת עול מלכות שמיים מעכבת. חוזרים בלחש, אחרי הפסקה קצרה."
+  }
+ },
+ {
+  "q": {
+   "en": "Why is Barukh Shem said quietly?",
+   "he": "מדוע אומרים \"ברוך שם\" בלחש?"
+  },
+  "o": [
+   {
+    "en": "It is a secret name",
+    "he": "זה שם סודי"
+   },
+   {
+    "en": "So the ḥazan is heard",
+    "he": "כדי לשמוע את החזן"
+   },
+   {
+    "en": "It's Yaakov's words, not part of the Torah passage",
+    "he": "אלה דברי יעקב, ואינם כתובים בפרשה"
+   },
+   {
+    "en": "Because it's in Aramaic",
+    "he": "כי זה בארמית"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "The Sages found a middle way between saying it and leaving it out.",
+   "he": "אמרו חכמים: יעקב אמרו, והתורה לא כתבה אותו; לכן בלחש."
+  }
+ },
+ {
+  "q": {
+   "en": "Which mitzva does the third paragraph chiefly fulfill at night?",
+   "he": "איזו מצווה מקיימים בעיקר בפרשה השלישית בלילה?"
+  },
+  "o": [
+   {
+    "en": "Tzitzit",
+    "he": "ציצית"
+   },
+   {
+    "en": "Remembering the Exodus",
+    "he": "זכירת יציאת מצרים"
+   },
+   {
+    "en": "Mezuza",
+    "he": "מזוזה"
+   },
+   {
+    "en": "Shabbat",
+    "he": "שבת"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Tzitzit is a daytime mitzva, but the Exodus is recalled at night too.",
+   "he": "ציצית זמנה ביום, ולכן בלילה העיקר הוא סוף הפרשה."
+  }
+ },
+ {
+  "q": {
+   "en": "You are walking when it's time for Shema. What must you do?",
+   "he": "אתה הולך ברחוב והגיע זמן שמע. מה צריך?"
+  },
+  "o": [
+   {
+    "en": "Stop for the first verse",
+    "he": "לעצור לפסוק הראשון"
+   },
+   {
+    "en": "Sit for all of it",
+    "he": "לשבת לכל שמע"
+   },
+   {
+    "en": "Wait until you're home",
+    "he": "לחכות עד הבית"
+   },
+   {
+    "en": "Lie down on your side",
+    "he": "לשכב על הצד"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Accepting Hashem's kingship shouldn't be casual.",
+   "he": "אין ראוי לקבל עול מלכות שמיים כדרך עראי."
+  }
+ },
+ {
+  "q": {
+   "en": "Why does the ḥazan repeat three words at the end?",
+   "he": "מדוע חוזר החזן על שלוש מילים בסוף?"
+  },
+  "o": [
+   {
+    "en": "To wake people up",
+    "he": "כדי להעיר אנשים"
+   },
+   {
+    "en": "To give latecomers time",
+    "he": "כדי לחכות למאחרים"
+   },
+   {
+    "en": "To mark the Amida",
+    "he": "כדי לסמן את העמידה"
+   },
+   {
+    "en": "To reach 248 words",
+    "he": "כדי להשלים 248 מילים"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "248 matches the number of organs in the body.",
+   "he": "כנגד 248 איברי האדם. בשלוש הפרשיות יש 245."
+  }
+ },
+ {
+  "q": {
+   "en": "Someone says Va-yomer daily but doesn't know why. What might he miss?",
+   "he": "אדם אומר \"ויאמר\" בכל יום ואינו יודע למה. מה הוא עלול להפסיד?"
+  },
+  "o": [
+   {
+    "en": "The mitzva of tzitzit",
+    "he": "את מצוות ציצית"
+   },
+   {
+    "en": "The whole Shema",
+    "he": "את כל קריאת שמע"
+   },
+   {
+    "en": "The mitzva to recall the Exodus",
+    "he": "את מצוות זכירת יציאת מצרים"
+   },
+   {
+    "en": "Nothing",
+    "he": "כלום"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Without even dormant intent he isn't yotzei.",
+   "he": "בלי כוונה, אפילו רדומה, לא יצא."
+  }
+ },
+ {
+  "q": {
+   "en": "You read in the Torah the passage of Shema at the right time, just as study. Yotzei?",
+   "he": "קראת בתורה את פרשת שמע בזמנה, רק כלימוד. יצאת?"
+  },
+  "o": [
+   {
+    "en": "Yes, you said the words",
+    "he": "כן, אמרת את המילים"
+   },
+   {
+    "en": "No, you must intend the mitzva",
+    "he": "לא, צריך להתכוון למצווה"
+   },
+   {
+    "en": "Only at night",
+    "he": "רק בלילה"
+   },
+   {
+    "en": "Yes, if aloud",
+    "he": "כן, אם בקול"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Mitzvot need intent.",
+   "he": "מצוות צריכות כוונה."
+  }
+ }
 ]

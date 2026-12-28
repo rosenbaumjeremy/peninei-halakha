@@ -1,7 +1,205 @@
 [
-{"q": {"en": "When do all agree that prayer is a Torah obligation?", "he": "מתי הכול מודים שהתפילה חובה מהתורה?"}, "o": [{"en": "Every morning", "he": "בכל בוקר"}, {"en": "On Shabbat", "he": "בשבת"}, {"en": "Only in a minyan", "he": "רק במניין"}, {"en": "In a time of trouble", "he": "בעת צרה"}], "a": 3, "w": {"en": "Ramban learns it from the mitzva of the trumpets in wartime.", "he": "הרמב\"ן לומד זאת ממצוות החצוצרות בעת מלחמה."}},
-{"q": {"en": "What did Anshei Knesset Ha-gedola establish?", "he": "מה תיקנו אנשי כנסת הגדולה?"}, "o": [{"en": "The melodies of prayer", "he": "את מנגינות התפילה"}, {"en": "Only the Musaf prayer", "he": "רק את תפילת מוסף"}, {"en": "The text and the three daily prayers", "he": "את הנוסח ואת שלוש התפילות"}, {"en": "The written siddur", "he": "את הסידור הכתוב"}], "a": 2, "w": {"en": "Until then people prayed in their own words.", "he": "עד אז התפללו כל אחד בלשונו."}},
-{"q": {"en": "Which patriarch is linked to Minḥa?", "he": "לאיזה מהאבות מיוחסת תפילת מנחה?"}, "o": [{"en": "Avraham", "he": "אברהם"}, {"en": "Yaakov", "he": "יעקב"}, {"en": "Yitzḥak", "he": "יצחק"}, {"en": "Moshe", "he": "משה"}], "a": 2, "w": {"en": "His strength was continuing his father's path, like prayer in mid-day.", "he": "כוחו היה להמשיך בדרך אביו, כמו תפילה באמצע היום."}},
-{"q": {"en": "You thought the words of the Amida without moving your lips. Were you yotzei?", "he": "הרהרת את מילות העמידה בלי להניע שפתיים. יצאת?"}, "o": [{"en": "Yes, thought equals speech", "he": "כן, הרהור כדיבור"}, {"en": "No, according to most poskim", "he": "לא, לדעת רוב הפוסקים"}, {"en": "Yes, but only in a minyan", "he": "כן, אבל רק במניין"}, {"en": "Yes, if you know Hebrew", "he": "כן, אם אתה יודע עברית"}], "a": 1, "w": {"en": "Lips must move; ideally you also hear yourself.", "he": "צריך להניע שפתיים, ולכתחילה גם להשמיע לאוזן."}},
-{"q": {"en": "What is special about praying in Hebrew?", "he": "מה מיוחד בתפילה בעברית?"}, "o": [{"en": "It needs no kavana at all", "he": "אין צורך בכוונה כלל"}, {"en": "You are yotzei even without understanding most words", "he": "יוצאים בה גם בלי להבין את רוב המילים"}, {"en": "It may be said only in a minyan", "he": "מותר לומר אותה רק במניין"}, {"en": "It may be only thought, not said", "he": "מותר להרהר אותה ולא לומר"}], "a": 1, "w": {"en": "You still must understand the first verse of Shema and the first berakha.", "he": "עדיין צריך להבין פסוק ראשון של שמע וברכה ראשונה."}}
+ {
+  "q": {
+   "en": "When do all agree that prayer is a Torah obligation?",
+   "he": "מתי לכל הדעות התפילה היא חובה מהתורה?"
+  },
+  "o": [
+   {
+    "en": "Every morning",
+    "he": "בכל בוקר"
+   },
+   {
+    "en": "In a time of trouble",
+    "he": "בעת צרה"
+   },
+   {
+    "en": "On Shabbat",
+    "he": "בשבת"
+   },
+   {
+    "en": "Only in a minyan",
+    "he": "רק במניין"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Ramban learns it from the mitzva of the trumpets in wartime.",
+   "he": "לרמב\"ם גם בכל יום; לרמב\"ן רק בעת צרה, והשאר מתקנת חכמים."
+  }
+ },
+ {
+  "q": {
+   "en": "What did Anshei Knesset Ha-gedola establish?",
+   "he": "מה תיקנו אנשי כנסת הגדולה?"
+  },
+  "o": [
+   {
+    "en": "The text and the three daily prayers",
+    "he": "את הנוסח ואת שלוש התפילות"
+   },
+   {
+    "en": "The melodies of prayer",
+    "he": "את ניגוני התפילה"
+   },
+   {
+    "en": "Only the Musaf prayer",
+    "he": "רק את תפילת מוסף"
+   },
+   {
+    "en": "The written siddur",
+    "he": "את הסידור הכתוב"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Until then people prayed in their own words.",
+   "he": "מאה ועשרים זקנים, ובהם נביאים, בתחילת ימי הבית השני."
+  }
+ },
+ {
+  "q": {
+   "en": "Which patriarch is linked to Minḥa?",
+   "he": "איזה מהאבות תיקן את תפילת מנחה?"
+  },
+  "o": [
+   {
+    "en": "Avraham",
+    "he": "אברהם"
+   },
+   {
+    "en": "Yaakov",
+    "he": "יעקב"
+   },
+   {
+    "en": "Moshe",
+    "he": "משה"
+   },
+   {
+    "en": "Yitzḥak",
+    "he": "יצחק"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "His strength was continuing his father's path, like prayer in mid-day.",
+   "he": "המנחה מבטאת המשכיות: יצחק המשיך בדרך שפרץ אברהם."
+  }
+ },
+ {
+  "q": {
+   "en": "You thought the words of the Amida without moving your lips. Were you yotzei?",
+   "he": "אדם הרהר את מילות העמידה ולא הניע את שפתיו. האם יצא?"
+  },
+  "o": [
+   {
+    "en": "Yes, thought equals speech",
+    "he": "כן, הרהור כדיבור"
+   },
+   {
+    "en": "Yes, but only in a minyan",
+    "he": "כן, אבל רק במניין"
+   },
+   {
+    "en": "No, according to most poskim",
+    "he": "לא, לדעת רוב הראשונים"
+   },
+   {
+    "en": "Yes, if you know Hebrew",
+    "he": "כן, אם הוא מבין עברית"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Lips must move; ideally you also hear yourself.",
+   "he": "חיתך בשפתיו ולא השמיע לאוזנו – יצא בדיעבד."
+  }
+ },
+ {
+  "q": {
+   "en": "What is special about praying in Hebrew?",
+   "he": "מה מיוחד בתפילה בעברית?"
+  },
+  "o": [
+   {
+    "en": "It needs no kavana at all",
+    "he": "אין צורך בה בשום כוונה"
+   },
+   {
+    "en": "You are yotzei even without understanding most words",
+    "he": "יוצאים בה גם בלי להבין את רוב המילים"
+   },
+   {
+    "en": "It may be said only in a minyan",
+    "he": "מותר לאומרה רק במניין"
+   },
+   {
+    "en": "It may be only thought, not said",
+    "he": "מותר להרהר אותה ולא לומר"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "You still must understand the first verse of Shema and the first berakha.",
+   "he": "ובכל זאת צריך להבין את הפסוק הראשון של שמע ואת הברכה הראשונה של העמידה."
+  }
+ },
+ {
+  "q": {
+   "en": "What's the Ramban's proof that praying in trouble is a Torah mitzva?",
+   "he": "מה הראיה לרמב\"ן שבעת צרה התפילה מהתורה?"
+  },
+  "o": [
+   {
+    "en": "The mitzva of blowing trumpets in war",
+    "he": "מצוות החצוצרות במלחמה"
+   },
+   {
+    "en": "Ḥana's prayer",
+    "he": "תפילת חנה"
+   },
+   {
+    "en": "The korban tamid",
+    "he": "קורבן התמיד"
+   },
+   {
+    "en": "Shabbat",
+    "he": "השבת"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "So when you or a friend is in trouble, add a personal request.",
+   "he": "לכן כשאתה או חברך בצרה – מוסיפים בקשה מיוחדת."
+  }
+ },
+ {
+  "q": {
+   "en": "Why did the Sages want everyone to say the same broad set of requests?",
+   "he": "מדוע רצו חכמים שכולם יאמרו את אותו מערך בקשות?"
+  },
+  "o": [
+   {
+    "en": "To make prayer shorter",
+    "he": "כדי לקצר את התפילה"
+   },
+   {
+    "en": "To make it easier to sing",
+    "he": "כדי שיהיה קל לשיר"
+   },
+   {
+    "en": "To prevent personal requests",
+    "he": "כדי למנוע בקשות אישיות"
+   },
+   {
+    "en": "So that each person won't pray only for his own field",
+    "he": "כדי שלא יתפלל כל אחד רק על תחומו"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "The eighteen berakhot balance material and spiritual needs of the whole nation.",
+   "he": "שמונה עשרה הברכות מאזנות צרכים גשמיים ורוחניים של כל האומה."
+  }
+ }
 ]

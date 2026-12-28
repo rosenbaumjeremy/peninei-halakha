@@ -1,7 +1,205 @@
 [
-{"q": {"en": "You're very late. Which part must you still say?", "he": "איחרת מאוד. מה עדיין חייבים לומר?"}, "o": [{"en": "Hodu and Az Yashir", "he": "הודו ואז ישיר"}, {"en": "Barukh She-amar, Ashrei, Yishtabaḥ", "he": "ברוך שאמר, אשרי, ישתבח"}, {"en": "Vayvarekh David", "he": "ויברך דוד"}, {"en": "Mizmor Le-toda", "he": "מזמור לתודה"}], "a": 1, "w": {"en": "The berakhot can't be made up later, and need praise between them.", "he": "את הברכות אי אפשר להשלים, וצריך שבח ביניהן."}},
-{"q": {"en": "You said \"Pote'aḥ et yadekha\" with no attention. Most poskim?", "he": "אמרת \"פותח את ידך\" בלי כוונה. לרוב הפוסקים?"}, "o": [{"en": "Say the verse again", "he": "אומרים שוב את הפסוק"}, {"en": "Start Pesukei De-zimra over", "he": "חוזרים לתחילת פסוקי דזמרה"}, {"en": "Do nothing", "he": "אין צורך לעשות דבר"}, {"en": "Add tzedaka", "he": "מוסיפים צדקה"}], "a": 0, "w": {"en": "It's a main reason Ashrei is said.", "he": "זה מהטעמים העיקריים לאמירת אשרי."}},
-{"q": {"en": "Your minyan says Kedusha while you're in Pesukei De-zimra. What do you do?", "he": "המניין אומר קדושה ואתה בפסוקי דזמרה. מה עושים?"}, "o": [{"en": "Stand and join", "he": "עומדים ומצטרפים"}, {"en": "Ignore it", "he": "מתעלמים"}, {"en": "Leave the room", "he": "יוצאים מהחדר"}, {"en": "Only listen while seated", "he": "רק מקשיבים בישיבה"}], "a": 0, "w": {"en": "You shouldn't look like you're standing apart from the tzibur.", "he": "לא ראוי להיראות כמי שפורש מהציבור."}},
-{"q": {"en": "What is the hint in the name \"zimra\"?", "he": "מה רמוז בשם \"זמרה\"?"}, "o": [{"en": "Fast singing", "he": "שירה מהירה"}, {"en": "Musical instruments", "he": "כלי נגינה"}, {"en": "The Levites' names", "he": "שמות הלוויים"}, {"en": "Pruning away bad thoughts", "he": "זמירה: הסרת מחשבות רעות"}], "a": 3, "w": {"en": "Like a vineyard that is pruned so it gives better fruit.", "he": "כמו כרם שזומרים כדי שיתן פרי טוב."}},
-{"q": {"en": "After the basics and Birkhot Ha-shaḥar, what do you add first?", "he": "אחרי החובה וברכות השחר, מה מוסיפים קודם?"}, "o": [{"en": "Yehi Khevod", "he": "יהי כבוד"}, {"en": "Psalm 30", "he": "מזמור שיר חנוכת הבית"}, {"en": "Hodu", "he": "הודו"}, {"en": "Psalms 148 and 150", "he": "מזמורים קמ\"ח וק\"נ"}], "a": 3, "w": {"en": "Then the other Halleluyahs, so that it runs straight on from Ashrei.", "he": "אחריהם שאר ההללויות, ברצף מאשרי."}}
+ {
+  "q": {
+   "en": "You're very late. Which part must you still say?",
+   "he": "איחרת מאוד. מה חייבים לומר בכל זאת?"
+  },
+  "o": [
+   {
+    "en": "Hodu and Az Yashir",
+    "he": "הודו ואז ישיר"
+   },
+   {
+    "en": "Vayvarekh David",
+    "he": "ויברך דוד"
+   },
+   {
+    "en": "Barukh She-amar, Ashrei, Yishtabaḥ",
+    "he": "ברוך שאמר, אשרי, ישתבח"
+   },
+   {
+    "en": "Mizmor Le-toda",
+    "he": "מזמור לתודה"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "The berakhot can't be made up later, and need praise between them.",
+   "he": "אי אפשר להשלים את הברכות האלה אחרי התפילה."
+  }
+ },
+ {
+  "q": {
+   "en": "You said \"Pote'aḥ et yadekha\" with no attention. Most poskim?",
+   "he": "אמרת \"פותח את ידך\" בלי כוונה. מה הדין לרוב הפוסקים?"
+  },
+  "o": [
+   {
+    "en": "Start Pesukei De-zimra over",
+    "he": "מתחילים פסוקי דזמרה מחדש"
+   },
+   {
+    "en": "Say the verse again",
+    "he": "חוזרים על הפסוק"
+   },
+   {
+    "en": "Do nothing",
+    "he": "לא עושים כלום"
+   },
+   {
+    "en": "Add tzedaka",
+    "he": "נותנים צדקה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "It's a main reason Ashrei is said.",
+   "he": "יש אומרים: מהפסוק ועד סוף הפרק."
+  }
+ },
+ {
+  "q": {
+   "en": "Your minyan says Kedusha while you're in Pesukei De-zimra. What do you do?",
+   "he": "הציבור אומר קדושה ואתה בפסוקי דזמרה. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Stand and join",
+    "he": "עומדים ומצטרפים"
+   },
+   {
+    "en": "Ignore it",
+    "he": "מתעלמים"
+   },
+   {
+    "en": "Leave the room",
+    "he": "יוצאים מהחדר"
+   },
+   {
+    "en": "Only listen while seated",
+    "he": "רק מקשיבים בישיבה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "You shouldn't look like you're standing apart from the tzibur.",
+   "he": "שלא תיראה פורש מהציבור."
+  }
+ },
+ {
+  "q": {
+   "en": "What is the hint in the name \"zimra\"?",
+   "he": "איזה רמז יש בשם \"זמרה\"?"
+  },
+  "o": [
+   {
+    "en": "Fast singing",
+    "he": "שירה מהירה"
+   },
+   {
+    "en": "Musical instruments",
+    "he": "כלי נגינה"
+   },
+   {
+    "en": "The Levites' names",
+    "he": "שמות הלויים"
+   },
+   {
+    "en": "Pruning away bad thoughts",
+    "he": "לזמור מחשבות רעות, כמו בכרם"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Like a vineyard that is pruned so it gives better fruit.",
+   "he": "לפני שמבקשים, מנקים את הלב."
+  }
+ },
+ {
+  "q": {
+   "en": "After the basics and Birkhot Ha-shaḥar, what do you add first?",
+   "he": "אחרי העיקר וברכות השחר, מה מוסיפים קודם?"
+  },
+  "o": [
+   {
+    "en": "Yehi Khevod",
+    "he": "יהי כבוד"
+   },
+   {
+    "en": "Psalm 30",
+    "he": "מזמור ל"
+   },
+   {
+    "en": "Psalms 148 and 150",
+    "he": "מזמורים קמח וקנ"
+   },
+   {
+    "en": "Hodu",
+    "he": "הודו"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Then the other Halleluyahs, so that it runs straight on from Ashrei.",
+   "he": "לרש\"י הם עיקר פסוקי דזמרה."
+  }
+ },
+ {
+  "q": {
+   "en": "Why should the latecomer say Ashrei and not just the two berakhot?",
+   "he": "מדוע מי שאיחר אומר אשרי ולא רק את שתי הברכות?"
+  },
+  "o": [
+   {
+    "en": "Ashrei is the shortest",
+    "he": "אשרי הוא הקצר ביותר"
+   },
+   {
+    "en": "The berakhot need at least one psalm between them",
+    "he": "הברכות צריכות לפחות פרק אחד ביניהן"
+   },
+   {
+    "en": "The ḥazan repeats it",
+    "he": "החזן חוזר עליו"
+   },
+   {
+    "en": "It replaces Shema",
+    "he": "הוא במקום שמע"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "And Ashrei is the most important psalm.",
+   "he": "ואשרי הוא הפרק החשוב ביותר."
+  }
+ },
+ {
+  "q": {
+   "en": "You hear someone's berakha while in Pesukei De-zimra, and answering would break your focus. You:",
+   "he": "שמעת ברכה באמצע פסוקי דזמרה, והמענה יפגע בכוונה שלך. מה עדיף?"
+  },
+  "o": [
+   {
+    "en": "Go on without answering",
+    "he": "להמשיך בלי לענות"
+   },
+   {
+    "en": "Must answer amen",
+    "he": "חייבים לענות אמן"
+   },
+   {
+    "en": "Start over",
+    "he": "להתחיל מחדש"
+   },
+   {
+    "en": "Say Barukh Hu u-varukh Shemo",
+    "he": "לומר ברוך הוא וברוך שמו"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Amen is allowed here, not required.",
+   "he": "אמן מותר כאן, ולא חובה."
+  }
+ }
 ]

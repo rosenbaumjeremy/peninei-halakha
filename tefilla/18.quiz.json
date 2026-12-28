@@ -1,7 +1,205 @@
 [
-{"q": {"en": "You forgot Ya'aleh Ve-yavo at Ma'ariv of Rosh Ḥodesh. What now?", "he": "שכחת יעלה ויבוא בערבית של ראש חודש. מה הדין?"}, "o": [{"en": "Repeat the Amida", "he": "חוזרים על העמידה"}, {"en": "No need to repeat", "he": "אין צורך לחזור"}, {"en": "Say it after Aleinu", "he": "אומרים אחרי עלינו"}, {"en": "Repeat only Retzeh", "he": "חוזרים רק על רצה"}], "a": 1, "w": {"en": "The new month wasn't sanctified at night. By day you repeat.", "he": "אין מקדשים את החודש בלילה. ביום חוזרים."}},
-{"q": {"en": "You said \"Morid ha-tal\" in winter instead of mentioning rain. What now?", "he": "בחורף אמרת \"מוריד הטל\" במקום גשם. מה הדין?"}, "o": [{"en": "You're yotzei", "he": "יצאת"}, {"en": "Go back to the start", "he": "חוזרים לתחילה"}, {"en": "Add it in Shome'a Tefilla", "he": "מוסיפים בשומע תפילה"}, {"en": "Pray again at night", "he": "מתפללים שוב בלילה"}], "a": 0, "w": {"en": "You still praised Hashem for water. Omitting both is a problem.", "he": "עדיין שיבחת על המים. אם לא הזכיר אף אחד מהם – חוזרים."}},
-{"q": {"en": "You missed Minḥa by accident. When do you make it up?", "he": "שכחת מנחה בשוגג. מתי משלימים?"}, "o": [{"en": "After the Ma'ariv Amida", "he": "אחרי עמידה של ערבית"}, {"en": "Before Ma'ariv", "he": "לפני ערבית"}, {"en": "The next day at Minḥa", "he": "למחרת במנחה"}, {"en": "At Shaḥarit", "he": "בשחרית"}], "a": 0, "w": {"en": "The obligatory prayer comes first, the make-up second.", "he": "קודם תפילת החובה ואחריה התשלומים."}},
-{"q": {"en": "In winter you skipped the request for rain and are now before Shome'a Tefilla. What do you do?", "he": "בחורף שכחת לשאול גשם ועדיין לא הגעת לשומע תפילה. מה עושים?"}, "o": [{"en": "Start the Amida over", "he": "מתחילים מחדש"}, {"en": "Ignore it", "he": "מתעלמים"}, {"en": "Ask in Modim", "he": "שואלים במודים"}, {"en": "Ask for rain in Shome'a Tefilla", "he": "שואלים גשם בשומע תפילה"}], "a": 3, "w": {"en": "Any request fits there.", "he": "שם אפשר להוסיף כל בקשה."}},
-{"q": {"en": "During the Ten Days you ended with \"Ha-Kel Ha-kadosh\" and noticed later. What now?", "he": "בעשרת ימי תשובה חתמת \"האל הקדוש\" ושמת לב מאוחר. מה הדין?"}, "o": [{"en": "Go on", "he": "ממשיכים"}, {"en": "Return to that berakha only", "he": "חוזרים רק לאותה ברכה"}, {"en": "Add it at the end", "he": "מוסיפים בסוף"}, {"en": "Return to the start of the Amida", "he": "חוזרים לתחילת העמידה"}], "a": 3, "w": {"en": "The first three berakhot are one unit.", "he": "שלוש הברכות הראשונות הן יחידה אחת."}}
+ {
+  "q": {
+   "en": "You forgot Ya'aleh Ve-yavo at Ma'ariv of Rosh Ḥodesh. What now?",
+   "he": "שכחת יעלה ויבוא בערבית של ראש חודש. מה הדין?"
+  },
+  "o": [
+   {
+    "en": "Repeat the Amida",
+    "he": "חוזרים על העמידה"
+   },
+   {
+    "en": "Say it after Aleinu",
+    "he": "אומרים אחרי עלינו"
+   },
+   {
+    "en": "No need to repeat",
+    "he": "לא חוזרים"
+   },
+   {
+    "en": "Repeat only Retzeh",
+    "he": "חוזרים רק על רצה"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "The new month wasn't sanctified at night. By day you repeat.",
+   "he": "לא היו מקדשים את החודש בלילה."
+  }
+ },
+ {
+  "q": {
+   "en": "You said \"Morid ha-tal\" in winter instead of mentioning rain. What now?",
+   "he": "אמרת בחורף \"מוריד הטל\" ולא הזכרת גשם. מה הדין?"
+  },
+  "o": [
+   {
+    "en": "Go back to the start",
+    "he": "חוזרים להתחלה"
+   },
+   {
+    "en": "You're yotzei",
+    "he": "יצאת"
+   },
+   {
+    "en": "Add it in Shome'a Tefilla",
+    "he": "מוסיפים בשומע תפילה"
+   },
+   {
+    "en": "Pray again at night",
+    "he": "מתפללים שוב בלילה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "You still praised Hashem for water. Omitting both is a problem.",
+   "he": "הזכרת שבח הקשור למים."
+  }
+ },
+ {
+  "q": {
+   "en": "You missed Minḥa by accident. When do you make it up?",
+   "he": "שכחת מנחה. מתי משלימים?"
+  },
+  "o": [
+   {
+    "en": "After the Ma'ariv Amida",
+    "he": "אחרי העמידה של ערבית"
+   },
+   {
+    "en": "Before Ma'ariv",
+    "he": "לפני ערבית"
+   },
+   {
+    "en": "The next day at Minḥa",
+    "he": "מחר במנחה"
+   },
+   {
+    "en": "At Shaḥarit",
+    "he": "בשחרית"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "The obligatory prayer comes first, the make-up second.",
+   "he": "קודם תפילת החובה, ואחריה התשלומין."
+  }
+ },
+ {
+  "q": {
+   "en": "In winter you skipped the request for rain and are now before Shome'a Tefilla. What do you do?",
+   "he": "בחורף שכחת לבקש גשם, ואתה עוד לפני שומע תפילה. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Start the Amida over",
+    "he": "מתחילים את העמידה מחדש"
+   },
+   {
+    "en": "Ignore it",
+    "he": "מתעלמים"
+   },
+   {
+    "en": "Ask in Modim",
+    "he": "מבקשים במודים"
+   },
+   {
+    "en": "Ask for rain in Shome'a Tefilla",
+    "he": "מבקשים גשם בשומע תפילה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "Any request fits there.",
+   "he": "שם אפשר לבקש כל בקשה."
+  }
+ },
+ {
+  "q": {
+   "en": "During the Ten Days you ended with \"Ha-Kel Ha-kadosh\" and noticed later. What now?",
+   "he": "בעשרת ימי תשובה סיימת \"הא־ל הקדוש\" ושמת לב מאוחר. מה הדין?"
+  },
+  "o": [
+   {
+    "en": "Go on",
+    "he": "ממשיכים"
+   },
+   {
+    "en": "Return to that berakha only",
+    "he": "חוזרים רק לברכה הזו"
+   },
+   {
+    "en": "Return to the start of the Amida",
+    "he": "חוזרים לתחילת העמידה"
+   },
+   {
+    "en": "Add it at the end",
+    "he": "מוסיפים בסוף"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "The first three berakhot are one unit.",
+   "he": "שלוש הראשונות הן יחידה אחת."
+  }
+ },
+ {
+  "q": {
+   "en": "You find you're an hour into Ma'ariv time and already ate; you still owe Minḥa's make-up. When do you say it?",
+   "he": "נזכרת אחרי ערבית, באמצע הסעודה, שעוד לא השלמת מנחה. מתי משלימים?"
+  },
+  "o": [
+   {
+    "en": "After the meal",
+    "he": "אחרי הסעודה"
+   },
+   {
+    "en": "Stop and say it now",
+    "he": "מפסיקים ומתפללים עכשיו"
+   },
+   {
+    "en": "Tomorrow",
+    "he": "מחר"
+   },
+   {
+    "en": "It's too late",
+    "he": "כבר מאוחר מדי"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "The gap between the two shouldn't grow.",
+   "he": "כדי שההפסק בין התפילות לא יגדל."
+  }
+ },
+ {
+  "q": {
+   "en": "On 20 Ḥeshvan you can't recall if you asked for rain, and you didn't practise the change. What now?",
+   "he": "בכ' בחשוון אינך זוכר אם ביקשת גשם, ולא תרגלת את הנוסח. מה הדין?"
+  },
+  "o": [
+   {
+    "en": "Assume you didn't and repeat",
+    "he": "מניחים שלא ביקשת וחוזרים"
+   },
+   {
+    "en": "Assume you did",
+    "he": "מניחים שביקשת"
+   },
+   {
+    "en": "Ask in tomorrow's prayer",
+    "he": "מבקשים בתפילה מחר"
+   },
+   {
+    "en": "Say it now without the Amida",
+    "he": "אומרים עכשיו בלי עמידה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Thirty days haven't passed. Saying it 90 times would have settled it.",
+   "he": "לא עברו שלושים יום. אילו חזרת עליו תשעים פעם – לא היה ספק."
+  }
+ }
 ]

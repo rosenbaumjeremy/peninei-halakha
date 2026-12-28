@@ -1,7 +1,205 @@
 [
-{"q": {"en": "How many times do we bow in the Amida?", "he": "כמה כריעות יש בעמידה?"}, "o": [{"en": "Three", "he": "שלוש"}, {"en": "Four", "he": "ארבע"}, {"en": "In every berakha", "he": "בכל ברכה"}, {"en": "Five", "he": "חמש"}], "a": 3, "w": {"en": "Two in the first berakha, two in Modim, one at the end.", "he": "שתיים בברכה הראשונה, שתיים במודים ואחת בסיום."}},
-{"q": {"en": "You realize you had no kavana in the first berakha, and you're already further on. Today's practice?", "he": "שמת לב שלא כיוונת בברכה הראשונה וכבר המשכת. מה נוהגים היום?"}, "o": [{"en": "Start the Amida again", "he": "מתחילים את העמידה מחדש"}, {"en": "Stop and leave", "he": "מפסיקים והולכים"}, {"en": "Continue and focus on the rest", "he": "ממשיכים ומשתדלים לכוון בהמשך"}, {"en": "Say it aloud from here", "he": "ממשיכים בקול"}], "a": 2, "w": {"en": "Repeating might not help, so poskim said not to.", "he": "גם בחזרה אולי לא יכוון, ולכן הורו לא לחזור."}},
-{"q": {"en": "Where is the best place for a long personal prayer?", "he": "היכן המקום הטוב ביותר לתפילה אישית ארוכה?"}, "o": [{"en": "In the first berakha", "he": "בברכה הראשונה"}, {"en": "In Modim", "he": "במודים"}, {"en": "After the berakhot, before stepping back", "he": "אחרי הברכות ולפני הפסיעות"}, {"en": "Between Ga'al Yisrael and the Amida", "he": "בין גאל ישראל לעמידה"}], "a": 2, "w": {"en": "You're still standing before Hashem, but the set prayer is done.", "he": "עדיין עומדים לפני ה', אך עיקר התפילה הסתיים."}},
-{"q": {"en": "You finished, but the man right behind you is still praying. What do you do?", "he": "סיימת, ומי שממש מאחוריך עדיין מתפלל. מה עושים?"}, "o": [{"en": "Step back anyway", "he": "פוסעים בכל זאת"}, {"en": "Wait before stepping back", "he": "ממתינים עם הפסיעות"}, {"en": "Skip Oseh Shalom", "he": "מוותרים על עושה שלום"}, {"en": "Tap his shoulder", "he": "נוגעים בכתפו"}], "a": 1, "w": {"en": "Meanwhile you may answer Kaddish and go on praying.", "he": "בינתיים מותר לענות לקדיש ולהמשיך בתפילה."}},
-{"q": {"en": "Your phone rings in the Amida and you can't concentrate. Allowed?", "he": "הטלפון מצלצל בעמידה ואינך מצליח לכוון. מה מותר?"}, "o": [{"en": "Answer briefly", "he": "לענות בקצרה"}, {"en": "Switch it off and continue", "he": "לכבות אותו ולהמשיך"}, {"en": "Start the Amida over", "he": "להתחיל מחדש"}, {"en": "Say Shome'a Tefilla right away", "he": "לדלג לשומע תפילה"}], "a": 1, "w": {"en": "Silencing it helps kavana; talking is still forbidden.", "he": "הכיבוי מועיל לכוונה; דיבור עדיין אסור."}}
+ {
+  "q": {
+   "en": "How many times do we bow in the Amida?",
+   "he": "כמה פעמים כורעים בעמידה?"
+  },
+  "o": [
+   {
+    "en": "Three",
+    "he": "שלוש"
+   },
+   {
+    "en": "Five",
+    "he": "חמש"
+   },
+   {
+    "en": "Four",
+    "he": "ארבע"
+   },
+   {
+    "en": "In every berakha",
+    "he": "בכל ברכה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Two in the first berakha, two in Modim, one at the end.",
+   "he": "אבות בתחילה ובסוף, מודים בתחילה ובסוף, ובסיום."
+  }
+ },
+ {
+  "q": {
+   "en": "You realize you had no kavana in the first berakha, and you're already further on. Today's practice?",
+   "he": "לא כיוונת בברכה הראשונה, וכבר המשכת. מה המנהג היום?"
+  },
+  "o": [
+   {
+    "en": "Continue and focus on the rest",
+    "he": "ממשיכים ומכוונים בהמשך"
+   },
+   {
+    "en": "Start the Amida again",
+    "he": "מתחילים את העמידה מחדש"
+   },
+   {
+    "en": "Stop and leave",
+    "he": "מפסיקים והולכים"
+   },
+   {
+    "en": "Say it aloud from here",
+    "he": "אומרים מכאן בקול"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "Repeating might not help, so poskim said not to.",
+   "he": "חוששים שגם בפעם השנייה לא יכוון."
+  }
+ },
+ {
+  "q": {
+   "en": "Where is the best place for a long personal prayer?",
+   "he": "מה המקום הטוב ביותר לתפילה אישית ארוכה?"
+  },
+  "o": [
+   {
+    "en": "In the first berakha",
+    "he": "בברכה הראשונה"
+   },
+   {
+    "en": "In Modim",
+    "he": "במודים"
+   },
+   {
+    "en": "Between Ga'al Yisrael and the Amida",
+    "he": "בין גאל ישראל לעמידה"
+   },
+   {
+    "en": "After the berakhot, before stepping back",
+    "he": "אחרי הברכות, לפני שפוסעים"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "You're still standing before Hashem, but the set prayer is done.",
+   "he": "כך עיקר התפילה נשאר של הכלל."
+  }
+ },
+ {
+  "q": {
+   "en": "You finished, but the man right behind you is still praying. What do you do?",
+   "he": "סיימת, והאיש שממש מאחוריך עוד מתפלל. מה עושים?"
+  },
+  "o": [
+   {
+    "en": "Step back anyway",
+    "he": "פוסעים בכל זאת"
+   },
+   {
+    "en": "Skip Oseh Shalom",
+    "he": "מדלגים על עושה שלום"
+   },
+   {
+    "en": "Wait before stepping back",
+    "he": "מחכים לפני שפוסעים"
+   },
+   {
+    "en": "Tap his shoulder",
+    "he": "נוגעים בכתפו"
+   }
+  ],
+  "a": 2,
+  "w": {
+   "en": "Meanwhile you may answer Kaddish and go on praying.",
+   "he": "לא נכנסים לארבע אמותיו. בינתיים מותר לענות."
+  }
+ },
+ {
+  "q": {
+   "en": "Your phone rings in the Amida and you can't concentrate. Allowed?",
+   "he": "הטלפון מצלצל בעמידה. מה מותר?"
+  },
+  "o": [
+   {
+    "en": "Answer briefly",
+    "he": "לענות בקצרה"
+   },
+   {
+    "en": "Switch it off and continue",
+    "he": "להשתיק אותו ולהמשיך"
+   },
+   {
+    "en": "Start the Amida over",
+    "he": "להתחיל מחדש"
+   },
+   {
+    "en": "Say Shome'a Tefilla right away",
+    "he": "לומר מיד שומע תפילה"
+   }
+  ],
+  "a": 1,
+  "w": {
+   "en": "Silencing it helps kavana; talking is still forbidden.",
+   "he": "מפריע לציבור – גם הולכים כדי להשתיק אותו."
+  }
+ },
+ {
+  "q": {
+   "en": "You're a passenger in a car in a hurry at prayer time. What's best?",
+   "he": "אתה נוסע ברכב, ממהרים, והגיע זמן התפילה. מה עדיף?"
+  },
+  "o": [
+   {
+    "en": "Pray sitting, feet together",
+    "he": "להתפלל בישיבה, ברגליים צמודות"
+   },
+   {
+    "en": "Stop and pray quickly",
+    "he": "לעצור ולהתפלל מהר"
+   },
+   {
+    "en": "Skip the Amida",
+    "he": "לוותר על העמידה"
+   },
+   {
+    "en": "Pray in thought",
+    "he": "להתפלל במחשבה"
+   }
+  ],
+  "a": 0,
+  "w": {
+   "en": "But a driver must pull over.",
+   "he": "אבל הנהג חייב לעצור."
+  }
+ },
+ {
+  "q": {
+   "en": "Where should you ask for healing for a friend during the berakhot?",
+   "he": "היכן בתוך הברכות מבקשים רפואה לחבר?"
+  },
+  "o": [
+   {
+    "en": "In Avot",
+    "he": "באבות"
+   },
+   {
+    "en": "In Modim",
+    "he": "במודים"
+   },
+   {
+    "en": "In Sim Shalom",
+    "he": "בשים שלום"
+   },
+   {
+    "en": "In Refa'einu or Shome'a Tefilla",
+    "he": "ברפאנו או בשומע תפילה"
+   }
+  ],
+  "a": 3,
+  "w": {
+   "en": "The first and last three aren't for personal requests.",
+   "he": "בשלוש הראשונות והאחרונות לא מבקשים בקשות אישיות."
+  }
+ }
 ]
